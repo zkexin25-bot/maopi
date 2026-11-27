@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111111" />
+    <title>毛坯生图 · Canvas Lab Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <div class="brand-mark">CL</div>
+          <div>
+            <div class="brand-title">Canvas Lab</div>
+            <div class="brand-subtitle">毛坯生图 Demo</div>
+          </div>
+        </div>
+        <nav class="topnav" aria-label="工作台导航">
+          <a class="active" data-page="workspace" href="#workspace">生图工作台</a>
+          <a data-page="batch" href="#batch">批量测试</a>
+          <a data-page="history" href="#history">生成记录</a>
+          <a data-page="archived" href="#archived">存档项目</a>
+        </nav>
+        <div class="topbar-actions">
+          <span id="connectionStatus" class="status-pill">未连接</span>
+          <button id="resetDemo" class="ghost-button" type="button">重置演示</button>
+        </div>
+      </header>
+
+      <main id="workspace" class="workbench">
+        <aside class="config-panel panel-scroll">
+          <div class="panel-heading">
+            <div>
+              <span class="eyebrow">WORKFLOW 01</span>
+              <h1>毛坯生图</h1>
+            </div>
+            <span class="live-dot" aria-label="本地 Demo"></span>
+          </div>
+
+          <section class="config-section">
+            <div class="section-title-row">
+              <h2>空间现状与设计范围</h2>
+              <span class="required-label">必选</span>
+            </div>
+            <select id="taskSelect" class="select-control">
+              <option value="rough_shell" selected>毛坯房 · 完整设计硬装、家具和软装</option>
+              <option value="finished_empty">精装空房 · 保留硬装，只做家具软装</option>
+            </select>
+            <p id="sceneModeHint" class="helper">毛坯房将调用全案融合 Agent，完成硬装、家具和软装设计。</p>
+          </section>
+
+          <section class="config-section">
+            <div class="section-title-row">
+              <h2>输入图片</h2>
+              <button id="uploadButton" class="link-button" type="button">替换图片</button>
+            </div>
+            <input id="imageInput" type="file" accept="image/*" hidden />
+            <div id="uploadDropzone" class="upload-dropzone" tabindex="0" role="button" aria-label="上传空间图片">
+              <div class="upload-icon">↑</div>
+              <strong>上传空间图</strong>
+              <span>支持 PNG / JPG / WEBP</span>
+            </div>
+          </section>
+
+          <section class="config-section">
+            <div class="section-title-row">
+              <h2>选择空间类型</h2>
+              <span class="tiny-label">选填</span>
+            </div>
+            <div id="roomTypeGrid" class="room-type-grid" role="group" aria-label="选择空间类型（选填）">
+              <button class="room-type-button" type="button" data-room-type="客餐厅" aria-pressed="false">客餐厅</button>
+              <button class="room-type-button" type="button" data-room-type="客厅" aria-pressed="false">客厅</button>
+              <button class="room-type-button" type="button" data-room-type="餐厅" aria-pressed="false">餐厅</button>
+              <button class="room-type-button" type="button" data-room-type="卧室" aria-pressed="false">卧室</button>
+              <button class="room-type-button" type="button" data-room-type="男孩房" aria-pressed="false">男孩房</button>
+              <button class="room-type-button" type="button" data-room-type="女孩房" aria-pressed="false">女孩房</button>
+              <button class="room-type-button" type="button" data-room-type="老人房" aria-pressed="false">老人房</button>
+              <button class="room-type-button" type="button" data-room-type="厨房" aria-pressed="false">厨房</button>
+              <button class="room-type-button" type="button" data-room-type="书房" aria-pressed="false">书房</button>
+              <button class="room-type-button" type="button" data-room-type="电竞房" aria-pressed="false">电竞房</button>
+              <button class="room-type-button" type="button" data-room-type="儿童房" aria-pressed="false">儿童房</button>
+              <button class="room-type-button" type="button" data-room-type="卫生间" aria-pressed="false">卫生间</button>
+              <button class="room-type-button" type="button" data-room-type="阳台" aria-pressed="false">阳台</button>
+              <button class="room-type-button" type="button" data-room-type="衣帽间" aria-pressed="false">衣帽间</button>
+              <button class="room-type-button" type="button" data-room-type="玄关" aria-pressed="false">玄关</button>
+              <button class="room-type-button" type="button" data-room-type="其他" aria-pressed="false">其他</button>
+            </div>
+          </section>
+
+          <section class="config-section agent-config-section">
+            <div class="section-title-row">
+              <h2>Agent 与系统提示词</h2>
+              <button id="refreshAgentModels" class="agent-refresh-button" type="button" title="刷新 Agent 配置">
+                <span aria-hidden="true">↻</span>刷新
+              </button>
+            </div>
+            <div id="agentModeSelector" class="agent-mode-selector" role="radiogroup" aria-label="方案模式">
+              <button class="agent-mode-button" type="button" data-agent-mode="default" role="radio" aria-checked="false">
+                <strong>智能默认</strong>
+                <span>可上传参考图替代 Style DNA</span>
+              </button>
+              <button class="agent-mode-button active" type="button" data-agent-mode="platform" role="radio" aria-checked="true">
+                <strong>平台风格</strong>
+                <span>使用风格库与 Style DNA</span>
+              </button>
+            </div>
+            <p id="agentModeHint" class="agent-mode-hint">当前使用平台风格，由空房风格融合 Agent 生成方案。</p>
+            <article id="defaultAgentEditor" class="agent-editor-card" hidden>
+              <div class="agent-editor-heading">
+                <div>
+                  <span class="agent-sequence">AGENT 01 · 默认规划</span>
+                  <strong id="agentName">空房智能默认 Agent</strong>
+                </div>
+                <span id="agentAvailability" class="agent-version-label">读取中</span>
+              </div>
+              <label class="agent-control-label" for="agentModelSelect">基础模型</label>
+              <select id="agentModelSelect" class="select-control agent-model-select" disabled>
+                <option>正在读取 Agent 模型...</option>
+              </select>
+              <div class="agent-prompt-toolbar">
+                <label for="agentPromptInput">系统提示词</label>
+                <span id="agentPromptCount">0 字</span>
+                <button id="resetAgentPrompt" class="prompt-reset-button" type="button">恢复默认</button>
+              </div>
+              <textarea id="agentPromptInput" class="agent-prompt-editor" rows="10" spellcheck="false" placeholder="正在读取空房智能默认 Agent 提示词..."></textarea>
+              <p class="agent-purpose">用途：AI 润色与默认空间设计规划。</p>
+            </article>
+
+            <article id="fusionAgentEditor" class="agent-editor-card fusion">
+              <div class="agent-editor-heading">
+                <div>
+                  <span id="fusionAgentSequence" class="agent-sequence">AGENT 02 · 毛坯全案融合</span>
+                  <strong id="fusionAgentName">空房风格融合 Agent</strong>
+                </div>
+                <span id="fusionAgentAvailability" class="agent-version-label">读取中</span>
+              </div>
+              <label class="agent-control-label" for="fusionAgentModelSelect">基础模型</label>
+              <select id="fusionAgentModelSelect" class="select-control agent-model-select" disabled>
+                <option>正在读取融合模型...</option>
+              </select>
+              <div class="agent-prompt-toolbar">
+                <label for="fusionAgentPromptInput">系统提示词</label>
+                <span id="fusionAgentPromptCount">0 字</span>
+                <button id="resetFusionAgentPrompt" class="prompt-reset-button" type="button">恢复默认</button>
+              </div>
+              <textarea id="fusionAgentPromptInput" class="agent-prompt-editor" rows="10" spellcheck="false" placeholder="正在读取空房风格融合 Agent 提示词..."></textarea>
+              <p id="fusionAgentPurpose" class="agent-purpose">用途：读取原图、点位、商品图、房间类型与 Style DNA，完成硬装、家具和软装全案。</p>
+            </article>
+            <button id="saveAgentSettings" class="secondary-button agent-save-button" type="button">保存 Agent 修改</button>
+            <p id="agentSettingsHint" class="helper">编辑内容会用于下一次调用；保存后刷新页面仍会保留。</p>
+          </section>
+
+          <section class="config-section">
+            <div class="section-title-row">
+              <h2>选择生成模型</h2>
+              <button id="refreshImageModels" class="agent-refresh-button" type="button" title="通过 API Key 刷新外部生图模型">
+                <span aria-hidden="true">↻</span>刷新
+              </button>
+            </div>
+            <div class="agent-field-row">
+              <label for="imageModelSelect">生图基础</label>
+              <span id="imageModelAvailability">本地默认 · 4 个</span>
+            </div>
+            <select id="imageModelSelect" class="select-control agent-model-select">
+              <option value="gpt-image-1" data-label="GPT Image 1">GPT Image 1</option>
+              <option value="dall-e-3" data-label="DALL·E 3">DALL·E 3</option>
+              <option value="flux-1.1-pro" data-label="Flux 1.1 Pro">Flux 1.1 Pro</option>
+              <option value="seedream-4.0" data-label="Seedream">Seedream</option>
+            </select>
+            <div class="model-selection-meta">
+              <span>当前模型</span>
+              <strong id="modelChoiceStatus">GPT Image 1</strong>
+            </div>
+            <p class="helper">填写 API Base URL 与 API Key 后点击刷新，下拉框会显示接口返回的真实生图模型。</p>
+          </section>
+
+          <section id="styleSection" class="config-section">
+            <div class="section-title-row">
+              <h2>选择整体风格</h2>
+              <span id="styleCount" class="tiny-label">读取中</span>
+            </div>
+            <div id="styleGrid" class="style-grid">
+              <div class="style-library-loading">正在读取上架风格...</div>
+            </div>
+          </section>
+
+          <section id="styleReferenceSection" class="config-section" hidden>
+            <div class="section-title-row">
+              <h2>上传风格参考图</h2>
+              <span class="tiny-label">选填</span>
+            </div>
+            <input id="styleReferenceInput" type="file" accept="image/*" hidden />
+            <button id="styleReferenceDropzone" class="style-reference-dropzone" type="button">
+              <span id="styleReferenceEmpty" class="style-reference-empty">
+                <span class="style-reference-icon" aria-hidden="true">＋</span>
+                <strong>上传风格参考图</strong>
+                <span>替代 Style DNA，提取材质、配色、家具语言和氛围</span>
+              </span>
+              <span id="styleReferencePreview" class="style-reference-preview" hidden>
+                <img id="styleReferenceImage" alt="风格参考图预览" />
+                <span class="style-reference-copy">
+                  <strong id="styleReferenceName">已上传风格参考图</strong>
+                  <span>作为本次智能默认的风格依据</span>
+                </span>
+              </span>
+            </button>
+            <div class="style-reference-actions">
+              <button id="replaceStyleReference" class="secondary-button" type="button">选择图片</button>
+              <button id="clearStyleReference" class="secondary-button danger" type="button" hidden>移除</button>
+            </div>
+            <p class="helper">仅提取参考图的材质、色彩、造型、灯光和软装语言，不复制其户型、镜头或家具位置。</p>
+          </section>
+
+          <section class="config-section">
+            <div class="section-title-row">
+              <h2>补充输入 <span class="tiny-label">选填</span></h2>
+              <button id="polishPrompt" class="link-button" type="button">AI 润色</button>
+            </div>
+            <textarea id="promptInput" class="textarea-control" rows="5" placeholder="可补充必须保留的结构、指定材质、灯光或镜头要求；可不填"></textarea>
+            <p id="promptHelper" class="helper">不填写时，融合 Agent 会根据已选空间类型（如有）、Style DNA、点位和商品图自动规划。</p>
+            <label class="field-label" for="negativeInput">负向提示词</label>
+            <textarea id="negativeInput" class="textarea-control compact" rows="2" placeholder="low quality, distorted structure, watermark"></textarea>
+          </section>
+
+          <section class="config-section api-section">
+            <div class="section-title-row">
+              <h2>外部模型连接</h2>
+              <span class="tiny-label">OpenAI 兼容</span>
+            </div>
+            <label class="field-label" for="baseUrlInput">API Base URL</label>
+            <input id="baseUrlInput" class="text-control" type="url" value="https://api.openai.com/v1" autocomplete="off" />
+            <label class="field-label" for="apiKeyInput">API Key</label>
+            <input id="apiKeyInput" class="text-control" type="password" placeholder="sk-..." autocomplete="off" />
+            <input id="textModelInput" type="hidden" value="gemini-3.1-pro" />
+            <input id="imageModelInput" type="hidden" value="gpt-image-1" />
+            <label class="check-row"><input id="rememberKeyInput" type="checkbox" /> <span>在本机记住配置</span></label>
+            <p class="helper security-note">Key 仅在你点击按钮时从浏览器直连指定 API。生产环境建议改为服务端代理。</p>
+            <div class="api-actions">
+              <button id="testConnection" class="subtle-button" type="button">测试连接</button>
+              <button id="saveConfig" class="subtle-button" type="button">保存配置</button>
+            </div>
+          </section>
+        </aside>
+
+        <section id="workflow" class="canvas-panel">
+          <div class="canvas-toolbar">
+            <div>
+              <span class="eyebrow">SCENE REPLACEMENT</span>
+              <h2>上传场景图片</h2>
+            </div>
+            <div class="canvas-actions">
+              <button id="fitCanvas" class="icon-button" type="button" title="适应画布">适应</button>
+              <button id="clearHotspots" class="icon-button" type="button" title="清空标记">清空标记</button>
+              <button id="clearResults" class="icon-button" type="button" title="清除结果">清除结果</button>
+            </div>
+          </div>
+          <div id="stage" class="stage" aria-label="毛坯图片画布">
+            <div class="stage-grid"></div>
+            <div class="scene-action-bar">
+              <span>点击图片添加编号，按住编号可拖动，最多 3 个</span>
+              <button id="sceneUploadButton" class="scene-upload-button" type="button">重新上传</button>
+            </div>
+            <div id="sourceFrame" class="source-frame">
+              <img id="sourceImage" src="assets/rough-room.svg" alt="毛坯空间示例" />
+              <div id="hotspotsLayer" class="hotspots-layer"></div>
+              <div class="frame-badge">场景原图</div>
+            </div>
+            <div id="stageHint" class="stage-hint">点击空白处添加 · 按住编号拖动</div>
+          </div>
+          <section class="product-editors-section" aria-live="polite">
+            <div class="product-editors-heading">
+              <div>
+                <strong>替换商品与文字要求</strong>
+                <span>每个编号独立保存，切换编号不会清除已有内容</span>
+              </div>
+              <span id="productEditorSummary" class="product-upload-status">0 个位置</span>
+            </div>
+            <input id="productImageInput" type="file" accept="image/*" hidden />
+            <div id="productEditors" class="product-editors"></div>
+          </section>
+          <div class="canvas-footer">
+            <div class="legend"><span class="legend-dot orange"></span>选中区域会注入提示词 <span class="legend-dot gray"></span>结构默认保留</div>
+            <div id="promptPreview" class="prompt-preview">等待输入提示词</div>
+          </div>
+
+          <section id="promptInspector" class="prompt-inspector" aria-label="提示词外漏面板">
+            <div class="prompt-inspector-head">
+              <div class="prompt-inspector-title">
+                <span class="eyebrow">PROMPT · 外漏</span>
+                <strong>完整提示词</strong>
+                <span id="promptSourceBadge" class="prompt-source-badge">组装态</span>
+              </div>
+              <div class="prompt-inspector-actions">
+                <button id="wrapPromptToggle" class="prompt-mini-button" type="button" aria-pressed="true">换行</button>
+                <button id="copyPrompt" class="prompt-mini-button" type="button">复制</button>
+                <button id="togglePromptInspector" class="prompt-mini-button" type="button" aria-expanded="true">收起</button>
+              </div>
+            </div>
+            <div class="prompt-tabs" role="tablist" aria-label="提示词阶段">
+              <button class="prompt-tab active" type="button" role="tab" data-prompt-tab="composed" aria-selected="true">组装态</button>
+              <button class="prompt-tab" type="button" role="tab" data-prompt-tab="fusion" aria-selected="false">方案 Agent</button>
+              <button class="prompt-tab" type="button" role="tab" data-prompt-tab="final" aria-selected="false">最终发送</button>
+              <span id="promptCharCount" class="prompt-char-count">0 字</span>
+            </div>
+            <div class="prompt-body">
+              <pre id="promptExposed" class="prompt-exposed"></pre>
+            </div>
+          </section>
+
+          <button id="generateButton" class="canvas-generate-button" type="button"><span>立即生成效果图</span><span>START</span></button>
+        </section>
+
+        <aside class="result-panel panel-scroll">
+          <div class="panel-heading result-heading">
+            <div>
+              <span class="eyebrow">OUTPUT</span>
+              <h2>生成结果</h2>
+            </div>
+            <span id="resultCount" class="tiny-label">0 张</span>
+          </div>
+          <div id="pipelineProgress" class="pipeline-progress" aria-label="生成流程">
+            <div class="pipeline-step" data-step="annotate">
+              <span class="pipeline-step-number">1</span>
+              <div><strong>点位图合成</strong><small>空房图 + 编号</small></div>
+              <span class="pipeline-step-state">等待</span>
+            </div>
+            <div class="pipeline-step" data-step="fusion">
+              <span class="pipeline-step-number">2</span>
+              <div><strong>方案理解</strong><small>当前 Agent · 房间 · 风格 · 商品</small></div>
+              <span class="pipeline-step-state">等待</span>
+            </div>
+            <div class="pipeline-step" data-step="render">
+              <span class="pipeline-step-number">3</span>
+              <div><strong>最终出图</strong><small>原图 + 参考图 + 提示词</small></div>
+              <span class="pipeline-step-state">等待</span>
+            </div>
+          </div>
+          <div id="resultGallery" class="result-gallery">
+            <div class="empty-result">
+              <div class="empty-orb">✦</div>
+              <strong>等待生成</strong>
+              <span>可先用本地演示，或填写 API Key 调用外部模型。</span>
+            </div>
+          </div>
+          <div class="result-actions">
+            <label class="field-label" for="sizeSelect">输出尺寸</label>
+            <select id="sizeSelect" class="select-control">
+              <option value="source" selected>跟随原图</option>
+              <option value="1024x1024">1:1 · 1024</option>
+              <option value="1536x1024">3:2 · 横图</option>
+              <option value="1024x1536">2:3 · 竖图</option>
+            </select>
+            <label class="field-label" for="countSelect">生成张数</label>
+            <select id="countSelect" class="select-control">
+              <option value="1">1 张</option>
+              <option value="2">2 张</option>
+              <option value="4">4 张</option>
+            </select>
+            <button id="demoButton" class="secondary-button" type="button">本地演示生成</button>
+            <div id="activityLog" class="activity-log" aria-live="polite">准备就绪</div>
+          </div>
+        </aside>
+      </main>
+
+      <main id="batchPage" class="batch-page" hidden>
+        <header class="batch-page-header">
+          <div>
+            <span class="eyebrow">PLATFORM STYLE EVALUATION</span>
+            <h1>批量测试</h1>
+            <p>先规定测试用例结构、融合模型与出图模型，再逐条填入原图、点位、商品或文字要求，最后批量生成与横向评估。</p>
+          </div>
+          <div class="batch-header-actions">
+            <span id="batchStatusBadge" class="batch-status-badge">尚未建立基准</span>
+            <a class="history-back-link" href="#workspace">返回工作台</a>
+          </div>
+        </header>
+
+        <section class="batch-plan-panel">
+          <div class="batch-results-heading">
+            <div>
+              <span class="eyebrow">TEST PLAN</span>
+              <h2>测试用例结构</h2>
+            </div>
+            <div class="batch-plan-actions">
+              <select id="batchPlanPreset" class="select-control">
+                <option value="screening20" selected>模型筛选 · 20组</option>
+                <option value="full50">全量覆盖 · 50组</option>
+                <option value="custom10">自定义模板 · 10组</option>
+              </select>
+              <button id="restoreBatchFromHistory" class="secondary-button" type="button">从生成记录恢复</button>
+              <button id="autoMatchBatchProducts" class="secondary-button" type="button">自动匹配商品图</button>
+              <button id="saveFixedBatchPlan" class="secondary-button" type="button">保存固定用例</button>
+              <button id="restoreFixedBatchPlan" class="secondary-button" type="button">恢复固定用例</button>
+              <button id="createBatchPlan" class="secondary-button" type="button">重新生成结构</button>
+            </div>
+          </div>
+          <p class="batch-plan-hint">先规定空间状态、空间类型、点位数、输入方式、商品类型、平台风格、融合模型和出图模型；再逐行选择用例，用当前工作台内容填入。</p>
+          <div class="batch-quick-actions">
+            <div class="batch-quick-case">
+              <span>当前用例</span>
+              <strong id="batchQuickCaseName">尚未选择用例</strong>
+              <small id="batchQuickCaseStatus">请先在表格中选择一条用例</small>
+            </div>
+            <a class="secondary-button batch-quick-workspace-link" href="#workspace">去工作台配置</a>
+            <button id="captureBatchBaselineQuick" class="primary-compact-button" type="button">填入当前用例</button>
+          </div>
+          <div class="batch-bulk-actions" aria-label="批量修改用例">
+            <div class="batch-bulk-label">
+              <span>批量修改</span>
+              <small id="batchBulkStyleHint">请先勾选需要修改的用例</small>
+            </div>
+            <label class="batch-bulk-field" for="batchBulkStyleSelect">
+              <span>平台风格</span>
+              <select id="batchBulkStyleSelect" class="select-control">
+                <option value="">选择平台风格</option>
+              </select>
+            </label>
+            <button id="applyBatchBulkStyle" class="secondary-button" type="button" disabled>应用到已勾选</button>
+          </div>
+          <div class="batch-bulk-actions batch-bulk-product-actions" aria-label="批量修改商品类型">
+            <div class="batch-bulk-label">
+              <span>批量修改商品类型</span>
+              <small id="batchBulkProductHint">修改后需要重新匹配商品图</small>
+            </div>
+            <label class="batch-bulk-field" for="batchBulkProductCategory">
+              <span>商品类型</span>
+              <input id="batchBulkProductCategory" class="text-control" type="text" placeholder="如：沙发/茶几/吊灯" />
+            </label>
+            <button id="applyBatchBulkProductCategory" class="secondary-button" type="button" disabled>应用到已勾选</button>
+          </div>
+          <div class="batch-bulk-actions" aria-label="批量修改输入方式">
+            <div class="batch-bulk-label">
+              <span>批量修改输入方式</span>
+              <small id="batchBulkInputModeHint">请先勾选需要修改的用例</small>
+            </div>
+            <label class="batch-bulk-field" for="batchBulkInputMode">
+              <span>输入方式</span>
+              <select id="batchBulkInputMode" class="select-control">
+                <option value="">选择输入方式</option>
+                <option value="text">文字描述</option>
+                <option value="image">商品图</option>
+                <option value="image_text">商品图+文字</option>
+              </select>
+            </label>
+            <button id="applyBatchBulkInputMode" class="secondary-button" type="button" disabled>应用到已勾选</button>
+          </div>
+          <div class="batch-case-table-wrap">
+            <table class="batch-case-table">
+              <thead>
+                <tr>
+                  <th>
+                    <label class="batch-select-all-label" title="全选或取消全部测试用例">
+                      <input id="batchSelectAll" type="checkbox" />
+                      <span>全选</span>
+                    </label>
+                  </th>
+                  <th>用例ID</th>
+                  <th>空间状态</th>
+                  <th>空间类型</th>
+                  <th>点位数</th>
+                  <th>输入方式</th>
+                  <th>商品类型</th>
+                  <th>商品匹配</th>
+                  <th>平台风格</th>
+                  <th>融合模型</th>
+                  <th>出图模型</th>
+                  <th>输入状态</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody id="batchCaseTableBody"></tbody>
+            </table>
+          </div>
+          <div class="batch-plan-summary">
+            <span id="batchCaseSummary">0 / 0 已填入</span>
+            <span>选中某行后返回工作台配置，再点击“填入当前用例”保存完整输入。</span>
+          </div>
+        </section>
+
+        <section class="batch-setup-grid">
+          <article class="batch-panel batch-baseline-panel">
+            <div class="batch-panel-heading">
+              <div>
+                <span class="batch-step">01</span>
+                <h2>当前用例输入</h2>
+              </div>
+              <button id="captureBatchBaseline" class="primary-compact-button" type="button">填入当前用例</button>
+            </div>
+            <div id="batchBaselineEmpty" class="batch-empty-state">
+              先在上方选择一条用例，再到生图工作台完成原图、点位和商品设置。
+            </div>
+            <div id="batchBaselineSummary" class="batch-baseline-summary" hidden>
+              <img id="batchBaselineImage" alt="批量测试基准原图" />
+              <div class="batch-baseline-copy">
+                <strong id="batchBaselineName">未命名原图</strong>
+                <span id="batchBaselineMeta">等待保存</span>
+                <span id="batchBaselineAgent">等待保存</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="batch-panel">
+            <div class="batch-panel-heading">
+              <div>
+                <span class="batch-step">02</span>
+                <h2>执行设置</h2>
+              </div>
+              <span class="tiny-label">融合模型与出图模型按用例执行</span>
+            </div>
+            <button id="selectAllBatchStyles" type="button" hidden>全选风格</button>
+            <div id="batchStyleOptions" hidden></div>
+            <label class="batch-field-label">模型记录</label>
+            <div id="batchModelOptions" class="batch-option-grid batch-model-options">
+              <div class="batch-option-placeholder">正在读取生图模型...</div>
+            </div>
+            <div class="batch-inline-fields">
+              <label>
+                <span>每组重复</span>
+                <select id="batchRepeatSelect" class="select-control">
+                  <option value="1" selected>1 次</option>
+                  <option value="2">2 次</option>
+                  <option value="3">3 次</option>
+                </select>
+              </label>
+              <label>
+                <span>输出尺寸</span>
+                <select id="batchSizeSelect" class="select-control">
+                  <option value="source" selected>跟随原图</option>
+                  <option value="1024x1024">1:1 · 1024</option>
+                  <option value="1536x1024">3:2 · 横图</option>
+                  <option value="1024x1536">2:3 · 竖图</option>
+                </select>
+              </label>
+            </div>
+            <button id="buildBatchQueue" class="secondary-button batch-wide-button" type="button">生成测试任务</button>
+          </article>
+
+          <article class="batch-panel batch-run-panel">
+            <div class="batch-panel-heading">
+              <div>
+                <span class="batch-step">03</span>
+                <h2>执行队列</h2>
+              </div>
+              <span id="batchTaskCount" class="tiny-label">0 项</span>
+            </div>
+            <div class="batch-progress-track"><span id="batchProgressBar"></span></div>
+            <div class="batch-progress-meta">
+              <strong id="batchProgressText">等待创建任务</strong>
+              <span id="batchElapsedText">总耗时 0 秒</span>
+            </div>
+            <div class="batch-run-actions">
+              <button id="runBatchQueue" class="batch-run-button" type="button" disabled>开始批量测试</button>
+              <button id="pauseBatchQueue" class="subtle-button" type="button" disabled>暂停</button>
+              <button id="stopBatchQueue" class="subtle-button danger" type="button" disabled>停止</button>
+              <button id="retryBatchFailures" class="subtle-button" type="button" disabled>重试失败项</button>
+            </div>
+            <p id="batchRunHint" class="batch-run-hint">队列默认串行执行，单项失败不会中断后续任务。</p>
+          </article>
+        </section>
+
+        <section class="batch-results-panel">
+          <div class="batch-results-heading">
+            <div>
+              <span class="eyebrow">COMPARISON MATRIX</span>
+              <h2>效果对照</h2>
+            </div>
+            <div class="batch-result-counts">
+              <span id="batchReviewPassRate">可用率 --</span>
+              <span id="batchSuccessCount">完成 0</span>
+              <span id="batchFailureCount">失败 0</span>
+            </div>
+          </div>
+          <div id="batchResultsGrid" class="batch-review-workspace">
+            <aside class="batch-review-sidebar">
+              <div class="batch-review-filters">
+                <input id="batchReviewSearch" type="search" placeholder="搜索用例、房间或风格" />
+                <select id="batchReviewFilter" aria-label="批量结果状态筛选">
+                  <option value="">全部状态</option>
+                  <option value="success">已完成</option>
+                  <option value="failed">失败</option>
+                  <option value="running">执行中</option>
+                  <option value="pending">等待</option>
+                </select>
+              </div>
+              <div id="batchReviewCaseList" class="batch-review-case-list">
+                <div class="batch-results-empty">创建任务后，这里显示测试案例。</div>
+              </div>
+            </aside>
+            <section class="batch-review-stage">
+              <header class="batch-review-stage-header">
+                <div>
+                  <strong id="batchReviewTitle">尚未选择案例</strong>
+                  <span id="batchReviewPosition">0 / 0</span>
+                </div>
+                <div class="batch-review-navigation">
+                  <button id="batchReviewPrev" class="subtle-button" type="button" title="上一组">←</button>
+                  <button id="batchReviewNext" class="subtle-button" type="button" title="下一组">→</button>
+                </div>
+              </header>
+              <div class="batch-review-compare">
+                <article class="batch-review-image-panel">
+                  <div class="batch-review-image-label"><strong>原始房间</strong><span>结构与镜头依据</span></div>
+                  <div class="batch-review-image-shell">
+                    <img id="batchReviewSourceImage" alt="批量测试原始房间" hidden />
+                    <span id="batchReviewSourceEmpty">等待案例输入</span>
+                  </div>
+                </article>
+                <article class="batch-review-image-panel">
+                  <div class="batch-review-image-label"><strong>最终结果</strong><span id="batchReviewResultStatus">等待生成</span></div>
+                  <div class="batch-review-image-shell">
+                    <img id="batchReviewResultImage" alt="批量测试最终结果" hidden />
+                    <span id="batchReviewResultEmpty">等待生成</span>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <aside class="batch-review-inspector">
+              <section>
+                <h3>案例信息</h3>
+                <div id="batchReviewMeta" class="batch-review-meta">尚未选择案例</div>
+              </section>
+              <label class="batch-review-rating" for="batchReviewRating">
+                <span>人工评价</span>
+                <select id="batchReviewRating">
+                  <option value="">未评价</option>
+                  <option value="pass">可用</option>
+                  <option value="usable">基本可用</option>
+                  <option value="weak">基本不可用</option>
+                  <option value="fail">不可用</option>
+                </select>
+              </label>
+              <section>
+                <h3>点位与参考输入</h3>
+                <div id="batchReviewReferences" class="batch-review-references">暂无输入</div>
+              </section>
+              <details class="batch-review-details">
+                <summary>最终发送提示词</summary>
+                <pre id="batchReviewPrompt">尚未生成</pre>
+              </details>
+              <details class="batch-review-details">
+                <summary>任务快照</summary>
+                <pre id="batchReviewSnapshot">{}</pre>
+              </details>
+            </aside>
+          </div>
+        </section>
+
+        <section class="batch-queue-panel">
+          <div class="batch-results-heading">
+            <div>
+              <span class="eyebrow">TASK QUEUE</span>
+              <h2>任务明细</h2>
+            </div>
+            <span id="batchIdLabel" class="tiny-label">未创建批次</span>
+          </div>
+          <div id="batchQueueList" class="batch-queue-list">
+            <div class="batch-results-empty">暂无任务</div>
+          </div>
+        </section>
+      </main>
+
+      <main id="historyPage" class="history-page" hidden>
+        <header class="history-page-header">
+          <div>
+            <span class="eyebrow">GENERATION ARCHIVE</span>
+            <h1 id="historyPageTitle">生成记录</h1>
+            <p id="historyPageDescription">记录保存在当前浏览器本地，包含原始房间图、点位图、商品图、风格依据、生成结果、模型版本与最终发送提示词，可直接进行忠实度核对。</p>
+          </div>
+          <div class="history-page-actions">
+            <span id="historyCount" class="tiny-label">0 条</span>
+            <button id="refreshHistory" class="subtle-button" type="button">刷新记录</button>
+            <a class="history-back-link" href="#workspace">返回工作台</a>
+          </div>
+        </header>
+        <section class="history-filter-bar" aria-label="生成记录筛选">
+          <label class="history-filter-field" for="historyRoomFilter">
+            <span>房间类型</span>
+            <select id="historyRoomFilter">
+              <option value="">全部房间</option>
+            </select>
+          </label>
+          <label class="history-filter-field" for="historyStyleFilter">
+            <span>风格</span>
+            <select id="historyStyleFilter">
+              <option value="">全部风格</option>
+            </select>
+          </label>
+          <label class="history-filter-field history-filter-field-batch" for="historyPromptBatchFilter">
+            <span>提示词批次</span>
+            <select id="historyPromptBatchFilter">
+              <option value="">全部批次</option>
+            </select>
+          </label>
+          <button id="clearHistoryFilters" class="subtle-button history-filter-clear" type="button">清除筛选</button>
+        </section>
+        <section class="history-page-surface" aria-label="生成记录列表">
+          <div id="historyList" class="generation-history-list">
+            <div class="history-empty">暂无记录</div>
+          </div>
+        </section>
+      </main>
+
+    </div>
+  <script type="module" src="app.js?v=20261127-history-scroll-lock"></script>
+  </body>
+</html>

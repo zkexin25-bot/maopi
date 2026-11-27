@@ -1,0 +1,8 @@
+{
+  "name": "rough-image-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "毛坯生图工作台 Demo，支持 OpenAI 兼容 API",
+  "type": "module",
+  "scripts": { "start": "node server.mjs" }
+}
