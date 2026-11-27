@@ -1,0 +1,3407 @@
+{
+  "schemaVersion": 1,
+  "id": "fixed-v1",
+  "fixedAt": 1795661974478,
+  "preset": "full50",
+  "activeCaseId": "TC-049",
+  "selectedStyleKeys": [
+    "new-chinese@1"
+  ],
+  "repeat": "1",
+  "size": "source",
+  "cases": [
+    {
+      "id": "TC-001",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "客厅",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "沙发",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-001 客厅14.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "客厅",
+        "hotspots": [
+          {
+            "id": 3,
+            "x": 80.28673835125448,
+            "y": 85.06571087216248,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%886.jfif",
+            "productName": "沙发组合6.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "manual": true,
+          "fileName": "沙发组合6.jfif",
+          "relativeName": "沙发组合6.jfif",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%886.jfif",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-002",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "厨房",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "灶台/冰箱",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-002厨房1.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "厨房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 80.96012357221252,
+            "y": 69.46129691167953,
+            "prompt": "在此处布置灶台",
+            "productUrl": "/api/product-library/image?name=%E6%8A%BD%E6%B2%B9%E7%83%9F%E6%9C%BA1.jpg",
+            "productName": "抽油烟机1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 49.74188041136539,
+            "y": 59.70549678363465,
+            "prompt": "在此处布置冰箱",
+            "productUrl": "/api/product-library/image?name=%E5%86%B0%E7%AE%B1.jpg",
+            "productName": "冰箱.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "灶台",
+          "matched": true,
+          "manual": true,
+          "fileName": "抽油烟机1.jpg",
+          "relativeName": "抽油烟机1.jpg",
+          "url": "/api/product-library/image?name=%E6%8A%BD%E6%B2%B9%E7%83%9F%E6%9C%BA1.jpg",
+          "candidateCount": 1
+        },
+        {
+          "point": 2,
+          "term": "冰箱",
+          "matched": true,
+          "fileName": "冰箱.jpg",
+          "relativeName": "冰箱.jpg",
+          "url": "/api/product-library/image?name=%E5%86%B0%E7%AE%B1.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-003",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "卧室",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "书桌/床",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-003卧室9.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "卧室",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 48.70127230600382,
+            "y": 41.75482454803207,
+            "prompt": "在此处布置书桌",
+            "productUrl": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.jfif",
+            "productName": "书桌2.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 13.320596723710418,
+            "y": 54.04713270936862,
+            "prompt": "在此处布置床",
+            "productUrl": "/api/product-library/image?name=%E5%8F%8C%E4%BA%BA%E5%BA%8A3.png",
+            "productName": "双人床3.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "书桌",
+          "matched": true,
+          "fileName": "书桌2.jfif",
+          "relativeName": "书桌2.jfif",
+          "url": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.jfif",
+          "candidateCount": 2
+        },
+        {
+          "point": 2,
+          "term": "床",
+          "matched": true,
+          "fileName": "上下床.jfif",
+          "relativeName": "上下床.jfif",
+          "url": "/api/product-library/image?name=%E4%B8%8A%E4%B8%8B%E5%BA%8A.jfif",
+          "candidateCount": 15
+        }
+      ]
+    },
+    {
+      "id": "TC-004",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "卫生间",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "洗手台/淋浴房",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-004卫浴.png",
+        "sceneMode": "rough_shell",
+        "roomType": "卫生间",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 82.52103573025487,
+            "y": 76.6591691282079,
+            "prompt": "在此处布置洗手台",
+            "productUrl": "/api/product-library/image?name=%E6%B4%97%E6%89%8B%E5%8F%B02.jpg",
+            "productName": "洗手台2.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 50.522336490386564,
+            "y": 60.0092138424433,
+            "prompt": "在此处布置淋浴房",
+            "productUrl": "/api/product-library/image?name=%E6%B7%8B%E6%B5%B4%E6%88%BF1.jpg",
+            "productName": "淋浴房1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "洗手台",
+          "matched": true,
+          "fileName": "洗手台2.jpg",
+          "relativeName": "洗手台2.jpg",
+          "url": "/api/product-library/image?name=%E6%B4%97%E6%89%8B%E5%8F%B02.jpg",
+          "candidateCount": 2
+        },
+        {
+          "point": 2,
+          "term": "淋浴房",
+          "matched": true,
+          "fileName": "淋浴房1.jpg",
+          "relativeName": "淋浴房1.jpg",
+          "url": "/api/product-library/image?name=%E6%B7%8B%E6%B5%B4%E6%88%BF1.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-005",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "玄关",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "入户柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-004卫浴.png",
+        "sceneMode": "rough_shell",
+        "roomType": "卫生间",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 82.52103573025487,
+            "y": 76.6591691282079,
+            "prompt": "在此处布置洗手台",
+            "productUrl": "/api/product-library/image?name=%E7%9F%AE%E6%9F%9C.png",
+            "productName": "矮柜.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 50.522336490386564,
+            "y": 60.0092138424433,
+            "prompt": "在此处布置淋浴房",
+            "productUrl": "/api/product-library/image?name=%E8%A3%85%E9%A5%B0%E5%87%B3.png",
+            "productName": "装饰凳.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "入户柜",
+          "matched": true,
+          "fileName": "矮柜.png",
+          "relativeName": "矮柜.png",
+          "url": "/api/product-library/image?name=%E7%9F%AE%E6%9F%9C.png",
+          "candidateCount": 1
+        },
+        {
+          "point": 2,
+          "term": "",
+          "matched": true,
+          "manual": true,
+          "fileName": "装饰凳.png",
+          "relativeName": "装饰凳.png",
+          "url": "/api/product-library/image?name=%E8%A3%85%E9%A5%B0%E5%87%B3.png",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-006",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "厨房",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "炉灶",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-006厨房2.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "厨房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 12.186379928315413,
+            "y": 87.61449621664676,
+            "prompt": "在此处布置炉灶",
+            "productUrl": "/api/product-library/image?name=%E7%82%89%E7%81%B61.jpg",
+            "productName": "炉灶1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "炉灶",
+          "matched": true,
+          "fileName": "炉灶1.jpg",
+          "relativeName": "炉灶1.jpg",
+          "url": "/api/product-library/image?name=%E7%82%89%E7%81%B61.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-007",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "阳台",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "阳台洗手台",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-007 阳台.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "阳台",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 44.27868785821715,
+            "y": 50.35681610247027,
+            "prompt": "在此处布置阳台洗手台",
+            "productUrl": "/api/product-library/image?name=%E9%98%B3%E5%8F%B0%E5%8A%9F%E8%83%BD%E6%9F%9C.jpg",
+            "productName": "阳台功能柜.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "阳台洗手台",
+          "matched": true,
+          "fileName": "阳台功能柜.jpg",
+          "relativeName": "阳台功能柜.jpg",
+          "url": "/api/product-library/image?name=%E9%98%B3%E5%8F%B0%E5%8A%9F%E8%83%BD%E6%9F%9C.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-008",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "客厅",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "电视机/沙发",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-008 客厅4.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "客厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 43.18996415770609,
+            "y": 62.365591397849464,
+            "prompt": "在此处布置电视机",
+            "productUrl": "/api/product-library/image?name=%E7%94%B5%E8%A7%86%E6%9C%BA%E6%9F%9C3.png",
+            "productName": "电视机柜3.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 44.623655913978496,
+            "y": 89.6057347670251,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%884.jfif",
+            "productName": "沙发组合4.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "电视机",
+          "matched": true,
+          "fileName": "电视机柜3.png",
+          "relativeName": "电视机柜3.png",
+          "url": "/api/product-library/image?name=%E7%94%B5%E8%A7%86%E6%9C%BA%E6%9F%9C3.png",
+          "candidateCount": 1
+        },
+        {
+          "point": 2,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "沙发组合4.jfif",
+          "relativeName": "沙发组合4.jfif",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%884.jfif",
+          "candidateCount": 21
+        }
+      ]
+    },
+    {
+      "id": "TC-009",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "客厅",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "沙发",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-009 客厅.jpeg",
+        "sceneMode": "rough_shell",
+        "roomType": "客厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 70.07168458781362,
+            "y": 70.48984468339306,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E5%A4%9A%E4%BA%BA%E6%B2%99%E5%8F%91.png",
+            "productName": "多人沙发.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "多人沙发.png",
+          "relativeName": "多人沙发.png",
+          "url": "/api/product-library/image?name=%E5%A4%9A%E4%BA%BA%E6%B2%99%E5%8F%91.png",
+          "candidateCount": 21
+        }
+      ]
+    },
+    {
+      "id": "TC-010",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "客餐厅",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "餐桌/沙发",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-010客餐厅.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "客餐厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 41.156863542132434,
+            "y": 61.07130880156093,
+            "prompt": "在此处布置餐桌",
+            "productUrl": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C.png",
+            "productName": "餐桌.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 92.66696475753018,
+            "y": 81.94872107557697,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%883.png",
+            "productName": "沙发组合3.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "餐桌",
+          "matched": true,
+          "fileName": "餐桌.png",
+          "relativeName": "餐桌.png",
+          "url": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C.png",
+          "candidateCount": 4
+        },
+        {
+          "point": 2,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "沙发组合3.png",
+          "relativeName": "沙发组合3.png",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%883.png",
+          "candidateCount": 21
+        }
+      ]
+    },
+    {
+      "id": "TC-011",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "客厅",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "沙发、茶几",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-011精装客厅3.png.jfif",
+        "sceneMode": "finished_empty",
+        "roomType": "客厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 31.01093451485712,
+            "y": 64.38828084509619,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%882.png",
+            "productName": "沙发组合2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 55.98552904353482,
+            "y": 70.6319929270449,
+            "prompt": "在此处布置茶几",
+            "productUrl": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0.png",
+            "productName": "茶几.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "沙发组合2.png",
+          "relativeName": "沙发组合2.png",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%882.png",
+          "candidateCount": 21
+        },
+        {
+          "point": 2,
+          "term": "茶几",
+          "matched": true,
+          "fileName": "茶几.png",
+          "relativeName": "茶几.png",
+          "url": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0.png",
+          "candidateCount": 4
+        }
+      ]
+    },
+    {
+      "id": "TC-012",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "客餐厅",
+      "pointCount": 3,
+      "inputMode": "image",
+      "productCategory": "沙发、茶几，餐桌",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-012精装客餐厅3.jfif",
+        "sceneMode": "finished_empty",
+        "roomType": "客餐厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 48.38709677419355,
+            "y": 81.85603807257584,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%885.jfif",
+            "productName": "沙发组合5.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 48.5663082437276,
+            "y": 95.18143961927424,
+            "prompt": "在此处布置茶几",
+            "productUrl": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0%E6%A1%8C2.png",
+            "productName": "茶几桌2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 3,
+            "x": 48.74551971326165,
+            "y": 69.07453046655903,
+            "prompt": "在此处布置餐桌",
+            "productUrl": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C.png",
+            "productName": "餐桌.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "沙发组合5.jfif",
+          "relativeName": "沙发组合5.jfif",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%885.jfif",
+          "candidateCount": 21
+        },
+        {
+          "point": 2,
+          "term": "茶几",
+          "matched": true,
+          "fileName": "茶几桌2.png",
+          "relativeName": "茶几桌2.png",
+          "url": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0%E6%A1%8C2.png",
+          "candidateCount": 4
+        },
+        {
+          "point": 3,
+          "term": "餐桌",
+          "matched": true,
+          "fileName": "餐桌.png",
+          "relativeName": "餐桌.png",
+          "url": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C.png",
+          "candidateCount": 4
+        }
+      ]
+    },
+    {
+      "id": "TC-013",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "卧室",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "床",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-013精装卧室.png",
+        "sceneMode": "finished_empty",
+        "roomType": "卧室",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 34.13275883094183,
+            "y": 58.72991677083016,
+            "prompt": "在此处布置床",
+            "productUrl": "/api/product-library/image?name=%E5%BA%8A3.jpg",
+            "productName": "床3.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "床",
+          "matched": true,
+          "fileName": "床组合.jfif",
+          "relativeName": "床组合.jfif",
+          "url": "/api/product-library/image?name=%E5%BA%8A%E7%BB%84%E5%90%88.jfif",
+          "candidateCount": 15
+        }
+      ]
+    },
+    {
+      "id": "TC-014",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "卧室",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "儿童床",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-014精装卧室.png.jfif",
+        "sceneMode": "finished_empty",
+        "roomType": "卧室",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 55.017921146953405,
+            "y": 70.96774193548387,
+            "prompt": "在此处布置儿童床",
+            "productUrl": "/api/product-library/image?name=%E5%A5%B3%E5%AD%A9%E5%BA%8A.jpg",
+            "productName": "女孩床.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "儿童床",
+          "matched": true,
+          "manual": true,
+          "fileName": "女孩床.jpg",
+          "relativeName": "女孩床.jpg",
+          "url": "/api/product-library/image?name=%E5%A5%B3%E5%AD%A9%E5%BA%8A.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-015",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "卫生间",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "马桶",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-015精装浴室2.png",
+        "sceneMode": "finished_empty",
+        "roomType": "卫生间",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 50.00203243770578,
+            "y": 75.3231719081613,
+            "prompt": "在此处布置马桶",
+            "productUrl": "/api/product-library/image?name=%E9%A9%AC%E6%A1%B61.jpg",
+            "productName": "马桶1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "马桶",
+          "matched": true,
+          "fileName": "马桶1.jpg",
+          "relativeName": "马桶1.jpg",
+          "url": "/api/product-library/image?name=%E9%A9%AC%E6%A1%B61.jpg",
+          "candidateCount": 2
+        }
+      ]
+    },
+    {
+      "id": "TC-016",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "电竞房",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "电竞桌",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-016精装电竞房.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "电竞房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 20.60485346124141,
+            "y": 81.55848907045517,
+            "prompt": "在此处布置电竞桌",
+            "productUrl": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.png",
+            "productName": "书桌2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "电竞桌",
+          "matched": true,
+          "fileName": "电竞桌椅.jpg",
+          "relativeName": "电竞桌椅.jpg",
+          "url": "/api/product-library/image?name=%E7%94%B5%E7%AB%9E%E6%A1%8C%E6%A4%85.jpg",
+          "candidateCount": 2
+        }
+      ]
+    },
+    {
+      "id": "TC-017",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "书房",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "书桌、床",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-017精装书房.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "书房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 19.824397382220234,
+            "y": 89.55824517545197,
+            "prompt": "在此处布置书桌",
+            "productUrl": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.png",
+            "productName": "书桌2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 32.571846672899476,
+            "y": 78.04640102435901,
+            "prompt": "在此处布置床",
+            "productUrl": "/api/product-library/image?name=%E5%8F%8C%E4%BA%BA%E5%BA%8A5.png",
+            "productName": "双人床5.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "书桌",
+          "matched": true,
+          "fileName": "书桌2.png",
+          "relativeName": "书桌2.png",
+          "url": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.png",
+          "candidateCount": 2
+        },
+        {
+          "point": 2,
+          "term": "床",
+          "matched": true,
+          "manual": true,
+          "fileName": "双人床5.png",
+          "relativeName": "双人床5.png",
+          "url": "/api/product-library/image?name=%E5%8F%8C%E4%BA%BA%E5%BA%8A5.png",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-018",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "阳台",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "阳台洗衣柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-018 精装阳台.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "阳台",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 70.03373846591602,
+            "y": 61.02206470789985,
+            "prompt": "在此处布置阳台洗衣柜",
+            "productUrl": "/api/product-library/image?name=%E9%98%B3%E5%8F%B0%E6%B4%97%E8%A1%A3%E6%9F%9C4.jpg",
+            "productName": "阳台洗衣柜4.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "阳台洗衣柜",
+          "matched": true,
+          "fileName": "阳台洗衣柜4.jpg",
+          "relativeName": "阳台洗衣柜4.jpg",
+          "url": "/api/product-library/image?name=%E9%98%B3%E5%8F%B0%E6%B4%97%E8%A1%A3%E6%9F%9C4.jpg",
+          "candidateCount": 4
+        }
+      ]
+    },
+    {
+      "id": "TC-019",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "女孩房",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "上下床",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-019 精装女孩房.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "女孩房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 47.14036014796147,
+            "y": 63.80293283741349,
+            "prompt": "在此处布置上下床",
+            "productUrl": "/api/product-library/image?name=%E5%A5%B3%E5%AD%A9%E5%BA%8A.jpg",
+            "productName": "女孩床.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "上下床",
+          "matched": true,
+          "manual": true,
+          "fileName": "女孩床.jpg",
+          "relativeName": "女孩床.jpg",
+          "url": "/api/product-library/image?name=%E5%A5%B3%E5%AD%A9%E5%BA%8A.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-020",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "厨房",
+      "pointCount": 3,
+      "inputMode": "image",
+      "productCategory": "灶台/冰箱/洗碗池",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-020厨房.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "厨房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 9.67846835494492,
+            "y": 75.50989299106735,
+            "prompt": "在此处布置灶台",
+            "productUrl": "/api/product-library/image?name=%E6%A9%B1%E6%9F%9C1.jpg",
+            "productName": "橱柜1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 87.46392423072233,
+            "y": 84.87546111399043,
+            "prompt": "在此处布置冰箱",
+            "productUrl": "/api/product-library/image?name=%E5%86%B0%E7%AE%B1.jpg",
+            "productName": "冰箱.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 3,
+            "x": 49.481728385025,
+            "y": 90.33870918569555,
+            "prompt": "在此处布置洗手台",
+            "productUrl": "/api/product-library/image?name=%E6%B4%97%E7%A2%97%E6%B1%A01.jpg",
+            "productName": "洗碗池1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "",
+          "matched": true,
+          "manual": true,
+          "fileName": "炉灶1.jpg",
+          "relativeName": "炉灶1.jpg",
+          "url": "/api/product-library/image?name=%E7%82%89%E7%81%B61.jpg",
+          "candidateCount": 1
+        },
+        {
+          "point": 2,
+          "term": "",
+          "matched": true,
+          "manual": true,
+          "fileName": "冰箱.jpg",
+          "relativeName": "冰箱.jpg",
+          "url": "/api/product-library/image?name=%E5%86%B0%E7%AE%B1.jpg",
+          "candidateCount": 1
+        },
+        {
+          "point": 3,
+          "term": "",
+          "matched": true,
+          "manual": true,
+          "fileName": "洗碗池1.jpg",
+          "relativeName": "洗碗池1.jpg",
+          "url": "/api/product-library/image?name=%E6%B4%97%E7%A2%97%E6%B1%A01.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-021",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "女孩房",
+      "pointCount": 3,
+      "inputMode": "image",
+      "productCategory": "儿童床/书桌/衣柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-021 女孩房.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "女孩房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 31.271086541197512,
+            "y": 65.14292679953678,
+            "prompt": "在此处布置儿童床",
+            "productUrl": "/api/product-library/image?name=%E5%84%BF%E7%AB%A5%E5%BA%8A%E5%A4%B4%E6%9F%9C.jpg",
+            "productName": "儿童床头柜.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 82.26088370391447,
+            "y": 78.60059730602792,
+            "prompt": "在此处布置书桌",
+            "productUrl": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.png",
+            "productName": "书桌2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 3,
+            "x": 3,
+            "y": 85.42695191076979,
+            "prompt": "在此处布置衣柜",
+            "productUrl": "/api/product-library/image?name=%E5%A5%B3%E5%AD%A9%E5%BA%8A2.jpg",
+            "productName": "女孩床2.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gemini-nano-banana-2.1",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "儿童床",
+          "matched": true,
+          "fileName": "儿童床头柜 (2).jpg",
+          "relativeName": "儿童床头柜 (2).jpg",
+          "url": "/api/product-library/image?name=%E5%84%BF%E7%AB%A5%E5%BA%8A%E5%A4%B4%E6%9F%9C%20(2).jpg",
+          "candidateCount": 2
+        },
+        {
+          "point": 2,
+          "term": "书桌",
+          "matched": true,
+          "fileName": "书桌2.png",
+          "relativeName": "书桌2.png",
+          "url": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.png",
+          "candidateCount": 2
+        },
+        {
+          "point": 3,
+          "term": "衣柜",
+          "matched": true,
+          "manual": true,
+          "fileName": "女孩床2.jpg",
+          "relativeName": "女孩床2.jpg",
+          "url": "/api/product-library/image?name=%E5%A5%B3%E5%AD%A9%E5%BA%8A2.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-022",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "老人房",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "床",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-022老人房.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "老人房",
+        "hotspots": [
+          {
+            "id": 4,
+            "x": 49.481728385025,
+            "y": 64.19316484253528,
+            "prompt": "在此处布置床",
+            "productUrl": "/api/product-library/image?name=%E5%8F%8C%E4%BA%BA%E5%BA%8A4.png",
+            "productName": "双人床4.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "床",
+          "matched": true,
+          "manual": true,
+          "fileName": "双人床4.png",
+          "relativeName": "双人床4.png",
+          "url": "/api/product-library/image?name=%E5%8F%8C%E4%BA%BA%E5%BA%8A4.png",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-023",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "厨房",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "灶台/洗碗台",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.6-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-023 衣帽间.jpeg",
+        "sceneMode": "rough_shell",
+        "roomType": "厨房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 20.865005487581804,
+            "y": 71.2173409347276,
+            "prompt": "在此处布置灶台",
+            "productUrl": "/api/product-library/image?name=%E6%A9%B1%E6%9F%9C.jpg",
+            "productName": "橱柜.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 65.61115401812934,
+            "y": 81.94872107557697,
+            "prompt": "在此处布置灶台",
+            "productUrl": "/api/product-library/image?name=%E6%B4%97%E7%A2%97%E6%B1%A01.jpg",
+            "productName": "洗碗池1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.6-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "灶台",
+          "matched": true,
+          "fileName": "橱柜.jpg",
+          "relativeName": "橱柜.jpg",
+          "url": "/api/product-library/image?name=%E6%A9%B1%E6%9F%9C.jpg",
+          "candidateCount": 2
+        },
+        {
+          "point": 2,
+          "term": "洗碗台",
+          "matched": true,
+          "manual": true,
+          "fileName": "洗碗池1.jpg",
+          "relativeName": "洗碗池1.jpg",
+          "url": "/api/product-library/image?name=%E6%B4%97%E7%A2%97%E6%B1%A01.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-024",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "书房",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "书桌组合",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-024 男孩房.png",
+        "sceneMode": "rough_shell",
+        "roomType": "书房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 51.30279256940775,
+            "y": 58.72991677083016,
+            "prompt": "在此处布置书桌",
+            "productUrl": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.jfif",
+            "productName": "书桌2.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Mid-Century@1",
+        "selectedModelId": "doubao-seedream-5.0-pro",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "",
+          "matched": true,
+          "manual": true,
+          "fileName": "书桌2.jfif",
+          "relativeName": "书桌2.jfif",
+          "url": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.jfif",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-025",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "电竞房",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "电竞桌",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-025 电竞房.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "电竞房",
+        "hotspots": [
+          {
+            "id": 3,
+            "x": 57.80659322791757,
+            "y": 69.85152891680131,
+            "prompt": "在此处布置电竞桌",
+            "productUrl": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.png",
+            "productName": "书桌2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "America@1",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "电竞桌",
+          "matched": true,
+          "fileName": "电竞桌椅.jpg",
+          "relativeName": "电竞桌椅.jpg",
+          "url": "/api/product-library/image?name=%E7%94%B5%E7%AB%9E%E6%A1%8C%E6%A4%85.jpg",
+          "candidateCount": 2
+        }
+      ]
+    },
+    {
+      "id": "TC-026",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "阳台",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "阳台洗衣柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-026 阳台.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "阳台",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 39.85610341043047,
+            "y": 61.57041199645725,
+            "prompt": "在此处布置儿童床",
+            "productUrl": "/api/product-library/image?name=%E9%98%B3%E5%8F%B0%E6%B4%97%E8%A1%A3%E6%9F%9C3.jpg",
+            "productName": "阳台洗衣柜3.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "阳台洗衣柜",
+          "matched": true,
+          "fileName": "阳台洗衣柜3.jpg",
+          "relativeName": "阳台洗衣柜3.jpg",
+          "url": "/api/product-library/image?name=%E9%98%B3%E5%8F%B0%E6%B4%97%E8%A1%A3%E6%9F%9C3.jpg",
+          "candidateCount": 4
+        }
+      ]
+    },
+    {
+      "id": "TC-027",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "餐厅",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "餐桌组合",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-027 餐厅.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "餐厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 71.85480265029877,
+            "y": 78.63174903204171,
+            "prompt": "在此处布置洗手台",
+            "productUrl": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C%E6%A4%85.png",
+            "productName": "餐桌椅.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "餐桌组合",
+          "matched": true,
+          "manual": true,
+          "fileName": "餐桌椅.png",
+          "relativeName": "餐桌椅.png",
+          "url": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C%E6%A4%85.png",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-028",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "客餐厅",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "沙发",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-028 客餐厅.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "客餐厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 92.1146953405018,
+            "y": 74.07407407407408,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%913.png",
+            "productName": "沙发3.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "doubao-seedream-5.0-pro",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "沙发3.png",
+          "relativeName": "沙发3.png",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%913.png",
+          "candidateCount": 21
+        }
+      ]
+    },
+    {
+      "id": "TC-029",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "客厅",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "沙发/茶几",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-029客厅.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "客厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 45.57944798991911,
+            "y": 92.48498521386543,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E4%B8%89%E4%BA%BA%E6%B2%99%E5%8F%911.png",
+            "productName": "三人沙发1.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 48.18096825332304,
+            "y": 73.75384896801927,
+            "prompt": "在此处布置茶几",
+            "productUrl": "/api/product-library/image?name=%E8%8C%B6%E5%87%A01.png",
+            "productName": "茶几1.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gemini-nano-banana-2.1",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "三人沙发1.png",
+          "relativeName": "三人沙发1.png",
+          "url": "/api/product-library/image?name=%E4%B8%89%E4%BA%BA%E6%B2%99%E5%8F%911.png",
+          "candidateCount": 21
+        },
+        {
+          "point": 2,
+          "term": "茶几",
+          "matched": true,
+          "fileName": "茶几1.png",
+          "relativeName": "茶几1.png",
+          "url": "/api/product-library/image?name=%E8%8C%B6%E5%87%A01.png",
+          "candidateCount": 4
+        }
+      ]
+    },
+    {
+      "id": "TC-030",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "电竞房",
+      "pointCount": 3,
+      "inputMode": "image",
+      "productCategory": "电竞桌/电竞椅/收纳柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-030电竞房.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "电竞房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 18.783789276858663,
+            "y": 53.46178470168592,
+            "prompt": "在此处布置电竞桌",
+            "productUrl": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.png",
+            "productName": "书桌2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 48.70127230600382,
+            "y": 45.85226060181092,
+            "prompt": "在此处布置电竞椅",
+            "productUrl": "/api/product-library/image?name=%E8%A3%85%E9%A5%B0%E6%A4%85.png",
+            "productName": "装饰椅.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 3,
+            "x": 80.43981951953172,
+            "y": 60.681076796439136,
+            "prompt": "在此处布置收纳柜",
+            "productUrl": "/api/product-library/image?name=%E7%9F%AE%E6%9F%9C.png",
+            "productName": "矮柜.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "电竞桌",
+          "matched": true,
+          "fileName": "电竞桌椅.jpg",
+          "relativeName": "电竞桌椅.jpg",
+          "url": "/api/product-library/image?name=%E7%94%B5%E7%AB%9E%E6%A1%8C%E6%A4%85.jpg",
+          "candidateCount": 2
+        },
+        {
+          "point": 2,
+          "term": "电竞椅",
+          "matched": true,
+          "fileName": "装饰椅.png",
+          "relativeName": "装饰椅.png",
+          "url": "/api/product-library/image?name=%E8%A3%85%E9%A5%B0%E6%A4%85.png",
+          "candidateCount": 1
+        },
+        {
+          "point": 3,
+          "term": "收纳柜",
+          "matched": true,
+          "fileName": "矮柜.png",
+          "relativeName": "矮柜.png",
+          "url": "/api/product-library/image?name=%E7%9F%AE%E6%9F%9C.png",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-031",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "衣帽间",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "衣柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-031 衣帽间.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "衣帽间",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 41.41701556847283,
+            "y": 71.8026889424103,
+            "prompt": "在此处布置衣柜",
+            "productUrl": "/api/product-library/image?name=%E8%A1%A3%E5%B8%BD%E6%9F%9C.jpg",
+            "productName": "衣帽柜.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Bauhaus@1",
+        "selectedModelId": "gpt-image-2.6-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "衣柜",
+          "matched": true,
+          "manual": true,
+          "fileName": "衣帽柜.jpg",
+          "relativeName": "衣帽柜.jpg",
+          "url": "/api/product-library/image?name=%E8%A1%A3%E5%B8%BD%E6%9F%9C.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-032",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "玄关",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "鞋柜/换鞋凳",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-032 玄关.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "玄关",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 34.587813620071685,
+            "y": 80.52568697729988,
+            "prompt": "在此处布置鞋柜",
+            "productUrl": "/api/product-library/image?name=%E7%9F%AE%E6%9F%9C.png",
+            "productName": "矮柜.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 8.60215053763441,
+            "y": 96,
+            "prompt": "在此处布置换鞋凳",
+            "productUrl": "/api/product-library/image?name=%E8%A3%85%E9%A5%B0%E5%87%B3.png",
+            "productName": "装饰凳.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "doubao-seedream-5.0-pro",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "鞋柜",
+          "matched": true,
+          "fileName": "鞋柜.jpg",
+          "relativeName": "鞋柜.jpg",
+          "url": "/api/product-library/image?name=%E9%9E%8B%E6%9F%9C.jpg",
+          "candidateCount": 1
+        },
+        {
+          "point": 2,
+          "term": "换鞋凳",
+          "matched": true,
+          "manual": true,
+          "fileName": "装饰凳.png",
+          "relativeName": "装饰凳.png",
+          "url": "/api/product-library/image?name=%E8%A3%85%E9%A5%B0%E5%87%B3.png",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-033",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "卫生间",
+      "pointCount": 3,
+      "inputMode": "image",
+      "productCategory": "洗手台/淋浴房/马桶",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-033 卫生间.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "卫生间",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 92.831541218638,
+            "y": 96.7741935483871,
+            "prompt": "在此处布置洗手台",
+            "productUrl": "/api/product-library/image?name=%E6%B4%97%E6%89%8B%E5%8F%B02.jpg",
+            "productName": "洗手台2.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 46.95340501792115,
+            "y": 81.72043010752688,
+            "prompt": "在此处布置淋浴房",
+            "productUrl": "/api/product-library/image?name=%E6%B7%8B%E6%B5%B4%E6%88%BF1.jpg",
+            "productName": "淋浴房1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 3,
+            "x": 76.88172043010752,
+            "y": 86.97729988052568,
+            "prompt": "在此处布置马桶",
+            "productUrl": "/api/product-library/image?name=%E9%A9%AC%E6%A1%B61.jpg",
+            "productName": "马桶1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "European Interior Style@1",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "洗手台",
+          "matched": true,
+          "fileName": "洗手台2.jpg",
+          "relativeName": "洗手台2.jpg",
+          "url": "/api/product-library/image?name=%E6%B4%97%E6%89%8B%E5%8F%B02.jpg",
+          "candidateCount": 2
+        },
+        {
+          "point": 2,
+          "term": "淋浴房",
+          "matched": true,
+          "fileName": "淋浴房1.jpg",
+          "relativeName": "淋浴房1.jpg",
+          "url": "/api/product-library/image?name=%E6%B7%8B%E6%B5%B4%E6%88%BF1.jpg",
+          "candidateCount": 1
+        },
+        {
+          "point": 3,
+          "term": "马桶",
+          "matched": true,
+          "fileName": "马桶1.jpg",
+          "relativeName": "马桶1.jpg",
+          "url": "/api/product-library/image?name=%E9%A9%AC%E6%A1%B61.jpg",
+          "candidateCount": 2
+        }
+      ]
+    },
+    {
+      "id": "TC-034",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "厨房",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "橱柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-034 厨房.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "厨房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 29.18987033047437,
+            "y": 74.33919697570197,
+            "prompt": "在此处布置橱柜",
+            "productUrl": "/api/product-library/image?name=%E6%8A%BD%E6%B2%B9%E7%83%9F%E6%9C%BA.jpg",
+            "productName": "抽油烟机.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "new-chinese@1",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "橱柜",
+          "matched": true,
+          "manual": true,
+          "fileName": "抽油烟机.jpg",
+          "relativeName": "抽油烟机.jpg",
+          "url": "/api/product-library/image?name=%E6%8A%BD%E6%B2%B9%E7%83%9F%E6%9C%BA.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-035",
+      "included": true,
+      "sceneMode": "rough_shell",
+      "roomType": "卫生间",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "洗手台/淋浴房",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-rough-shell-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-035  卫生间.jpg",
+        "sceneMode": "rough_shell",
+        "roomType": "卫生间",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 26.588350067070444,
+            "y": 82.72918508582056,
+            "prompt": "在此处布置洗手台",
+            "productUrl": "/api/product-library/image?name=%E6%B4%97%E6%89%8B%E5%8F%B02.jpg",
+            "productName": "洗手台2.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 56.24568106987521,
+            "y": 70.82710892960581,
+            "prompt": "在此处布置淋浴房",
+            "productUrl": "/api/product-library/image?name=%E6%B7%8B%E6%B5%B4%E6%88%BF1.jpg",
+            "productName": "淋浴房1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Mid-Century@1",
+        "selectedModelId": "gpt-image-2.6-sunburst",
+        "agent": {
+          "name": "毛坯生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取原图、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "洗手台",
+          "matched": true,
+          "fileName": "洗手台2.jpg",
+          "relativeName": "洗手台2.jpg",
+          "url": "/api/product-library/image?name=%E6%B4%97%E6%89%8B%E5%8F%B02.jpg",
+          "candidateCount": 2
+        },
+        {
+          "point": 2,
+          "term": "淋浴房",
+          "matched": true,
+          "fileName": "淋浴房1.jpg",
+          "relativeName": "淋浴房1.jpg",
+          "url": "/api/product-library/image?name=%E6%B7%8B%E6%B5%B4%E6%88%BF1.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-036",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "客餐厅",
+      "pointCount": 3,
+      "inputMode": "image",
+      "productCategory": "沙发/茶几/餐桌椅",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-036精装客餐厅3.png.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "客餐厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 52.867383512544805,
+            "y": 69.05615292712068,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%882.png",
+            "productName": "沙发组合2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 47.132616487455195,
+            "y": 66.18876941457586,
+            "prompt": "在此处布置茶几",
+            "productUrl": "/api/product-library/image?name=%E8%8C%B6%E5%87%A01.png",
+            "productName": "茶几1.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 3,
+            "x": 85.84229390681004,
+            "y": 79.80884109916367,
+            "prompt": "在此处布置餐桌椅",
+            "productUrl": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C%E6%A4%85.png",
+            "productName": "餐桌椅.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "America@1",
+        "selectedModelId": "doubao-seedream-5.0-pro",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "沙发组合2.png",
+          "relativeName": "沙发组合2.png",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%882.png",
+          "candidateCount": 21
+        },
+        {
+          "point": 2,
+          "term": "茶几",
+          "matched": true,
+          "fileName": "茶几1.png",
+          "relativeName": "茶几1.png",
+          "url": "/api/product-library/image?name=%E8%8C%B6%E5%87%A01.png",
+          "candidateCount": 4
+        },
+        {
+          "point": 3,
+          "term": "餐桌椅",
+          "matched": true,
+          "fileName": "餐桌椅.png",
+          "relativeName": "餐桌椅.png",
+          "url": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C%E6%A4%85.png",
+          "candidateCount": 3
+        }
+      ]
+    },
+    {
+      "id": "TC-037",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "老人房",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "床",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-037精装老人房.png.jpeg",
+        "sceneMode": "finished_empty",
+        "roomType": "老人房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 58.24372759856631,
+            "y": 79.43044063883009,
+            "prompt": "在此处布置床",
+            "productUrl": "/api/product-library/image?name=%E5%8F%8C%E4%BA%BA%E5%BA%8A3.png",
+            "productName": "双人床3.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Japanese@1",
+        "selectedModelId": "gemini-nano-banana-2.1",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "床",
+          "matched": true,
+          "manual": true,
+          "fileName": "双人床3.png",
+          "relativeName": "双人床3.png",
+          "url": "/api/product-library/image?name=%E5%8F%8C%E4%BA%BA%E5%BA%8A3.png",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-038",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "客厅",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "沙发/茶几",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-038客厅.png.jfif",
+        "sceneMode": "finished_empty",
+        "roomType": "客厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 26.588350067070444,
+            "y": 61.851772811804516,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%884.jfif",
+            "productName": "沙发组合4.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 48.44112027966343,
+            "y": 62.04688881436542,
+            "prompt": "在此处布置茶几",
+            "productUrl": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0%E6%A1%8C2.png",
+            "productName": "茶几桌2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Italian@2",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "沙发组合4.jfif",
+          "relativeName": "沙发组合4.jfif",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%884.jfif",
+          "candidateCount": 21
+        },
+        {
+          "point": 2,
+          "term": "茶几",
+          "matched": true,
+          "fileName": "茶几桌2.png",
+          "relativeName": "茶几桌2.png",
+          "url": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0%E6%A1%8C2.png",
+          "candidateCount": 4
+        }
+      ]
+    },
+    {
+      "id": "TC-039",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "客餐厅",
+      "pointCount": 3,
+      "inputMode": "image",
+      "productCategory": "沙发/茶几/餐桌椅",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.6-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-039客餐厅.png.jfif",
+        "sceneMode": "finished_empty",
+        "roomType": "客餐厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 90.58574854680704,
+            "y": 90.14359318313467,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%885.jfif",
+            "productName": "沙发组合5.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 56.765985122555996,
+            "y": 91.50940520106094,
+            "prompt": "在此处布置茶几",
+            "productUrl": "/api/product-library/image?name=%E8%8C%B6%E5%87%A03.png",
+            "productName": "茶几3.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 3,
+            "x": 35.95382301532458,
+            "y": 61.46154080668273,
+            "prompt": "在此处布置餐桌椅",
+            "productUrl": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C%E6%A4%85.png",
+            "productName": "餐桌椅.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Scandinavian@3",
+        "selectedModelId": "gpt-image-2.6-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "沙发组合5.jfif",
+          "relativeName": "沙发组合5.jfif",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%885.jfif",
+          "candidateCount": 21
+        },
+        {
+          "point": 2,
+          "term": "茶几",
+          "matched": true,
+          "fileName": "茶几3.png",
+          "relativeName": "茶几3.png",
+          "url": "/api/product-library/image?name=%E8%8C%B6%E5%87%A03.png",
+          "candidateCount": 4
+        },
+        {
+          "point": 3,
+          "term": "餐桌椅",
+          "matched": true,
+          "fileName": "餐桌椅.png",
+          "relativeName": "餐桌椅.png",
+          "url": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C%E6%A4%85.png",
+          "candidateCount": 3
+        }
+      ]
+    },
+    {
+      "id": "TC-040",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "玄关",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "鞋柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-040玄关.png.png",
+        "sceneMode": "finished_empty",
+        "roomType": "玄关",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 46.88020812162107,
+            "y": 86.9231752524607,
+            "prompt": "在此处布置鞋柜",
+            "productUrl": "/api/product-library/image?name=%E7%9F%AE%E6%9F%9C.png",
+            "productName": "矮柜.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "cream-french@5",
+        "selectedModelId": "doubao-seedream-5.0-pro",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "鞋柜",
+          "matched": true,
+          "fileName": "鞋柜.jpg",
+          "relativeName": "鞋柜.jpg",
+          "url": "/api/product-library/image?name=%E9%9E%8B%E6%9F%9C.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-041",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "客厅",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "沙发/茶几",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-041客厅.png.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "客厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 81.2202755985529,
+            "y": 65.75409286302248,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E4%B8%AD%E5%BC%8F%E5%8F%8C%E4%BA%BA%E6%B2%99%E5%8F%91.jfif",
+            "productName": "中式双人沙发.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 46.35990406894029,
+            "y": 63.02246882716991,
+            "prompt": "在此处布置茶几",
+            "productUrl": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0%E6%A1%8C2.png",
+            "productName": "茶几桌2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "modern@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "中式双人沙发.jfif",
+          "relativeName": "中式双人沙发.jfif",
+          "url": "/api/product-library/image?name=%E4%B8%AD%E5%BC%8F%E5%8F%8C%E4%BA%BA%E6%B2%99%E5%8F%91.jfif",
+          "candidateCount": 21
+        },
+        {
+          "point": 2,
+          "term": "茶几",
+          "matched": true,
+          "fileName": "茶几桌2.png",
+          "relativeName": "茶几桌2.png",
+          "url": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0%E6%A1%8C2.png",
+          "candidateCount": 4
+        }
+      ]
+    },
+    {
+      "id": "TC-042",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "客餐厅",
+      "pointCount": 3,
+      "inputMode": "image",
+      "productCategory": "沙发/茶几/餐桌椅",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-042客餐厅.png.png",
+        "sceneMode": "finished_empty",
+        "roomType": "客餐厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 96,
+            "y": 66.14432486814427,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%884.png",
+            "productName": "沙发组合4.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 77.8382992561278,
+            "y": 64.58339684765708,
+            "prompt": "在此处布置茶几",
+            "productUrl": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0.png",
+            "productName": "茶几.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 3,
+            "x": 40.376407463111256,
+            "y": 87.99731715496478,
+            "prompt": "在此处布置餐桌椅",
+            "productUrl": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C%E6%A4%853.png",
+            "productName": "餐桌椅3.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Bauhaus@1",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "沙发组合4.png",
+          "relativeName": "沙发组合4.png",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%884.png",
+          "candidateCount": 21
+        },
+        {
+          "point": 2,
+          "term": "茶几",
+          "matched": true,
+          "fileName": "茶几.png",
+          "relativeName": "茶几.png",
+          "url": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0.png",
+          "candidateCount": 4
+        },
+        {
+          "point": 3,
+          "term": "餐桌椅",
+          "matched": true,
+          "fileName": "餐桌椅3.png",
+          "relativeName": "餐桌椅3.png",
+          "url": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C%E6%A4%853.png",
+          "candidateCount": 3
+        }
+      ]
+    },
+    {
+      "id": "TC-043",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "衣帽间",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "衣柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-043衣帽间.png.jfif",
+        "sceneMode": "finished_empty",
+        "roomType": "衣帽间",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 39.38851306539329,
+            "y": 63.66892160764027,
+            "prompt": "在此处布置衣柜",
+            "productUrl": "/api/product-library/image?name=%E8%A1%A3%E5%B8%BD%E6%9F%9C2.jpg",
+            "productName": "衣帽柜2.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Wabi-Sabi Style@1",
+        "selectedModelId": "gpt-image-2.6-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "衣柜",
+          "matched": true,
+          "manual": true,
+          "fileName": "衣帽柜2.jpg",
+          "relativeName": "衣帽柜2.jpg",
+          "url": "/api/product-library/image?name=%E8%A1%A3%E5%B8%BD%E6%9F%9C2.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-044",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "男孩房",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "儿童床/书桌",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-044 精装男孩房.png",
+        "sceneMode": "finished_empty",
+        "roomType": "男孩房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 59.367505385959916,
+            "y": 70.35746362493263,
+            "prompt": "在此处布置儿童床",
+            "productUrl": "/api/product-library/image?name=%E7%94%B7%E5%AD%A9%E5%BA%8A2.jpg",
+            "productName": "男孩床2.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 92.1466607048494,
+            "y": 85.30267648643793,
+            "prompt": "在此处布置书桌",
+            "productUrl": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.jfif",
+            "productName": "书桌2.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "European Interior Style@1",
+        "selectedModelId": "doubao-seedream-5.0-pro",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "儿童床",
+          "matched": true,
+          "manual": true,
+          "fileName": "男孩床2.jpg",
+          "relativeName": "男孩床2.jpg",
+          "url": "/api/product-library/image?name=%E7%94%B7%E5%AD%A9%E5%BA%8A2.jpg",
+          "candidateCount": 1
+        },
+        {
+          "point": 2,
+          "term": "书桌",
+          "matched": true,
+          "fileName": "书桌2.jfif",
+          "relativeName": "书桌2.jfif",
+          "url": "/api/product-library/image?name=%E4%B9%A6%E6%A1%8C2.jfif",
+          "candidateCount": 2
+        }
+      ]
+    },
+    {
+      "id": "TC-045",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "客厅",
+      "pointCount": 3,
+      "inputMode": "image",
+      "productCategory": "沙发/茶几/电视柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-045 客厅.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "客厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 52.867383512544805,
+            "y": 60.215053763440864,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%882.png",
+            "productName": "沙发组合2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 31.899641577060933,
+            "y": 60.93189964157706,
+            "prompt": "在此处布置茶几",
+            "productUrl": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0%E6%A1%8C2.png",
+            "productName": "茶几桌2.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 3,
+            "x": 10.75268817204301,
+            "y": 62.365591397849464,
+            "prompt": "在此处布置电视柜",
+            "productUrl": "/api/product-library/image?name=%E7%BB%84%E5%90%88%E7%94%B5%E8%A7%86%E6%9F%9C.png",
+            "productName": "组合电视柜.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "new-chinese@1",
+        "selectedModelId": "gemini-nano-banana-2.1",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "沙发组合2.png",
+          "relativeName": "沙发组合2.png",
+          "url": "/api/product-library/image?name=%E6%B2%99%E5%8F%91%E7%BB%84%E5%90%882.png",
+          "candidateCount": 21
+        },
+        {
+          "point": 2,
+          "term": "茶几",
+          "matched": true,
+          "fileName": "茶几桌2.png",
+          "relativeName": "茶几桌2.png",
+          "url": "/api/product-library/image?name=%E8%8C%B6%E5%87%A0%E6%A1%8C2.png",
+          "candidateCount": 4
+        },
+        {
+          "point": 3,
+          "term": "电视柜",
+          "matched": true,
+          "fileName": "组合电视柜.png",
+          "relativeName": "组合电视柜.png",
+          "url": "/api/product-library/image?name=%E7%BB%84%E5%90%88%E7%94%B5%E8%A7%86%E6%9F%9C.png",
+          "candidateCount": 2
+        }
+      ]
+    },
+    {
+      "id": "TC-046",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "衣帽间",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "衣柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-046衣帽间.png",
+        "sceneMode": "finished_empty",
+        "roomType": "衣帽间",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 36.21397504166497,
+            "y": 64.58339684765708,
+            "prompt": "在此处布置衣柜",
+            "productUrl": "/api/product-library/image?name=%E8%A1%A3%E5%B8%BD%E6%9F%9C.jpg",
+            "productName": "衣帽柜.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Mid-Century@1",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "衣柜",
+          "matched": true,
+          "manual": true,
+          "fileName": "衣帽柜.jpg",
+          "relativeName": "衣帽柜.jpg",
+          "url": "/api/product-library/image?name=%E8%A1%A3%E5%B8%BD%E6%9F%9C.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-047",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "客餐厅",
+      "pointCount": 2,
+      "inputMode": "image",
+      "productCategory": "沙发/餐桌椅",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-047 精装客餐厅.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "客餐厅",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 96,
+            "y": 86.24127313191671,
+            "prompt": "在此处布置沙发",
+            "productUrl": "/api/product-library/image?name=%E7%8E%B0%E4%BB%A3%E5%8F%8C%E4%BA%BA%E6%B2%99%E5%8F%91.jfif",
+            "productName": "现代双人沙发.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 42.97792772651518,
+            "y": 64.38828084509619,
+            "prompt": "在此处布置餐桌椅",
+            "productUrl": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C%E6%A4%85.png",
+            "productName": "餐桌椅.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "America@1",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "沙发",
+          "matched": true,
+          "fileName": "现代双人沙发.jfif",
+          "relativeName": "现代双人沙发.jfif",
+          "url": "/api/product-library/image?name=%E7%8E%B0%E4%BB%A3%E5%8F%8C%E4%BA%BA%E6%B2%99%E5%8F%91.jfif",
+          "candidateCount": 21
+        },
+        {
+          "point": 2,
+          "term": "餐桌椅",
+          "matched": true,
+          "fileName": "餐桌椅.png",
+          "relativeName": "餐桌椅.png",
+          "url": "/api/product-library/image?name=%E9%A4%90%E6%A1%8C%E6%A4%85.png",
+          "candidateCount": 3
+        }
+      ]
+    },
+    {
+      "id": "TC-048",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "卧室",
+      "pointCount": 3,
+      "inputMode": "image",
+      "productCategory": "床/床头柜/衣柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-048 精装卧室.png",
+        "sceneMode": "finished_empty",
+        "roomType": "卧室",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 79.91951546685094,
+            "y": 68.68083290143593,
+            "prompt": "在此处布置床",
+            "productUrl": "/api/product-library/image?name=%E5%8F%8C%E4%BA%BA%E5%BA%8A3.png",
+            "productName": "双人床3.png",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 2,
+            "x": 96,
+            "y": 75.70500899362824,
+            "prompt": "在此处布置床头柜",
+            "productUrl": "/api/product-library/image?name=%E5%BA%8A%E5%A4%B4%E6%9F%9C1.jfif",
+            "productName": "床头柜1.jfif",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          },
+          {
+            "id": 3,
+            "x": 3,
+            "y": 80.58290905765068,
+            "prompt": "在此处布置衣柜",
+            "productUrl": "/api/product-library/image?name=%E9%98%B3%E5%8F%B0%E6%B4%97%E8%A1%A3%E6%9F%9C3.jpg",
+            "productName": "阳台洗衣柜3.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Japanese@1",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "床",
+          "matched": true,
+          "manual": true,
+          "fileName": "双人床3.png",
+          "relativeName": "双人床3.png",
+          "url": "/api/product-library/image?name=%E5%8F%8C%E4%BA%BA%E5%BA%8A3.png",
+          "candidateCount": 1
+        },
+        {
+          "point": 2,
+          "term": "床头柜",
+          "matched": true,
+          "fileName": "床头柜1.png",
+          "relativeName": "床头柜1.png",
+          "url": "/api/product-library/image?name=%E5%BA%8A%E5%A4%B4%E6%9F%9C1.png",
+          "candidateCount": 9
+        },
+        {
+          "point": 3,
+          "term": "衣柜",
+          "matched": true,
+          "fileName": "阳台洗衣柜3.jpg",
+          "relativeName": "阳台洗衣柜3.jpg",
+          "url": "/api/product-library/image?name=%E9%98%B3%E5%8F%B0%E6%B4%97%E8%A1%A3%E6%9F%9C3.jpg",
+          "candidateCount": 4
+        }
+      ]
+    },
+    {
+      "id": "TC-049",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "厨房",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "橱柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-049 精装厨房.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "厨房",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 47.920816226982645,
+            "y": 69.65641291424042,
+            "prompt": "在此处布置橱柜",
+            "productUrl": "/api/product-library/image?name=%E6%8A%BD%E6%B2%B9%E7%83%9F%E6%9C%BA1.jpg",
+            "productName": "抽油烟机1.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Italian@2",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "橱柜",
+          "matched": true,
+          "manual": true,
+          "fileName": "抽油烟机1.jpg",
+          "relativeName": "抽油烟机1.jpg",
+          "url": "/api/product-library/image?name=%E6%8A%BD%E6%B2%B9%E7%83%9F%E6%9C%BA1.jpg",
+          "candidateCount": 1
+        }
+      ]
+    },
+    {
+      "id": "TC-050",
+      "included": true,
+      "sceneMode": "finished_empty",
+      "roomType": "阳台",
+      "pointCount": 1,
+      "inputMode": "image",
+      "productCategory": "阳台洗衣柜",
+      "styleKey": "cream-french@5",
+      "fusionModelId": "dify-finished-room-fusion",
+      "imageModelId": "gpt-image-2.5-sunburst",
+      "baseline": {
+        "sourceUrl": "",
+        "sourceName": "TC-050 精装阳台.jpg",
+        "sceneMode": "finished_empty",
+        "roomType": "阳台",
+        "hotspots": [
+          {
+            "id": 1,
+            "x": 77.77777777777779,
+            "y": 60.67709305363742,
+            "prompt": "在此处布置洗衣柜",
+            "productUrl": "/api/product-library/image?name=%E9%98%B3%E5%8F%B0%E6%B4%97%E8%A1%A3%E6%9F%9C4.jpg",
+            "productName": "阳台洗衣柜4.jpg",
+            "productText": "",
+            "productLibrarySource": true,
+            "productStored": false
+          }
+        ],
+        "prompt": "",
+        "negativePrompt": "low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark",
+        "selectedStyleKey": "Scandinavian@3",
+        "selectedModelId": "gpt-image-2.5-sunburst",
+        "agent": {
+          "name": "精装生图-单Agent融合",
+          "version": "",
+          "modelId": "Dify 工作流（已发布）",
+          "systemPrompt": "由 Dify 工作流读取精装空房、点位图、商品图、空间类型、Style DNA 与补充输入，返回并原样发送唯一最终生图提示词。"
+        },
+        "sourceStored": true
+      },
+      "autoMatchedProducts": [
+        {
+          "point": 1,
+          "term": "阳台洗衣柜",
+          "matched": true,
+          "fileName": "阳台洗衣柜4.jpg",
+          "relativeName": "阳台洗衣柜4.jpg",
+          "url": "/api/product-library/image?name=%E9%98%B3%E5%8F%B0%E6%B4%97%E8%A1%A3%E6%9F%9C4.jpg",
+          "candidateCount": 4
+        }
+      ]
+    }
+  ]
+}

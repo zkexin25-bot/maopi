@@ -1,0 +1,1282 @@
+{
+  "schemaVersion": 1,
+  "batchId": "B20261126-093443",
+  "archivedAt": 1795658610022,
+  "records": [
+    {
+      "id": "75cda0ba-2a23-4652-aa25-0489fc859a52",
+      "createdAt": 1795657886407,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "精装空房 · 保留硬装，只做家具软装",
+      "sceneMode": "finished_empty",
+      "roomType": "卫生间",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "精装生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1HVC30W",
+      "promptBatchLabel": "精装生图-单Agent融合 · P-1HVC30W",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-015",
+      "testCaseId": "TC-015",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1024x1536",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "马桶1.jpg",
+          "prompt": "在此处布置马桶",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 50.00203243770578,
+          "y": 75.3231719081613,
+          "region": "画面中部下部/前景"
+        }
+      ],
+      "fusedPrompt": "{\"status\": \"ok\", \"room_type\": \"卫生间\", \"scene_analysis\": {\"camera\": \"Eye-level perspective, facing the corner of the bathroom.\", \"fixed_geometry\": [\"Walls\", \"Floor\", \"Ceiling\"], \"openings\": [\"Doorway (if visible)\", \"Window (if visible)\"], \"fixed_hard_finishes\": [\"Wall tiles\", \"Floor tiles\", \"Existing plumbing fixtures (if any)\"], \"existing_movable_items\": []}, \"hard_finish_lock\": [\"Retain existing wall tiles and their layout.\", \"Retain existing floor tiles.\", \"Retain existing ceiling structure.\", \"Retain existing plumbing locations.\"], \"style_application\": [\"Apply American style elements to movable items and accessories.\", \"Use warm lighting (2700K-3000K).\", \"Incorporate natural materials like wood or stone in accessories if applicable.\", \"Use a warm color palette for towels or bath mats.\"], \"furniture_soft_plan\": [\"Install the toilet at point 1.\"], \"lighting_soft_plan\": [\"Ensure warm, layered lighting suitable for a bathroom.\"], \"placement_plan\": [{\"point_id\": 1, \"anchor_surface\": \"Floor near the wall\", \"nearest_wall\": \"Back wall\", \"input_type\": \"product_image\", \"product_mode\": \"single\", \"items\": [\"Toilet\"], \"identity_features\": [\"White ceramic\", \"Standard toilet shape\"], \"relative_layout\": [], \"placement\": \"Placed on the floor, back against the wall.\", \"preservation\": [\"Maintain existing floor and wall tiles.\"], \"hard_finish_avoidance\": [\"Avoid blocking any existing doors or windows.\"]}], \"acceptance_checklist\": [\"Is the toilet placed at point 1?\", \"Are the existing hard finishes preserved?\", \"Is the American style applied to accessories?\", \"Is the lighting warm and appropriate?\"], \"final_image_prompt\": \"Generate a high-quality interior rendering of a bathroom based on the provided original room image. The original room image is the sole basis for the structure, hard finishes, camera angle, perspective, and spatial proportions. Do not alter the existing walls, floor tiles, wall tiles, ceiling, or any fixed plumbing fixtures. Point 1 (x: 50%, y: 75.3%) indicates the placement of a toilet. Refer to product image 3 for the specific design of the toilet, which is a white ceramic toilet. Place the toilet on the floor at point 1, with its back against the nearest wall. Apply an American style to the bathroom accessories, using warm colors and natural materials where appropriate. Ensure the lighting is warm (2700K-3000K) and layered. Remove any point markers, white backgrounds, borders, text, or collages from the final image. Only output one complete interior rendering. 负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, altered hard finishes, changed wall/floor/ceiling materials.\", \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, altered hard finishes, changed wall/floor/ceiling materials.\", \"warnings\": [\"Ensure the toilet placement aligns with existing plumbing if visible.\"]}",
+      "finalPrompt": "Generate a high-quality interior rendering of a bathroom based on the provided original room image. The original room image is the sole basis for the structure, hard finishes, camera angle, perspective, and spatial proportions. Do not alter the existing walls, floor tiles, wall tiles, ceiling, or any fixed plumbing fixtures. Point 1 (x: 50%, y: 75.3%) indicates the placement of a toilet. Refer to product image 3 for the specific design of the toilet, which is a white ceramic toilet. Place the toilet on the floor at point 1, with its back against the nearest wall. Apply an American style to the bathroom accessories, using warm colors and natural materials where appropriate. Ensure the lighting is warm (2700K-3000K) and layered. Remove any point markers, white backgrounds, borders, text, or collages from the final image. Only output one complete interior rendering. 负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, altered hard finishes, changed wall/floor/ceiling materials.",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 64101,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-015精装浴室2.png",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "马桶1.jpg",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "f262ac2e-d9da-4e0b-b4e3-f49d732872bc",
+      "createdAt": 1795657822171,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "精装空房 · 保留硬装，只做家具软装",
+      "sceneMode": "finished_empty",
+      "roomType": "卧室",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "精装生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1HVC30W",
+      "promptBatchLabel": "精装生图-单Agent融合 · P-1HVC30W",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-014",
+      "testCaseId": "TC-014",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1536x1024",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "女孩床.jpg",
+          "prompt": "在此处布置儿童床",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 55.017921146953405,
+          "y": 70.96774193548387,
+          "region": "画面中部下部/前景"
+        }
+      ],
+      "fusedPrompt": "{\"status\": \"ok\", \"room_type\": \"卧室\", \"scene_analysis\": {\"camera\": \"Eye-level perspective, looking towards the corner of the room.\", \"fixed_geometry\": [\"Walls\", \"Ceiling\", \"Floor\", \"Corner\"], \"openings\": [\"Window (if visible)\", \"Door (if visible)\"], \"fixed_hard_finishes\": [\"Wall finish\", \"Floor finish\", \"Ceiling finish\", \"Baseboards\"], \"existing_movable_items\": []}, \"hard_finish_lock\": [\"Preserve existing wall finishes and colors.\", \"Preserve existing floor material.\", \"Preserve existing ceiling design.\", \"Preserve existing baseboards.\", \"Preserve existing doors and windows.\", \"Preserve existing camera angle and perspective.\"], \"style_application\": [\"Apply Modern American style to the new furniture and soft furnishings.\", \"Use comfortable and generous proportions for the bed.\", \"Incorporate warm and inviting textures like cotton, linen, or velvet.\", \"Use a color palette of creamy white, warm beige, or soft brown for the bedding, with potential accents in navy blue, olive green, caramel, or burgundy.\", \"Add layered lighting with a table lamp or floor lamp (2700K-3000K) if applicable.\", \"Include a rug to define the sleeping area.\"], \"furniture_soft_plan\": [\"Point 1: Place the '女孩床' (Girl's bed) as specified by the product image.\"], \"lighting_soft_plan\": [\"Ensure warm, layered lighting (2700K-3000K) suitable for a bedroom, focusing on the bed area.\"], \"placement_plan\": [{\"point_id\": 1, \"anchor_surface\": \"Floor\", \"nearest_wall\": \"Back wall\", \"input_type\": \"product_image\", \"product_mode\": \"single\", \"items\": [\"Girl's bed\"], \"identity_features\": [\"Bed frame design\", \"Headboard shape and material\", \"Color\", \"Proportions\"], \"relative_layout\": [\"Placed on the floor, headboard against the nearest wall.\"], \"placement\": \"Positioned at x: 55%, y: 71%, headboard against the wall.\", \"preservation\": [\"Maintain the exact design of the bed from the product image.\"], \"hard_finish_avoidance\": [\"Do not block doors or windows.\", \"Ensure adequate clearance around the bed.\"]}], \"acceptance_checklist\": [\"Are all hard finishes preserved?\", \"Is the bed placed correctly at Point 1?\", \"Does the bed match the product image?\", \"Is the Modern American style applied to the soft furnishings?\", \"Are there any people, trash, or watermarks?\"], \"final_image_prompt\": \"Generate a high-quality interior rendering of a bedroom. The base scene is provided by Image 1, which dictates the exact room structure, camera angle, perspective, and all hard finishes (walls, floor, ceiling, baseboards, doors, windows). These must be strictly preserved without any alterations. Do not change the wall color, floor material, or ceiling design. Image 2 provides the placement point. Image 3 is the product reference for Point 1. At Point 1 (x: 55%, y: 71%), place the '女孩床' (Girl's bed) exactly as shown in Image 3. The bed must be placed on the floor with its headboard against the nearest wall. Faithfully reproduce the bed's design, including its frame, headboard shape, material, color, and proportions. Apply a Modern American style to the soft furnishings: use comfortable, generous proportions, warm textures (cotton, linen, velvet), and a color palette of creamy white, warm beige, or soft brown for the bedding, perhaps with subtle accents. Add a rug to define the space and ensure warm, layered lighting (2700K-3000K). Ensure the bed does not block any doors or windows and leaves adequate clearance. Remove any placement dots, white backgrounds, borders, text, or collages from the final image. The final output must be a single, complete interior rendering. 负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, altered hard finishes, changed wall/floor/ceiling materials.\", \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, altered hard finishes, changed wall/floor/ceiling materials\", \"warnings\": [\"Ensure the bed fits within the spatial constraints without altering the hard finishes.\"]}",
+      "finalPrompt": "Generate a high-quality interior rendering of a bedroom. The base scene is provided by Image 1, which dictates the exact room structure, camera angle, perspective, and all hard finishes (walls, floor, ceiling, baseboards, doors, windows). These must be strictly preserved without any alterations. Do not change the wall color, floor material, or ceiling design. Image 2 provides the placement point. Image 3 is the product reference for Point 1. At Point 1 (x: 55%, y: 71%), place the '女孩床' (Girl's bed) exactly as shown in Image 3. The bed must be placed on the floor with its headboard against the nearest wall. Faithfully reproduce the bed's design, including its frame, headboard shape, material, color, and proportions. Apply a Modern American style to the soft furnishings: use comfortable, generous proportions, warm textures (cotton, linen, velvet), and a color palette of creamy white, warm beige, or soft brown for the bedding, perhaps with subtle accents. Add a rug to define the space and ensure warm, layered lighting (2700K-3000K). Ensure the bed does not block any doors or windows and leaves adequate clearance. Remove any placement dots, white backgrounds, borders, text, or collages from the final image. The final output must be a single, complete interior rendering. 负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, altered hard finishes, changed wall/floor/ceiling materials.",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 57526,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-014精装卧室.png.jfif",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "女孩床.jpg",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "7717f6f1-6891-4a16-93a5-11c286ce2f9a",
+      "createdAt": 1795657764487,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "精装空房 · 保留硬装，只做家具软装",
+      "sceneMode": "finished_empty",
+      "roomType": "卧室",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "精装生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1HVC30W",
+      "promptBatchLabel": "精装生图-单Agent融合 · P-1HVC30W",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-013",
+      "testCaseId": "TC-013",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1024x1536",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "床3.jpg",
+          "prompt": "在此处布置床",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 34.13275883094183,
+          "y": 58.72991677083016,
+          "region": "画面中部中部"
+        }
+      ],
+      "fusedPrompt": "{\"acceptance_checklist\": [\"保留图1所有硬装、镜头和透视\", \"点位1落在图2圆点所在表面，不移位\", \"点位1商品按图3识别，单品或组合完整呈现\", \"应用美式风格到家具软装\", \"无人物、垃圾、水印\"], \"final_image_prompt\": \"图1是唯一基础场景和硬装依据；图2只用于读取点位；图3按 point_manifest 映射为商品身份图；最终移除圆点、白底、边框、文字和拼版。如果最终模型只收到一张综合参考板，把上方房间区视为原始场景与点位依据，把下方同编号图片区视为商品身份图，最终恢复为单张完整房间效果图。必须逐项保留图1现有墙体位置、门窗洞口、梁柱、结构转折、镜头、透视、画幅和空间比例。必须保留现有墙面颜色与造型、地板或地砖、天花造型、踢脚线、门套、窗套、固定柜体、内嵌设备、固定灯具、固定洁具、开关插座及所有完成面。禁止重刷墙面、改地面材质、改吊顶、改门窗、改固定柜体、拆墙、封门、扩洞、增加背景墙或把精装房重新设计成另一套硬装。清理人物、垃圾、临时包装和无关杂物。点位1 (x:34.1%, y:58.7%)：根据图3商品图，识别为床及床头柜组合，包含床、床头柜等核心成员，保持参考图中的相对布局、朝向、间距和尺度层级。放置在圆点所在表面，背面贴合并平行最近墙面，主体向室内展开。应用美式风格：以舒适宽松的居住体验为核心，融合经典美式的稳重比例与现代家居的简洁表达。主材质使用橡木、胡桃木等纹理清晰的实木或木饰面、棉麻、羊毛、皮革和绒布等舒适织物。色彩以奶油白、暖米色、浅灰或柔和褐色构成大面积底色，以木色增加深度。家具尺度舒适宽裕，轮廓简洁。采用约2700K至3000K的暖白光，将吊灯、壁灯、落地灯和台灯分层布置。只输出一张完整室内效果图。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 硬装改变, 墙地顶改造, 门窗改变, 固定柜体改变, 镜头改变, 点位错位, 商品改款, 遗漏组合成员, 参考板残留\", \"furniture_soft_plan\": [\"点位1：床及床头柜组合，美式风格，舒适宽裕尺度，实木与织物材质\"], \"hard_finish_lock\": [\"保留现有墙体位置、门窗洞口、梁柱、结构转折\", \"保留现有墙面颜色与造型、地板或地砖、天花造型、踢脚线、门套、窗套\", \"保留固定柜体、内嵌设备、固定灯具、固定洁具、开关插座\", \"保留镜头、透视、画幅和空间比例\"], \"lighting_soft_plan\": [\"采用约2700K至3000K的暖白光\", \"分层布置吊灯、壁灯、落地灯和台灯\"], \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 硬装改变, 墙地顶改造, 门窗改变, 固定柜体改变, 镜头改变, 点位错位, 商品改款, 遗漏组合成员, 参考板残留\", \"placement_plan\": [{\"anchor_surface\": \"地面\", \"hard_finish_avoidance\": [\"避让门窗开启范围\", \"避让固定柜体\"], \"identity_features\": [\"床\", \"床头柜\"], \"input_type\": \"product_image\", \"items\": [\"床\", \"床头柜\"], \"nearest_wall\": \"后方墙面\", \"placement\": \"靠墙放置\", \"point_id\": 1, \"preservation\": [\"保留原有硬装\"], \"product_mode\": \"bundle\", \"relative_layout\": [\"床头柜在床两侧\"]}], \"room_type\": \"卧室\", \"scene_analysis\": {\"camera\": \"正常视角\", \"existing_movable_items\": [], \"fixed_geometry\": [\"墙体\", \"天花\", \"地面\"], \"fixed_hard_finishes\": [\"墙面漆\", \"地板\", \"踢脚线\"], \"openings\": [\"门\", \"窗\"]}, \"status\": \"ok\", \"style_application\": [\"材质：橡木、胡桃木、棉麻、羊毛、皮革\", \"色彩：奶油白、暖米色、浅灰、木色\", \"家具：尺度舒适宽裕，轮廓简洁\", \"灯光：2700K-3000K暖白光，分层布置\"], \"warnings\": []}",
+      "finalPrompt": "图1是唯一基础场景和硬装依据；图2只用于读取点位；图3按 point_manifest 映射为商品身份图；最终移除圆点、白底、边框、文字和拼版。如果最终模型只收到一张综合参考板，把上方房间区视为原始场景与点位依据，把下方同编号图片区视为商品身份图，最终恢复为单张完整房间效果图。必须逐项保留图1现有墙体位置、门窗洞口、梁柱、结构转折、镜头、透视、画幅和空间比例。必须保留现有墙面颜色与造型、地板或地砖、天花造型、踢脚线、门套、窗套、固定柜体、内嵌设备、固定灯具、固定洁具、开关插座及所有完成面。禁止重刷墙面、改地面材质、改吊顶、改门窗、改固定柜体、拆墙、封门、扩洞、增加背景墙或把精装房重新设计成另一套硬装。清理人物、垃圾、临时包装和无关杂物。点位1 (x:34.1%, y:58.7%)：根据图3商品图，识别为床及床头柜组合，包含床、床头柜等核心成员，保持参考图中的相对布局、朝向、间距和尺度层级。放置在圆点所在表面，背面贴合并平行最近墙面，主体向室内展开。应用美式风格：以舒适宽松的居住体验为核心，融合经典美式的稳重比例与现代家居的简洁表达。主材质使用橡木、胡桃木等纹理清晰的实木或木饰面、棉麻、羊毛、皮革和绒布等舒适织物。色彩以奶油白、暖米色、浅灰或柔和褐色构成大面积底色，以木色增加深度。家具尺度舒适宽裕，轮廓简洁。采用约2700K至3000K的暖白光，将吊灯、壁灯、落地灯和台灯分层布置。只输出一张完整室内效果图。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 硬装改变, 墙地顶改造, 门窗改变, 固定柜体改变, 镜头改变, 点位错位, 商品改款, 遗漏组合成员, 参考板残留",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 55946,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-013精装卧室.png",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "床3.jpg",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "bc9ccfc4-c59f-4f9e-9f0d-c33a2acdc32f",
+      "createdAt": 1795657708406,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "精装空房 · 保留硬装，只做家具软装",
+      "sceneMode": "finished_empty",
+      "roomType": "客餐厅",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "精装生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1HVC30W",
+      "promptBatchLabel": "精装生图-单Agent融合 · P-1HVC30W",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-012",
+      "testCaseId": "TC-012",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1536x1024",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "沙发组合5.jfif",
+          "prompt": "在此处布置沙发",
+          "customText": "",
+          "referenceScope": "coordinated_set_expected",
+          "x": 48.38709677419355,
+          "y": 81.85603807257584,
+          "region": "画面中部下部/前景"
+        },
+        {
+          "position": 2,
+          "name": "茶几桌2.png",
+          "prompt": "在此处布置茶几",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 48.5663082437276,
+          "y": 95.18143961927424,
+          "region": "画面中部下部/前景"
+        },
+        {
+          "position": 3,
+          "name": "餐桌.png",
+          "prompt": "在此处布置餐桌",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 48.74551971326165,
+          "y": 69.07453046655903,
+          "region": "画面中部下部/前景"
+        }
+      ],
+      "fusedPrompt": "{\"status\": \"ok\", \"room_type\": \"客餐厅\", \"scene_analysis\": {\"camera\": \"平视视角，展现客餐厅全貌\", \"fixed_geometry\": [\"现有墙体位置\", \"天花板造型\", \"地面结构\"], \"openings\": [\"现有门洞\", \"现有窗户\"], \"fixed_hard_finishes\": [\"墙面颜色与材质\", \"地面材质\", \"踢脚线\", \"固定灯具\"], \"existing_movable_items\": []}, \"hard_finish_lock\": [\"保留现有墙体位置、门窗洞口、梁柱、结构转折、镜头、透视、画幅和空间比例\", \"保留现有墙面颜色与造型、地板或地砖、天花造型、踢脚线、门套、窗套、固定柜体、内嵌设备、固定灯具、固定洁具、开关插座及所有完成面\", \"禁止重刷墙面、改地面材质、改吊顶、改门窗、改固定柜体、拆墙、封门、扩洞、增加背景墙或把精装房重新设计成另一套硬装\"], \"style_application\": [\"风格名称：美式风格\", \"家具轮廓：端正的几何轮廓和舒展的家具比例，适度加入拱形、圆角和柔和曲线\", \"材质：橡木、胡桃木等纹理清晰的实木或木饰面、棉麻、羊毛、皮革和绒布等舒适织物\", \"配色比例：奶油白、暖米色、浅灰或柔和褐色构成大面积底色，以木色增加深度\", \"灯具：采用约2700K至3000K的暖白光，将吊灯、壁灯、落地灯和台灯分层布置\", \"软装：采用不同质地的靠垫、毯子和地毯叠加层次，装饰保持自然且有生活感\"], \"furniture_soft_plan\": [\"点位1：沙发组合，坐感饱满，轮廓简洁，保留适度的包覆感与扎实感\", \"点位2：茶几桌，实用的木质材质，与沙发组合形成明确的交流中心\", \"点位3：餐桌，具有质感的餐桌，满足聚会和日常休憩需求\"], \"lighting_soft_plan\": [\"重点照亮会客、阅读与用餐区域，营造舒适、亲切的夜间氛围\"], \"placement_plan\": [{\"point_id\": 1, \"anchor_surface\": \"地面\", \"nearest_wall\": \"左侧墙面\", \"input_type\": \"product_image\", \"product_mode\": \"bundle\", \"items\": [\"沙发组合\"], \"identity_features\": [\"坐感饱满\", \"轮廓简洁\", \"包覆感与扎实感\"], \"relative_layout\": [\"与茶几桌形成明确的交流中心\"], \"placement\": \"放置在点位1对应的地面上\", \"preservation\": [\"保留现有地面材质\"], \"hard_finish_avoidance\": [\"避让现有墙体和门窗\"]}, {\"point_id\": 2, \"anchor_surface\": \"地面\", \"nearest_wall\": \"左侧墙面\", \"input_type\": \"product_image\", \"product_mode\": \"single\", \"items\": [\"茶几桌\"], \"identity_features\": [\"实用的木质材质\"], \"relative_layout\": [\"放置在沙发组合前方\"], \"placement\": \"放置在点位2对应的地面上\", \"preservation\": [\"保留现有地面材质\"], \"hard_finish_avoidance\": [\"避让现有墙体和门窗\"]}, {\"point_id\": 3, \"anchor_surface\": \"地面\", \"nearest_wall\": \"右侧墙面\", \"input_type\": \"product_image\", \"product_mode\": \"single\", \"items\": [\"餐桌\"], \"identity_features\": [\"具有质感\"], \"relative_layout\": [\"独立放置在用餐区域\"], \"placement\": \"放置在点位3对应的地面上\", \"preservation\": [\"保留现有地面材质\"], \"hard_finish_avoidance\": [\"避让现有墙体和门窗\"]}], \"acceptance_checklist\": [\"是否保留了所有现有硬装？\", \"是否正确识别并放置了所有点位商品？\", \"是否应用了美式风格的家具软装方案？\", \"是否满足了所有负向要求？\"], \"final_image_prompt\": \"图1是唯一基础场景和硬装依据；图2只用于读取点位；图3至图5按 point_manifest 映射为商品身份图；最终移除圆点、白底、边框、文字和拼版。保留现有墙体位置、门窗洞口、梁柱、结构转折、镜头、透视、画幅和空间比例。保留现有墙面颜色与造型、地板或地砖、天花造型、踢脚线、门套、窗套、固定柜体、内嵌设备、固定灯具、固定洁具、开关插座及所有完成面。禁止重刷墙面、改地面材质、改吊顶、改门窗、改固定柜体、拆墙、封门、扩洞、增加背景墙或把精装房重新设计成另一套硬装。应用美式风格：端正的几何轮廓和舒展的家具比例，适度加入拱形、圆角和柔和曲线；材质为橡木、胡桃木等纹理清晰的实木或木饰面、棉麻、羊毛、皮革和绒布等舒适织物；配色比例为奶油白、暖米色、浅灰或柔和褐色构成大面积底色，以木色增加深度；灯具采用约2700K至3000K的暖白光，将吊灯、壁灯、落地灯和台灯分层布置；软装采用不同质地的靠垫、毯子和地毯叠加层次，装饰保持自然且有生活感。点位1（x:48.4, y:81.9）：放置在地面上，靠近左侧墙面，沙发组合，坐感饱满，轮廓简洁，保留适度的包覆感与扎实感，与茶几桌形成明确的交流中心。点位2（x:48.6, y:95.2）：放置在地面上，靠近左侧墙面，茶几桌，实用的木质材质，放置在沙发组合前方。点位3（x:48.7, y:69.1）：放置在地面上，靠近右侧墙面，餐桌，具有质感，独立放置在用餐区域。避让现有墙体和门窗。清理人物、垃圾、临时包装和无关杂物。只输出一张完整室内效果图。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 硬装改变, 墙地顶改造, 门窗改变, 固定柜体改变, 镜头改变, 点位错位, 商品改款, 遗漏组合成员, 参考板残留\", \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 硬装改变, 墙地顶改造, 门窗改变, 固定柜体改变, 镜头改变, 点位错位, 商品改款, 遗漏组合成员, 参考板残留\", \"warnings\": []}",
+      "finalPrompt": "图1是唯一基础场景和硬装依据；图2只用于读取点位；图3至图5按 point_manifest 映射为商品身份图；最终移除圆点、白底、边框、文字和拼版。保留现有墙体位置、门窗洞口、梁柱、结构转折、镜头、透视、画幅和空间比例。保留现有墙面颜色与造型、地板或地砖、天花造型、踢脚线、门套、窗套、固定柜体、内嵌设备、固定灯具、固定洁具、开关插座及所有完成面。禁止重刷墙面、改地面材质、改吊顶、改门窗、改固定柜体、拆墙、封门、扩洞、增加背景墙或把精装房重新设计成另一套硬装。应用美式风格：端正的几何轮廓和舒展的家具比例，适度加入拱形、圆角和柔和曲线；材质为橡木、胡桃木等纹理清晰的实木或木饰面、棉麻、羊毛、皮革和绒布等舒适织物；配色比例为奶油白、暖米色、浅灰或柔和褐色构成大面积底色，以木色增加深度；灯具采用约2700K至3000K的暖白光，将吊灯、壁灯、落地灯和台灯分层布置；软装采用不同质地的靠垫、毯子和地毯叠加层次，装饰保持自然且有生活感。点位1（x:48.4, y:81.9）：放置在地面上，靠近左侧墙面，沙发组合，坐感饱满，轮廓简洁，保留适度的包覆感与扎实感，与茶几桌形成明确的交流中心。点位2（x:48.6, y:95.2）：放置在地面上，靠近左侧墙面，茶几桌，实用的木质材质，放置在沙发组合前方。点位3（x:48.7, y:69.1）：放置在地面上，靠近右侧墙面，餐桌，具有质感，独立放置在用餐区域。避让现有墙体和门窗。清理人物、垃圾、临时包装和无关杂物。只输出一张完整室内效果图。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 硬装改变, 墙地顶改造, 门窗改变, 固定柜体改变, 镜头改变, 点位错位, 商品改款, 遗漏组合成员, 参考板残留",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 60676,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-012精装客餐厅3.jfif",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "沙发组合5.jfif",
+            "hasLocalBlob": true
+          },
+          {
+            "position": 2,
+            "name": "茶几桌2.png",
+            "hasLocalBlob": true
+          },
+          {
+            "position": 3,
+            "name": "餐桌.png",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "3d22eca8-05e5-4500-8b28-59b863324791",
+      "createdAt": 1795657647584,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "精装空房 · 保留硬装，只做家具软装",
+      "sceneMode": "finished_empty",
+      "roomType": "客厅",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "精装生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1HVC30W",
+      "promptBatchLabel": "精装生图-单Agent融合 · P-1HVC30W",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-011",
+      "testCaseId": "TC-011",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1024x1536",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "沙发组合2.png",
+          "prompt": "在此处布置沙发",
+          "customText": "",
+          "referenceScope": "coordinated_set_expected",
+          "x": 31.01093451485712,
+          "y": 64.38828084509619,
+          "region": "画面左侧中部"
+        },
+        {
+          "position": 2,
+          "name": "茶几.png",
+          "prompt": "在此处布置茶几",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 55.98552904353482,
+          "y": 70.6319929270449,
+          "region": "画面中部下部/前景"
+        }
+      ],
+      "fusedPrompt": "{\"status\": \"ok\", \"room_type\": \"客厅\", \"scene_analysis\": {\"camera\": \"室内透视，视点位于房间一侧，面向大面积落地窗和阳台区域\", \"fixed_geometry\": [\"左侧墙面\", \"右侧墙面\", \"天花板\", \"地面\", \"阳台区域\"], \"openings\": [\"正前方大面积落地窗/推拉门\"], \"fixed_hard_finishes\": [\"浅色地砖\", \"白色墙面\", \"平顶天花板\", \"黑色踢脚线\", \"窗框\"], \"existing_movable_items\": []}, \"hard_finish_lock\": [\"保留浅色地砖\", \"保留白色墙面\", \"保留平顶天花板\", \"保留黑色踢脚线\", \"保留正前方大面积落地窗/推拉门及窗框\", \"保留现有镜头透视和空间比例\"], \"style_application\": [\"风格名称：美式风格\", \"家具选择：舒适宽裕的沙发，实木茶几\", \"材质：棉麻、皮革、实木\", \"色彩：暖米色、浅灰底色，木色增加深度\", \"软装：地毯、靠垫增加层次\", \"灯光：暖白光，营造舒适氛围\"], \"furniture_soft_plan\": [\"点位1：放置沙发组合，作为客厅核心\", \"点位2：放置茶几，与沙发配合\", \"补充地毯、靠垫等美式风格软装\"], \"lighting_soft_plan\": [\"利用自然光\", \"可补充落地灯或台灯（若风格需要）\"], \"placement_plan\": [{\"point_id\": 1, \"anchor_surface\": \"地面，靠近左侧墙面\", \"nearest_wall\": \"左侧墙面\", \"input_type\": \"product_image\", \"product_mode\": \"bundle\", \"items\": [\"主沙发\", \"单人沙发/休闲椅\"], \"identity_features\": [\"美式风格沙发组合\", \"舒适饱满的坐垫\", \"特定颜色和材质（依据图3）\"], \"relative_layout\": [\"主沙发靠左墙或面向中心\", \"单人沙发在侧边\"], \"placement\": \"放置于点位1，背面平行或靠近左侧墙面\", \"preservation\": [\"保留沙发组合的核心成员和相对布局\"], \"hard_finish_avoidance\": [\"不遮挡落地窗主要采光\", \"不破坏墙面和踢脚线\"]}, {\"point_id\": 2, \"anchor_surface\": \"地面，客厅中心区域\", \"nearest_wall\": \"左侧墙面（相对较近）\", \"input_type\": \"product_image\", \"product_mode\": \"single\", \"items\": [\"茶几\"], \"identity_features\": [\"实木茶几\", \"特定造型和颜色（依据图4）\"], \"relative_layout\": [\"位于沙发组合前方中心\"], \"placement\": \"放置于点位2，与沙发形成会客区\", \"preservation\": [\"保留茶几的材质、轮廓和比例\"], \"hard_finish_avoidance\": [\"保持周围通行空间\"]}], \"acceptance_checklist\": [\"硬装（地砖、墙面、天花、窗户）是否完全保留\", \"点位1是否准确放置了图3的沙发组合，且成员齐全\", \"点位2是否准确放置了图4的茶几\", \"是否体现了美式风格的材质和色彩\", \"画面是否无人物、垃圾和水印\"], \"final_image_prompt\": \"这是一张室内效果图。图1是唯一基础场景和硬装依据，图2只用于读取点位，图3至图5按point_manifest映射为商品身份图。最终移除圆点、白底、边框、文字和拼版。如果最终模型只收到一张综合参考板，把上方房间区视为原始场景与点位依据，把下方同编号图片区视为商品身份图，最终恢复为单张完整房间效果图。硬装锁：必须保留图1的浅色地砖、白色墙面、平顶天花板、黑色踢脚线、正前方大面积落地窗/推拉门及窗框，保留现有镜头透视和空间比例。禁止重刷墙面、改地面材质、改吊顶、改门窗。风格方案：美式风格，采用暖米色、浅灰底色，木色增加深度，搭配棉麻、皮革、实木材质的家具，补充地毯、靠垫增加层次。点位落位与商品要求：点位1（x:31, y:64.4），位于地面靠近左侧墙面，放置图3的沙发组合，必须包含主沙发和单人沙发/休闲椅，保留其舒适饱满的坐垫、特定颜色和材质，主沙发靠左墙或面向中心，单人沙发在侧边，背面平行或靠近左侧墙面，不遮挡落地窗主要采光。点位2（x:56, y:70.6），位于地面客厅中心区域，放置图4的茶几，保留其实木材质、特定造型和颜色，位于沙发组合前方中心，与沙发形成会客区，保持周围通行空间。清理要求：移除人物、垃圾、临时包装和无关杂物。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 硬装改变, 墙地顶改造, 门窗改变, 固定柜体改变, 镜头改变, 点位错位, 商品改款, 遗漏组合成员, 参考板残留。只输出一张完整室内效果图。\", \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 硬装改变, 墙地顶改造, 门窗改变, 固定柜体改变, 镜头改变, 点位错位, 商品改款, 遗漏组合成员, 参考板残留\", \"warnings\": [\"需确保沙发组合不遮挡落地窗通行\", \"商品图细节需根据实际图片准确还原\"]}",
+      "finalPrompt": "这是一张室内效果图。图1是唯一基础场景和硬装依据，图2只用于读取点位，图3至图5按point_manifest映射为商品身份图。最终移除圆点、白底、边框、文字和拼版。如果最终模型只收到一张综合参考板，把上方房间区视为原始场景与点位依据，把下方同编号图片区视为商品身份图，最终恢复为单张完整房间效果图。硬装锁：必须保留图1的浅色地砖、白色墙面、平顶天花板、黑色踢脚线、正前方大面积落地窗/推拉门及窗框，保留现有镜头透视和空间比例。禁止重刷墙面、改地面材质、改吊顶、改门窗。风格方案：美式风格，采用暖米色、浅灰底色，木色增加深度，搭配棉麻、皮革、实木材质的家具，补充地毯、靠垫增加层次。点位落位与商品要求：点位1（x:31, y:64.4），位于地面靠近左侧墙面，放置图3的沙发组合，必须包含主沙发和单人沙发/休闲椅，保留其舒适饱满的坐垫、特定颜色和材质，主沙发靠左墙或面向中心，单人沙发在侧边，背面平行或靠近左侧墙面，不遮挡落地窗主要采光。点位2（x:56, y:70.6），位于地面客厅中心区域，放置图4的茶几，保留其实木材质、特定造型和颜色，位于沙发组合前方中心，与沙发形成会客区，保持周围通行空间。清理要求：移除人物、垃圾、临时包装和无关杂物。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 硬装改变, 墙地顶改造, 门窗改变, 固定柜体改变, 镜头改变, 点位错位, 商品改款, 遗漏组合成员, 参考板残留。只输出一张完整室内效果图。",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 62116,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-011精装客厅3.png.jfif",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "沙发组合2.png",
+            "hasLocalBlob": true
+          },
+          {
+            "position": 2,
+            "name": "茶几.png",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "1bf425cb-4fb5-4550-b351-8be823c110aa",
+      "createdAt": 1795657585321,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "毛坯房 · 完整设计硬装、家具和软装",
+      "sceneMode": "rough_shell",
+      "roomType": "客餐厅",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "毛坯生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1WW9YD5",
+      "promptBatchLabel": "毛坯生图-单Agent融合 · P-1WW9YD5",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-010",
+      "testCaseId": "TC-010",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1024x1536",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "餐桌.png",
+          "prompt": "在此处布置餐桌",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 41.156863542132434,
+          "y": 61.07130880156093,
+          "region": "画面中部中部"
+        },
+        {
+          "position": 2,
+          "name": "沙发组合3.png",
+          "prompt": "在此处布置沙发",
+          "customText": "",
+          "referenceScope": "coordinated_set_expected",
+          "x": 92.66696475753018,
+          "y": 81.94872107557697,
+          "region": "画面右侧下部/前景"
+        }
+      ],
+      "fusedPrompt": "{\"status\": \"ok\", \"room_type\": \"客餐厅\", \"scene_analysis\": {\"camera\": \"平视中景，展现客餐厅全貌\", \"fixed_geometry\": [\"保留原始墙体结构与顶面梁位\", \"保留地面水平透视\"], \"openings\": [\"保留窗洞及阳台门洞位置与尺寸\"], \"rough_surfaces_to_finish\": [\"所有裸露混凝土墙面、顶面\", \"毛坯地面\", \"门窗洞口内侧及边缘\"], \"structural_limits\": [\"不可改变承重墙与梁柱位置\", \"不可改变门窗洞口几何形状\"]}, \"style_application\": [\"墙面采用奶油白乳胶漆结合简洁护墙板线条\", \"地面铺设胡桃木色实木地板\", \"加入棉麻与皮革材质的软装\", \"局部点缀海军蓝或焦糖色抱枕\", \"配置黄铜质感的现代美式灯具\"], \"hard_finish_plan\": [\"墙面找平并涂刷奶油白乳胶漆，安装美式护墙板\", \"地面找平铺设胡桃木地板，安装白色踢脚线\", \"顶面吊平顶，隐藏管线，边缘走石膏线\", \"门窗洞口完成木饰面套收口\"], \"lighting_plan\": [\"餐厅区正上方安装美式黄铜吊灯\", \"客厅区安装主吊灯及辅助筒灯\", \"色温统一采用3000K暖白光\"], \"placement_plan\": [{\"point_id\": 1, \"anchor_surface\": \"餐厅区地面\", \"nearest_wall\": \"餐厅侧墙\", \"input_type\": \"product_image\", \"product_mode\": \"bundle\", \"items\": [\"实木餐桌\", \"餐椅组合\"], \"identity_features\": [\"美式实木材质\", \"稳重比例\", \"深木色桌面\"], \"relative_layout\": [\"餐椅围绕餐桌对称摆放\"], \"placement\": \"居中放置于点位1所在地面，长边平行于侧墙\", \"preservation\": [\"保持餐桌椅的相对间距与朝向\"]}, {\"point_id\": 2, \"anchor_surface\": \"客厅区地面\", \"nearest_wall\": \"客厅背景墙\", \"input_type\": \"product_image\", \"product_mode\": \"bundle\", \"items\": [\"主沙发\", \"单人沙发\", \"茶几\"], \"identity_features\": [\"饱满坐感\", \"棉麻或皮革材质\", \"美式经典轮廓\"], \"relative_layout\": [\"主沙发居中，茶几在前，单人沙发侧放\"], \"placement\": \"主沙发背靠点位2最近墙面，面向电视墙区域\", \"preservation\": [\"保持沙发组合的U型或L型布局及尺度层级\"]}], \"acceptance_checklist\": [\"确认所有毛坯墙面、地面、顶面已完成饰面\", \"确认门窗洞口侧边已完成收口\", \"确认餐桌组合与沙发组合按点位准确落位\", \"确认风格符合现代美式特征\", \"确认无施工垃圾或人物残留\"], \"final_image_prompt\": \"图1为唯一基础场景，图2用于读取点位，图3至图5为商品身份图。最终移除圆点、白底、边框、文字和拼版。将毛坯客餐厅转化为现代美式风格。保留原始墙体、梁柱、门窗洞口几何形状与透视。完成所有毛坯面：墙面涂刷奶油白乳胶漆并安装简洁护墙板，地面铺设胡桃木地板加白色踢脚线，顶面平吊顶加石膏线，门窗洞口完成套口收口，绝不保留任何裸砖、裸混凝土或粗糙抹灰。点位1（41.2%, 61.1%）放置餐桌组合，包含实木餐桌与餐椅，居中于餐厅地面；点位2（92.7%, 81.9%）放置沙发组合，包含主沙发、单人沙发与茶几，主沙发靠墙。商品需还原参考图的材质、轮廓与相对布局。采用3000K暖白光照明。清理所有施工杂物。四边扫描验收：画面边缘及洞口内侧必须100%完成饰面。只输出一张完整室内效果图。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口\", \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口\", \"warnings\": [\"假设图3为餐桌组合，图4为沙发组合，需确保商品图与点位严格对应\"]}",
+      "finalPrompt": "图1为唯一基础场景，图2用于读取点位，图3至图5为商品身份图。最终移除圆点、白底、边框、文字和拼版。将毛坯客餐厅转化为现代美式风格。保留原始墙体、梁柱、门窗洞口几何形状与透视。完成所有毛坯面：墙面涂刷奶油白乳胶漆并安装简洁护墙板，地面铺设胡桃木地板加白色踢脚线，顶面平吊顶加石膏线，门窗洞口完成套口收口，绝不保留任何裸砖、裸混凝土或粗糙抹灰。点位1（41.2%, 61.1%）放置餐桌组合，包含实木餐桌与餐椅，居中于餐厅地面；点位2（92.7%, 81.9%）放置沙发组合，包含主沙发、单人沙发与茶几，主沙发靠墙。商品需还原参考图的材质、轮廓与相对布局。采用3000K暖白光照明。清理所有施工杂物。四边扫描验收：画面边缘及洞口内侧必须100%完成饰面。只输出一张完整室内效果图。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 57991,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-010客餐厅.jpg",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "餐桌.png",
+            "hasLocalBlob": true
+          },
+          {
+            "position": 2,
+            "name": "沙发组合3.png",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "c620327a-7ef7-485f-b379-3356635344c4",
+      "createdAt": 1795657527167,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "毛坯房 · 完整设计硬装、家具和软装",
+      "sceneMode": "rough_shell",
+      "roomType": "客厅",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "毛坯生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1WW9YD5",
+      "promptBatchLabel": "毛坯生图-单Agent融合 · P-1WW9YD5",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-009",
+      "testCaseId": "TC-009",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1536x1024",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "多人沙发.png",
+          "prompt": "在此处布置沙发",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 70.07168458781362,
+          "y": 70.48984468339306,
+          "region": "画面右侧下部/前景"
+        }
+      ],
+      "fusedPrompt": "{\"acceptance_checklist\": [\"Verify that the original room structure, camera angle, perspective, and proportions from Image 1 are strictly maintained.\", \"Ensure all rough surfaces, including bare brick, exposed concrete, rough plaster, and unfinished edges, are fully finished according to the American style design.\", \"Confirm that the door/window openings retain their original geometry but are finished with appropriate trim or casing.\", \"Check that Point 1 features the multi-person sofa from Image 3, accurately reflecting its category, silhouette, proportions, color, material, and key structural details.\", \"Verify that the sofa at Point 1 is placed correctly on the floor, oriented appropriately relative to the nearest wall and the room's layout.\", \"Ensure the American style DNA is applied, including warm neutral tones, comfortable furniture proportions, and layered lighting.\", \"Confirm that no people, construction debris, tools, or watermarks are present in the final image.\", \"Perform a final scan of the image edges to ensure no unfinished areas or rough surfaces remain visible.\"], \"final_image_prompt\": \"This is a complete interior design task for a living room. Image 1 is the sole basis for the room's structure, camera angle, perspective, framing, and spatial proportions. Image 2 is used only to read the exact location of the point. Image 3 is the product identity image for Point 1. Remove the colored dot, white background, borders, text, and any collage elements in the final output. If the model receives a composite reference board, treat the upper room section as the original scene and point reference, and the lower numbered image section as the product identity images, ultimately generating a single complete room image. \\n\\nStructural Locking & Finishing: Strictly preserve the original geometry, door/window openings, beams, columns, camera angle, and perspective from Image 1. All visible rough surfaces, including bare brick, exposed concrete, rough plaster, construction joints, damaged base layers, and unfinished edges, must be fully finished. Pay special attention to the edges of the frame, foreground entrances, inner sides of door/window openings, door jambs, side walls, wall corners, and the undersides of lintels. Do not leave any bare brick or concrete visible. Finish all door and window openings with appropriate trim, casing, or plaster consistent with the design. \\n\\nStyle Application (American Style): Apply a modern American style characterized by a comfortable and spacious living experience. Use a color palette of creamy white, warm beige, light gray, or soft brown for the base, with wood tones for depth, and accents of navy blue, olive green, caramel, or burgundy. Incorporate materials like oak or walnut wood finishes, comfortable fabrics (cotton, linen, wool, leather, velvet), natural stone, ceramics, and touches of brass or black metal. Use simple wall paneling or molding, and arrange furniture to create a clear center for interaction. \\n\\nPoint Placement & Product Identity: \\n- Point 1 (x: 70.1%, y: 70.5%): This point is located on the floor. Place the multi-person sofa from Image 3 here. The sofa must faithfully reproduce the category, silhouette, proportions, color, material, and key structural details shown in Image 3. Orient the sofa appropriately within the living room layout, ensuring it faces the main interaction area or focal point. \\n\\nLighting & Cleanup: Implement layered lighting with warm white light (2700K-3000K) using a mix of ceiling fixtures, wall sconces, floor lamps, and table lamps to create a cozy atmosphere. Clean up all people, construction debris, trash, tools, temporary materials, and unrelated clutter. \\n\\nFinal Edge Scan: Inspect the top, bottom, left, and right edges of the frame, as well as all door and window openings. Any visible bare brick, exposed concrete, rough plaster, construction joints, damaged base layers, missing door casings, missing baseboards, or unfinished edges will be considered unacceptable and must be repaired. \\n\\nNegative Requirements: low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, bare brick, exposed concrete, unfinished door openings, rough plaster, damaged base layers, construction joints, missing door casings, unfinished edges. \\n\\nOnly output a single complete interior design image.\", \"hard_finish_plan\": [\"Apply a smooth, warm beige or creamy white finish to all walls, covering any bare brick or rough plaster.\", \"Install wood flooring (oak or walnut) throughout the living room.\", \"Finish all door and window openings with clean, simple wood trim or casing.\", \"Install baseboards along all wall-floor junctions.\", \"Ensure the ceiling is smoothly finished and painted white, potentially adding simple crown molding.\"], \"lighting_plan\": [\"Install a central chandelier or pendant light with a classic American silhouette.\", \"Add recessed lighting or track lighting for general illumination.\", \"Incorporate floor lamps or table lamps near the sofa for layered, warm lighting (2700K-3000K).\"], \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, bare brick, exposed concrete, unfinished door openings, rough plaster, damaged base layers, construction joints, missing door casings, unfinished edges\", \"placement_plan\": [{\"anchor_surface\": \"floor\", \"identity_features\": [\"multi-person sofa\", \"specific color and material from Image 3\", \"specific silhouette and proportions from Image 3\"], \"input_type\": \"product_image\", \"items\": [\"multi-person sofa\"], \"nearest_wall\": \"back wall or side wall depending on layout\", \"placement\": \"Placed on the floor at the specified coordinates, oriented to form a comfortable seating area.\", \"point_id\": 1, \"preservation\": [\"category\", \"silhouette\", \"proportions\", \"color\", \"material\", \"key structural details\"], \"product_mode\": \"single\", \"relative_layout\": [\"Oriented towards the center of the room or a focal point.\"]}], \"room_type\": \"living room\", \"scene_analysis\": {\"camera\": \"Standard interior perspective\", \"fixed_geometry\": [\"walls\", \"floor\", \"ceiling\", \"door/window openings\"], \"openings\": [\"doorways\", \"windows\"], \"rough_surfaces_to_finish\": [\"bare brick\", \"exposed concrete\", \"rough plaster\", \"unfinished edges\"], \"structural_limits\": [\"room boundaries\", \"ceiling height\", \"wall positions\"]}, \"status\": \"ok\", \"style_application\": [\"Warm neutral color palette (creamy white, warm beige).\", \"Wood flooring (oak or walnut).\", \"Comfortable, generously proportioned furniture.\", \"Simple wall paneling or molding.\", \"Layered warm lighting (2700K-3000K).\"], \"warnings\": []}",
+      "finalPrompt": "This is a complete interior design task for a living room. Image 1 is the sole basis for the room's structure, camera angle, perspective, framing, and spatial proportions. Image 2 is used only to read the exact location of the point. Image 3 is the product identity image for Point 1. Remove the colored dot, white background, borders, text, and any collage elements in the final output. If the model receives a composite reference board, treat the upper room section as the original scene and point reference, and the lower numbered image section as the product identity images, ultimately generating a single complete room image. \n\nStructural Locking & Finishing: Strictly preserve the original geometry, door/window openings, beams, columns, camera angle, and perspective from Image 1. All visible rough surfaces, including bare brick, exposed concrete, rough plaster, construction joints, damaged base layers, and unfinished edges, must be fully finished. Pay special attention to the edges of the frame, foreground entrances, inner sides of door/window openings, door jambs, side walls, wall corners, and the undersides of lintels. Do not leave any bare brick or concrete visible. Finish all door and window openings with appropriate trim, casing, or plaster consistent with the design. \n\nStyle Application (American Style): Apply a modern American style characterized by a comfortable and spacious living experience. Use a color palette of creamy white, warm beige, light gray, or soft brown for the base, with wood tones for depth, and accents of navy blue, olive green, caramel, or burgundy. Incorporate materials like oak or walnut wood finishes, comfortable fabrics (cotton, linen, wool, leather, velvet), natural stone, ceramics, and touches of brass or black metal. Use simple wall paneling or molding, and arrange furniture to create a clear center for interaction. \n\nPoint Placement & Product Identity: \n- Point 1 (x: 70.1%, y: 70.5%): This point is located on the floor. Place the multi-person sofa from Image 3 here. The sofa must faithfully reproduce the category, silhouette, proportions, color, material, and key structural details shown in Image 3. Orient the sofa appropriately within the living room layout, ensuring it faces the main interaction area or focal point. \n\nLighting & Cleanup: Implement layered lighting with warm white light (2700K-3000K) using a mix of ceiling fixtures, wall sconces, floor lamps, and table lamps to create a cozy atmosphere. Clean up all people, construction debris, trash, tools, temporary materials, and unrelated clutter. \n\nFinal Edge Scan: Inspect the top, bottom, left, and right edges of the frame, as well as all door and window openings. Any visible bare brick, exposed concrete, rough plaster, construction joints, damaged base layers, missing door casings, missing baseboards, or unfinished edges will be considered unacceptable and must be repaired. \n\nNegative Requirements: low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, bare brick, exposed concrete, unfinished door openings, rough plaster, damaged base layers, construction joints, missing door casings, unfinished edges. \n\nOnly output a single complete interior design image.",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 49272,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-009 客厅.jpeg",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "多人沙发.png",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "e9b9fc6b-22c5-4bf7-a2ae-ea10ec1492b8",
+      "createdAt": 1795657477742,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "毛坯房 · 完整设计硬装、家具和软装",
+      "sceneMode": "rough_shell",
+      "roomType": "客厅",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "毛坯生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1WW9YD5",
+      "promptBatchLabel": "毛坯生图-单Agent融合 · P-1WW9YD5",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-008",
+      "testCaseId": "TC-008",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1536x1024",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "电视机柜3.png",
+          "prompt": "在此处布置电视机",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 43.18996415770609,
+          "y": 62.365591397849464,
+          "region": "画面中部中部"
+        },
+        {
+          "position": 2,
+          "name": "沙发组合4.jfif",
+          "prompt": "在此处布置沙发",
+          "customText": "",
+          "referenceScope": "coordinated_set_expected",
+          "x": 44.623655913978496,
+          "y": 89.6057347670251,
+          "region": "画面中部下部/前景"
+        }
+      ],
+      "fusedPrompt": "{\"acceptance_checklist\": [\"Verify original room structure, camera angle, and perspective are preserved.\", \"Ensure all rough surfaces (bare brick, concrete, rough plaster) are fully finished.\", \"Check that Point 1 (TV cabinet) is placed correctly against the designated wall.\", \"Check that Point 2 (Sofa set) is placed correctly in the designated area.\", \"Verify all items from the product images are included and match their respective identities.\", \"Confirm the American style DNA is applied (warm tones, wood, comfortable fabrics).\", \"Ensure no people, construction debris, or watermarks are present.\"], \"final_image_prompt\": \"Generate a single, complete interior rendering based on the provided images. Image 1 is the sole foundation for the room's structure, camera angle, perspective, and proportions. Image 2 indicates placement points. Images 3-5 are product identity references mapped by point_manifest. Remove all dots, white backgrounds, borders, text, and collages in the final output. If receiving a composite reference board, treat the top room section as the original scene and placement guide, and the bottom numbered sections as product identities, restoring a single complete room rendering. \\n\\nRoom Type: Living Room. \\nStyle: American Style. Apply warm white/beige base colors, oak/walnut wood finishes, comfortable fabrics (cotton, linen, leather), and simple wall moldings. \\n\\nStructural Lock & Finishing: Preserve all original geometry, doors, windows, beams, and camera perspective. Finish all rough surfaces. Cover all bare brick, exposed concrete, rough plaster, construction joints, and damaged bases with finished materials (paint, wood, stone, tile). Ensure all door/window frames, baseboards, and edges are fully completed. Specifically check the four edges of the frame and foreground entrances; no rough surfaces or bare brick should remain visible. \\n\\nPlacement & Products: \\n- Point 1 (x: 43.2%, y: 62.4%): TV cabinet. Place against the wall indicated by the dot. Use Product Image 3. Maintain the exact design, proportions, color, and material of the TV cabinet shown. Since this is a living room with a TV cabinet, include a TV. \\n- Point 2 (x: 44.6%, y: 89.6%): Sofa set. Place in the area indicated by the dot. Use Product Image 4. This is a coordinated set; include all core members (sofas, chairs, coffee table if present in the image) maintaining their relative layout, orientation, spacing, and scale hierarchy. The main sofa seating should face the TV, forming a clear viewing axis. \\n\\nLighting: Use warm white light (2700K-3000K) with layered lighting (chandeliers, wall lamps, floor lamps) to create a comfortable atmosphere. \\n\\nCleanup: Remove all people, trash, tools, temporary construction materials, and unrelated clutter. \\n\\nFinal Four-Edge Scan: Inspect the top, bottom, left, and right edges of the frame and all door/window openings. Any visible bare brick, exposed concrete, rough plaster, construction joints, damaged bases, missing door frames, missing baseboards, or unfinished edges are unacceptable and must be fixed. \\n\\nNegative Requirements: low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, missing set members, people, construction debris, trash, tools, watermark, bare brick, exposed concrete, rough plaster, damaged base, construction joints, missing door frames, unfinished edges. \\n\\nOutput only one complete interior rendering.\", \"hard_finish_plan\": [\"Apply warm white or beige paint to walls.\", \"Install simple wall moldings or wainscoting.\", \"Finish floors with wood flooring (oak or walnut).\", \"Complete all door and window casings with finished wood or painted trim.\", \"Install baseboards throughout the room.\", \"Finish the ceiling with smooth plaster and paint.\"], \"lighting_plan\": [\"Install a central chandelier or pendant light suitable for American style.\", \"Add layered lighting with floor lamps or table lamps near the sofa area.\", \"Use warm white light (2700K-3000K) for a cozy atmosphere.\"], \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, missing set members, people, construction debris, trash, tools, watermark, bare brick, exposed concrete, rough plaster, damaged base, construction joints, missing door frames, unfinished edges\", \"placement_plan\": [{\"anchor_surface\": \"Wall\", \"identity_features\": [\"TV cabinet design from Image 3\", \"Specific proportions and materials\"], \"input_type\": \"product_image\", \"items\": [\"TV cabinet\", \"TV\"], \"nearest_wall\": \"Wall indicated by Point 1\", \"placement\": \"Against the wall\", \"point_id\": 1, \"preservation\": [\"Design\", \"Proportions\", \"Color\", \"Material\"], \"product_mode\": \"single\", \"relative_layout\": [\"Centered on the wall segment\"]}, {\"anchor_surface\": \"Floor\", \"identity_features\": [\"Sofa set design from Image 4\", \"Specific upholstery and frame details\"], \"input_type\": \"product_image\", \"items\": [\"Sofa\", \"Armchairs (if applicable)\", \"Coffee table (if applicable)\"], \"nearest_wall\": \"Wall behind the sofa area\", \"placement\": \"Freestanding in the room center\", \"point_id\": 2, \"preservation\": [\"All core members\", \"Relative layout\", \"Orientation\", \"Spacing\", \"Scale hierarchy\"], \"product_mode\": \"bundle\", \"relative_layout\": [\"Main sofa facing the TV cabinet\", \"Forming a clear viewing axis\"]}], \"room_type\": \"Living Room\", \"scene_analysis\": {\"camera\": \"Eye-level perspective\", \"fixed_geometry\": [\"Walls\", \"Floor\", \"Ceiling\", \"Beams\"], \"openings\": [\"Windows\", \"Doors\"], \"rough_surfaces_to_finish\": [\"Bare brick walls\", \"Exposed concrete\", \"Rough plaster\", \"Unfinished edges around openings\"], \"structural_limits\": [\"Room boundaries\", \"Ceiling height\"]}, \"status\": \"ok\", \"style_application\": [\"Warm white/beige base colors\", \"Oak/walnut wood finishes\", \"Comfortable fabrics (cotton, linen, leather)\", \"Simple wall moldings\", \"Layered warm lighting\"], \"warnings\": []}",
+      "finalPrompt": "Generate a single, complete interior rendering based on the provided images. Image 1 is the sole foundation for the room's structure, camera angle, perspective, and proportions. Image 2 indicates placement points. Images 3-5 are product identity references mapped by point_manifest. Remove all dots, white backgrounds, borders, text, and collages in the final output. If receiving a composite reference board, treat the top room section as the original scene and placement guide, and the bottom numbered sections as product identities, restoring a single complete room rendering. \n\nRoom Type: Living Room. \nStyle: American Style. Apply warm white/beige base colors, oak/walnut wood finishes, comfortable fabrics (cotton, linen, leather), and simple wall moldings. \n\nStructural Lock & Finishing: Preserve all original geometry, doors, windows, beams, and camera perspective. Finish all rough surfaces. Cover all bare brick, exposed concrete, rough plaster, construction joints, and damaged bases with finished materials (paint, wood, stone, tile). Ensure all door/window frames, baseboards, and edges are fully completed. Specifically check the four edges of the frame and foreground entrances; no rough surfaces or bare brick should remain visible. \n\nPlacement & Products: \n- Point 1 (x: 43.2%, y: 62.4%): TV cabinet. Place against the wall indicated by the dot. Use Product Image 3. Maintain the exact design, proportions, color, and material of the TV cabinet shown. Since this is a living room with a TV cabinet, include a TV. \n- Point 2 (x: 44.6%, y: 89.6%): Sofa set. Place in the area indicated by the dot. Use Product Image 4. This is a coordinated set; include all core members (sofas, chairs, coffee table if present in the image) maintaining their relative layout, orientation, spacing, and scale hierarchy. The main sofa seating should face the TV, forming a clear viewing axis. \n\nLighting: Use warm white light (2700K-3000K) with layered lighting (chandeliers, wall lamps, floor lamps) to create a comfortable atmosphere. \n\nCleanup: Remove all people, trash, tools, temporary construction materials, and unrelated clutter. \n\nFinal Four-Edge Scan: Inspect the top, bottom, left, and right edges of the frame and all door/window openings. Any visible bare brick, exposed concrete, rough plaster, construction joints, damaged bases, missing door frames, missing baseboards, or unfinished edges are unacceptable and must be fixed. \n\nNegative Requirements: low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, missing set members, people, construction debris, trash, tools, watermark, bare brick, exposed concrete, rough plaster, damaged base, construction joints, missing door frames, unfinished edges. \n\nOutput only one complete interior rendering.",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 72304,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-008 客厅4.jpg",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "电视机柜3.png",
+            "hasLocalBlob": true
+          },
+          {
+            "position": 2,
+            "name": "沙发组合4.jfif",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "64fd46c1-bd27-499d-ad84-fc49558fe3e5",
+      "createdAt": 1795657405296,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "毛坯房 · 完整设计硬装、家具和软装",
+      "sceneMode": "rough_shell",
+      "roomType": "阳台",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "毛坯生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1WW9YD5",
+      "promptBatchLabel": "毛坯生图-单Agent融合 · P-1WW9YD5",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-007",
+      "testCaseId": "TC-007",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1024x1536",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "阳台功能柜.jpg",
+          "prompt": "在此处布置阳台洗手台",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 44.27868785821715,
+          "y": 50.35681610247027,
+          "region": "画面中部中部"
+        }
+      ],
+      "fusedPrompt": "{\"acceptance_checklist\": [\"Check if the original room structure, camera angle, and perspective are preserved.\", \"Check if all rough surfaces, including edges and foreground, are fully finished.\", \"Check if the balcony cabinet is placed at point 1.\", \"Check if the American style elements are applied.\", \"Check if the lighting is warm and layered.\"], \"final_image_prompt\": \"图1是唯一基础场景；图2只用于读取点位；图3按 point_manifest 映射为商品身份图；最终移除圆点、白底、边框、文字和拼版。保留原始结构几何、洞口、梁柱、镜头、透视、画幅和比例。完成所有毛坯面，包括画面四边、前景入口、门窗洞口内侧、门垛、侧边、墙体转角、过梁底面和被裁切的近景结构，不得残留裸砖、裸露混凝土、粗糙抹灰、施工缝、破损基层和未完成收口。房间类型：阳台。风格：美式风格。墙面采用奶油白或暖米色涂料，地面铺设木纹砖或复古地砖。点位1 (44.3%, 50.4%)：放置阳台功能柜，贴合最近墙面，主体向室内展开。商品特征：参考图3，保留其品类、轮廓、比例、颜色、材质、关键结构和部件数量。灯光：采用约2700K至3000K的暖白光，营造舒适、亲切的氛围。清理人物、垃圾、工具、临时施工材料和无关杂物。最终四边扫描验收：检查画面上、下、左、右边缘和所有门窗洞口，任何可见裸砖、裸混凝土、粗糙抹灰、施工缝、破损基层、缺失门套、缺失踢脚线或未完成收口都判定为不合格并必须修复。只输出一张完整室内效果图。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口\", \"hard_finish_plan\": [\"Finish all rough walls with cream white or warm beige paint.\", \"Install wood-look tiles or vintage floor tiles.\", \"Finish all window and door openings with proper casings.\"], \"lighting_plan\": [\"Use 2700K-3000K warm white light.\", \"Install ceiling lights or wall sconces for general illumination.\"], \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口\", \"placement_plan\": [{\"anchor_surface\": \"wall\", \"identity_features\": [\"balcony cabinet\", \"storage\", \"wood or painted finish\"], \"input_type\": \"product_image\", \"items\": [\"balcony cabinet\"], \"nearest_wall\": \"back wall\", \"placement\": \"placed against the wall at point 1\", \"point_id\": 1, \"preservation\": [\"category\", \"proportion\", \"color\", \"material\"], \"product_mode\": \"single\", \"relative_layout\": [\"standalone\"]}], \"room_type\": \"阳台\", \"scene_analysis\": {\"camera\": \"eye-level perspective\", \"fixed_geometry\": [\"walls\", \"floor\", \"ceiling\"], \"openings\": [\"windows\", \"doors\"], \"rough_surfaces_to_finish\": [\"bare concrete\", \"rough plaster\", \"unfinished edges\"], \"structural_limits\": [\"room boundaries\", \"ceiling height\"]}, \"status\": \"ok\", \"style_application\": [\"Cream white or warm beige walls.\", \"Wood-look or vintage floor tiles.\", \"American style balcony cabinet.\", \"Warm lighting (2700K-3000K).\", \"Clean and comfortable atmosphere.\"], \"warnings\": []}",
+      "finalPrompt": "图1是唯一基础场景；图2只用于读取点位；图3按 point_manifest 映射为商品身份图；最终移除圆点、白底、边框、文字和拼版。保留原始结构几何、洞口、梁柱、镜头、透视、画幅和比例。完成所有毛坯面，包括画面四边、前景入口、门窗洞口内侧、门垛、侧边、墙体转角、过梁底面和被裁切的近景结构，不得残留裸砖、裸露混凝土、粗糙抹灰、施工缝、破损基层和未完成收口。房间类型：阳台。风格：美式风格。墙面采用奶油白或暖米色涂料，地面铺设木纹砖或复古地砖。点位1 (44.3%, 50.4%)：放置阳台功能柜，贴合最近墙面，主体向室内展开。商品特征：参考图3，保留其品类、轮廓、比例、颜色、材质、关键结构和部件数量。灯光：采用约2700K至3000K的暖白光，营造舒适、亲切的氛围。清理人物、垃圾、工具、临时施工材料和无关杂物。最终四边扫描验收：检查画面上、下、左、右边缘和所有门窗洞口，任何可见裸砖、裸混凝土、粗糙抹灰、施工缝、破损基层、缺失门套、缺失踢脚线或未完成收口都判定为不合格并必须修复。只输出一张完整室内效果图。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 60477,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-007 阳台.jpg",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "阳台功能柜.jpg",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "9ea421c2-bf9e-4b94-b5d8-251ea384b172",
+      "createdAt": 1795657344647,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "毛坯房 · 完整设计硬装、家具和软装",
+      "sceneMode": "rough_shell",
+      "roomType": "厨房",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "毛坯生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1WW9YD5",
+      "promptBatchLabel": "毛坯生图-单Agent融合 · P-1WW9YD5",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-006",
+      "testCaseId": "TC-006",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1536x1024",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "炉灶1.jpg",
+          "prompt": "在此处布置炉灶",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 12.186379928315413,
+          "y": 87.61449621664676,
+          "region": "画面左侧下部/前景"
+        }
+      ],
+      "fusedPrompt": "{\"acceptance_checklist\": [\"Check that the original room structure, camera angle, and perspective are preserved.\", \"Verify that all rough surfaces, including exposed brick, concrete, and unfinished edges, are fully finished.\", \"Ensure the room is styled according to the American style DNA.\", \"Confirm that the product at point 1 is placed correctly and matches the reference image.\", \"Check that the lighting plan is implemented.\", \"Verify that no people, construction debris, or watermarks are present.\"], \"final_image_prompt\": \"The image is a fully finished interior design of a kitchen based on the provided original room structure. The camera angle, perspective, and fixed geometry must remain exactly as in the original image. All rough surfaces, including exposed brick, concrete, and unfinished edges, must be fully finished with appropriate materials. The room is styled in an American style, featuring a comfortable and spacious layout, clean lines, and a warm color palette of cream white, warm beige, and wood tones. The main materials include oak or walnut wood, natural stone, and ceramics. The lighting is warm white (2700K-3000K), creating a cozy atmosphere. Point 1 (x: 12.2%, y: 87.6%) features a stove, placed according to the reference image, maintaining its specific design, color, and proportions. The stove should be integrated into the kitchen layout, facing the center of the room. Ensure all construction debris, tools, and people are removed. The final image must be a single, complete interior rendering without any reference boards, dots, or text. Negative requirements: low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, exposed brick, bare concrete, rough plaster, unfinished edges.\", \"hard_finish_plan\": [\"Finish all walls with a smooth, warm beige or cream white paint.\", \"Install wood flooring or ceramic tiles suitable for a kitchen.\", \"Finish the ceiling with a smooth, white surface.\", \"Ensure all door and window frames are fully finished and painted.\"], \"lighting_plan\": [\"Install warm white (2700K-3000K) ambient lighting.\", \"Add task lighting above the stove and preparation areas.\", \"Include decorative pendant lights if appropriate for the kitchen layout.\"], \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, exposed brick, bare concrete, rough plaster, unfinished edges\", \"placement_plan\": [{\"anchor_surface\": \"floor\", \"identity_features\": [\"stove\", \"specific design from reference image\"], \"input_type\": \"product_image\", \"items\": [\"stove\"], \"nearest_wall\": \"left wall\", \"placement\": \"placed on the floor, against the left wall\", \"point_id\": 1, \"preservation\": [\"design\", \"color\", \"proportions\"], \"product_mode\": \"single\", \"relative_layout\": [\"facing the center of the room\"]}], \"room_type\": \"kitchen\", \"scene_analysis\": {\"camera\": \"eye-level perspective\", \"fixed_geometry\": [\"walls\", \"floor\", \"ceiling\", \"door/window openings\"], \"openings\": [\"doorway\", \"window\"], \"rough_surfaces_to_finish\": [\"exposed brick\", \"bare concrete\", \"unfinished edges\"], \"structural_limits\": [\"room dimensions\", \"ceiling height\"]}, \"status\": \"ok\", \"style_application\": [\"Apply American style DNA.\", \"Use warm color palette (cream white, warm beige, wood tones).\", \"Incorporate wood and natural stone materials.\", \"Ensure comfortable and spacious layout.\", \"Use warm white lighting (2700K-3000K).\"], \"warnings\": []}",
+      "finalPrompt": "The image is a fully finished interior design of a kitchen based on the provided original room structure. The camera angle, perspective, and fixed geometry must remain exactly as in the original image. All rough surfaces, including exposed brick, concrete, and unfinished edges, must be fully finished with appropriate materials. The room is styled in an American style, featuring a comfortable and spacious layout, clean lines, and a warm color palette of cream white, warm beige, and wood tones. The main materials include oak or walnut wood, natural stone, and ceramics. The lighting is warm white (2700K-3000K), creating a cozy atmosphere. Point 1 (x: 12.2%, y: 87.6%) features a stove, placed according to the reference image, maintaining its specific design, color, and proportions. The stove should be integrated into the kitchen layout, facing the center of the room. Ensure all construction debris, tools, and people are removed. The final image must be a single, complete interior rendering without any reference boards, dots, or text. Negative requirements: low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, exposed brick, bare concrete, rough plaster, unfinished edges.",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 54776,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-006厨房2.jpg",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "炉灶1.jpg",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "033bed5b-053d-4eb4-9446-88be0f88e042",
+      "createdAt": 1795657289538,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "毛坯房 · 完整设计硬装、家具和软装",
+      "sceneMode": "rough_shell",
+      "roomType": "玄关",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "毛坯生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1WW9YD5",
+      "promptBatchLabel": "毛坯生图-单Agent融合 · P-1WW9YD5",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-005",
+      "testCaseId": "TC-005",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1024x1536",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "矮柜.png",
+          "prompt": "在此处布置洗手台",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 82.52103573025487,
+          "y": 76.6591691282079,
+          "region": "画面右侧下部/前景"
+        },
+        {
+          "position": 2,
+          "name": "装饰凳.png",
+          "prompt": "在此处布置淋浴房",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 50.522336490386564,
+          "y": 60.0092138424433,
+          "region": "画面中部中部"
+        }
+      ],
+      "fusedPrompt": "{\"status\": \"ok\", \"room_type\": \"玄关\", \"scene_analysis\": {\"camera\": \"平视，略带透视\", \"fixed_geometry\": [\"地面\", \"天花\", \"墙面\", \"门洞\"], \"openings\": [\"门洞\"], \"structural_limits\": [\"墙体边界\", \"门洞尺寸\"], \"rough_surfaces_to_finish\": [\"裸砖墙\", \"粗糙抹灰\", \"未完成门套\"]}, \"style_application\": [\"墙面采用奶油白涂料，局部增加简洁护墙板\", \"地面铺设胡桃木色实木地板\", \"门套采用白色木饰面完成收口\", \"踢脚线采用白色木质\", \"天花平整，无复杂吊顶\"], \"hard_finish_plan\": [\"所有裸砖墙面抹灰并涂刷奶油白乳胶漆\", \"门洞安装白色木质门套\", \"地面铺设胡桃木色实木地板\", \"安装白色木质踢脚线\", \"天花板刮腻子并涂刷白色乳胶漆\"], \"lighting_plan\": [\"天花板安装暖白光筒灯\", \"矮柜上方可增加壁灯或台灯提供局部照明\"], \"placement_plan\": [{\"point_id\": 1, \"anchor_surface\": \"右侧墙面\", \"nearest_wall\": \"右侧墙面\", \"input_type\": \"product_image\", \"product_mode\": \"single\", \"items\": [\"矮柜\"], \"identity_features\": [\"木质\", \"双开门\", \"金属把手\", \"复古造型\"], \"relative_layout\": [\"靠右侧墙面放置\"], \"placement\": \"靠右侧墙面放置，背面贴合墙面\", \"preservation\": [\"材质\", \"颜色\", \"造型\", \"比例\"]}, {\"point_id\": 2, \"anchor_surface\": \"地面\", \"nearest_wall\": \"左侧墙面\", \"input_type\": \"product_image\", \"product_mode\": \"single\", \"items\": [\"装饰凳\"], \"identity_features\": [\"木质框架\", \"软包坐垫\", \"方形\"], \"relative_layout\": [\"放置在门洞左侧地面\"], \"placement\": \"放置在门洞左侧地面，靠近左侧墙面\", \"preservation\": [\"材质\", \"颜色\", \"造型\", \"比例\"]}], \"acceptance_checklist\": [\"所有裸砖墙面已完成饰面\", \"门洞已安装门套\", \"矮柜和装饰凳按点位放置且款式一致\", \"无施工垃圾和人物\"], \"final_image_prompt\": \"基于图1的原始结构、镜头和透视，生成一张完整的玄关效果图。图2用于读取点位，图3至图5按point_manifest映射为商品身份图。最终移除圆点、白底、边框、文字和拼版。如果收到综合参考板，上方为原始场景与点位，下方同编号为商品图，最终恢复为单张完整房间效果图。结构锁定：保留所有墙体、门洞的几何形状和尺寸。毛坯竣工：所有可见的裸砖墙、粗糙抹灰必须抹灰并涂刷奶油白乳胶漆；门洞必须安装白色木质门套；地面铺设胡桃木色实木地板；安装白色木质踢脚线；天花板刮腻子并涂刷白色乳胶漆。画面四边和前景入口的墙面、门洞侧边必须全部完成饰面，不得残留裸砖或粗糙基层。风格方案：现代美式风格，墙面奶油白，地面胡桃木色，门套和踢脚线白色，整体氛围温暖舒适。逐点落位与商品保真：点位1（x:82.5%, y:76.7%）位于右侧墙面，放置图3的矮柜，木质、双开门、金属把手、复古造型，背面贴合右侧墙面；点位2（x:50.5%, y:60%）位于地面，放置图4的装饰凳，木质框架、软包坐垫、方形，放置在门洞左侧地面。灯光：天花板暖白光筒灯。清理要求：移除所有施工垃圾、工具和人物。最终验收：检查画面四边和门洞，任何可见裸砖、粗糙抹灰、缺失门套或未完成收口均不合格。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口。只输出一张完整室内效果图。\", \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口\", \"warnings\": []}",
+      "finalPrompt": "基于图1的原始结构、镜头和透视，生成一张完整的玄关效果图。图2用于读取点位，图3至图5按point_manifest映射为商品身份图。最终移除圆点、白底、边框、文字和拼版。如果收到综合参考板，上方为原始场景与点位，下方同编号为商品图，最终恢复为单张完整房间效果图。结构锁定：保留所有墙体、门洞的几何形状和尺寸。毛坯竣工：所有可见的裸砖墙、粗糙抹灰必须抹灰并涂刷奶油白乳胶漆；门洞必须安装白色木质门套；地面铺设胡桃木色实木地板；安装白色木质踢脚线；天花板刮腻子并涂刷白色乳胶漆。画面四边和前景入口的墙面、门洞侧边必须全部完成饰面，不得残留裸砖或粗糙基层。风格方案：现代美式风格，墙面奶油白，地面胡桃木色，门套和踢脚线白色，整体氛围温暖舒适。逐点落位与商品保真：点位1（x:82.5%, y:76.7%）位于右侧墙面，放置图3的矮柜，木质、双开门、金属把手、复古造型，背面贴合右侧墙面；点位2（x:50.5%, y:60%）位于地面，放置图4的装饰凳，木质框架、软包坐垫、方形，放置在门洞左侧地面。灯光：天花板暖白光筒灯。清理要求：移除所有施工垃圾、工具和人物。最终验收：检查画面四边和门洞，任何可见裸砖、粗糙抹灰、缺失门套或未完成收口均不合格。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口。只输出一张完整室内效果图。",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 58649,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-004卫浴.png",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "矮柜.png",
+            "hasLocalBlob": true
+          },
+          {
+            "position": 2,
+            "name": "装饰凳.png",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "5ba843ea-a9a6-4b79-bae2-6d47d37aa380",
+      "createdAt": 1795657230614,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "毛坯房 · 完整设计硬装、家具和软装",
+      "sceneMode": "rough_shell",
+      "roomType": "卫生间",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "毛坯生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1WW9YD5",
+      "promptBatchLabel": "毛坯生图-单Agent融合 · P-1WW9YD5",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-004",
+      "testCaseId": "TC-004",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1024x1536",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "洗手台2.jpg",
+          "prompt": "在此处布置洗手台",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 82.52103573025487,
+          "y": 76.6591691282079,
+          "region": "画面右侧下部/前景"
+        },
+        {
+          "position": 2,
+          "name": "淋浴房1.jpg",
+          "prompt": "在此处布置淋浴房",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 50.522336490386564,
+          "y": 60.0092138424433,
+          "region": "画面中部中部"
+        }
+      ],
+      "fusedPrompt": "{\"acceptance_checklist\": [\"画面四边及前景无裸露毛坯面\", \"门窗洞口及墙角完成饰面收口\", \"点位1洗手台组合完整且位置准确\", \"点位2淋浴房完整且位置准确\", \"符合美式风格材质与色彩特征\"], \"final_image_prompt\": \"图1为唯一基础场景，图2为点位依据，图3-4为商品身份图，最终移除圆点及拼版。只输出一张完整室内效果图。空间功能：卫生间。结构锁定：保留原图透视、画幅、墙体几何与门窗洞口位置。毛坯竣工：画面四边、前景入口、门洞侧边、过梁底面及所有可见裸砖、裸混凝土、粗糙抹灰必须全部完成饰面，不得残留施工状态。风格方案（美式风格）：奶油白与浅灰底色，搭配天然石材墙地砖，胡桃木或橡木材质洗手台，局部黄铜五金点缀。点位1（82.5%, 76.7%）：靠右侧墙面放置洗手台组合（包含浴室柜、台盆、镜子），保持参考图款式、材质与相对布局。点位2（50.5%, 60%）：靠正前方墙面安装淋浴房，保持参考图玻璃隔断及五金款式。灯光：2700K-3000K暖白光，分层布置顶灯与镜前灯。清理所有施工垃圾与杂物。验收：检查画面上下左右边缘及洞口，任何可见毛坯面均视为不合格。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口。\", \"hard_finish_plan\": [\"地面：铺设浅灰色或米色防滑天然石材纹理瓷砖\", \"墙面：铺设与地面呼应的浅色系防水瓷砖，可加腰线细节\", \"天花：防水石膏板吊顶，刷防潮哑光白漆\", \"门窗套：安装白色或木色实木门窗套，完成所有收口\"], \"lighting_plan\": [\"基础照明：天花嵌入式防眩光筒灯（3000K暖白光）\", \"重点照明：洗手台上方安装美式复古黄铜壁灯或镜前灯\", \"淋浴区：独立防水筒灯提供充足照明\"], \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口\", \"placement_plan\": [{\"anchor_surface\": \"右侧墙面与地面交界\", \"identity_features\": [\"浴室柜主体\", \"洗手盆\", \"浴室镜\"], \"input_type\": \"product_image\", \"items\": [\"洗手台组合\"], \"nearest_wall\": \"右侧墙面\", \"placement\": \"靠右侧墙面安装，正面朝向室内中心\", \"point_id\": 1, \"preservation\": [\"柜体材质与颜色\", \"镜子形状\", \"五金配件款式\"], \"product_mode\": \"bundle\", \"relative_layout\": [\"镜子位于台盆正上方\", \"台盆嵌入或放置于柜体上方\"]}, {\"anchor_surface\": \"正前方墙面与地面交界\", \"identity_features\": [\"玻璃隔断\", \"淋浴五金\", \"底座或挡水条\"], \"input_type\": \"product_image\", \"items\": [\"淋浴房\"], \"nearest_wall\": \"正前方墙面\", \"placement\": \"靠正前方墙面安装，占据该区域角落或整面\", \"point_id\": 2, \"preservation\": [\"玻璃边框颜色\", \"开门方式\", \"整体比例\"], \"product_mode\": \"single\", \"relative_layout\": [\"独立占据淋浴区域\"]}], \"room_type\": \"卫生间\", \"scene_analysis\": {\"camera\": \"平视或微俯视，展现卫生间纵深\", \"fixed_geometry\": [\"四周墙体轮廓\", \"地面与天花板界线\"], \"openings\": [\"可能的门洞或窗洞（依原图而定）\"], \"rough_surfaces_to_finish\": [\"所有可见裸砖墙面\", \"裸露混凝土基层\", \"未处理的门窗洞口侧边\"], \"structural_limits\": [\"墙体转角位置\", \"顶面过梁或管道限制\"]}, \"status\": \"ok\", \"style_application\": [\"色彩：奶油白、暖米色底色，搭配木色与局部黄铜\", \"材质：天然石材纹理瓷砖，胡桃木/橡木浴室柜\", \"造型：端正几何轮廓，适度加入圆角或美式线条\", \"灯光：3000K暖白光营造温馨氛围\"], \"warnings\": [\"未提供马桶点位，按规则不主动添加马桶\", \"需确保画面边缘毛坯面完全覆盖\"]}",
+      "finalPrompt": "图1为唯一基础场景，图2为点位依据，图3-4为商品身份图，最终移除圆点及拼版。只输出一张完整室内效果图。空间功能：卫生间。结构锁定：保留原图透视、画幅、墙体几何与门窗洞口位置。毛坯竣工：画面四边、前景入口、门洞侧边、过梁底面及所有可见裸砖、裸混凝土、粗糙抹灰必须全部完成饰面，不得残留施工状态。风格方案（美式风格）：奶油白与浅灰底色，搭配天然石材墙地砖，胡桃木或橡木材质洗手台，局部黄铜五金点缀。点位1（82.5%, 76.7%）：靠右侧墙面放置洗手台组合（包含浴室柜、台盆、镜子），保持参考图款式、材质与相对布局。点位2（50.5%, 60%）：靠正前方墙面安装淋浴房，保持参考图玻璃隔断及五金款式。灯光：2700K-3000K暖白光，分层布置顶灯与镜前灯。清理所有施工垃圾与杂物。验收：检查画面上下左右边缘及洞口，任何可见毛坯面均视为不合格。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口。",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 61776,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-004卫浴.png",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "洗手台2.jpg",
+            "hasLocalBlob": true
+          },
+          {
+            "position": 2,
+            "name": "淋浴房1.jpg",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "2f2a9988-2eb2-4ea1-96be-3947a98dae6d",
+      "createdAt": 1795657168497,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "毛坯房 · 完整设计硬装、家具和软装",
+      "sceneMode": "rough_shell",
+      "roomType": "卧室",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "毛坯生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1WW9YD5",
+      "promptBatchLabel": "毛坯生图-单Agent融合 · P-1WW9YD5",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-003",
+      "testCaseId": "TC-003",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1024x1536",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "书桌2.jfif",
+          "prompt": "在此处布置书桌",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 48.70127230600382,
+          "y": 41.75482454803207,
+          "region": "画面中部中部"
+        },
+        {
+          "position": 2,
+          "name": "双人床3.png",
+          "prompt": "在此处布置床",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 13.320596723710418,
+          "y": 54.04713270936862,
+          "region": "画面左侧中部"
+        }
+      ],
+      "fusedPrompt": "{\"acceptance_checklist\": [\"Verify all bare brick, concrete, and rough plaster surfaces are fully finished.\", \"Check that door and window openings have proper frames and finishes.\", \"Ensure Point 1 (Desk) is placed correctly according to the coordinates and product image.\", \"Ensure Point 2 (Double Bed) is placed correctly according to the coordinates and product image.\", \"Confirm the American style DNA is applied (warm tones, wood, comfortable fabrics).\"], \"final_image_prompt\": \"Generate a single, complete interior rendering based on the provided raw room image. The room is a bedroom designed in a modern American style. All bare brick, concrete, rough plaster, construction joints, and unfinished edges must be fully finished with appropriate materials (e.g., painted walls, wood flooring, proper door/window frames). The style features warm white/beige base colors, wood accents, and comfortable fabrics. Point 1 (x: 48.7%, y: 41.8%) is a desk, placed according to the product image, maintaining its specific design, color, and proportions. Point 2 (x: 13.3%, y: 54%) is a double bed, placed according to the product image, including all core components (frame, mattress, bedding) and maintaining their relative layout. Ensure proper lighting (2700K-3000K warm white) with layered sources. Remove all construction debris, tools, and people. Do not alter the original room structure, camera angle, or perspective. Negative prompt: low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, bare brick, exposed concrete, rough plaster, unfinished edges, missing frames.\", \"hard_finish_plan\": [\"Finish all walls with warm white or beige paint.\", \"Install wood flooring.\", \"Add simple baseboards and crown molding.\", \"Finish window and door openings with proper wood or painted frames.\"], \"lighting_plan\": [\"Install a central ceiling light or chandelier.\", \"Add bedside lamps or wall sconces near the bed.\", \"Provide task lighting for the desk area.\", \"Use 2700K-3000K warm white light.\"], \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, bare brick, exposed concrete, rough plaster, unfinished edges, missing frames\", \"placement_plan\": [{\"anchor_surface\": \"Wall/Floor\", \"identity_features\": [\"Desk design\", \"Wood material\", \"Specific proportions\"], \"input_type\": \"product_image\", \"items\": [\"Desk\"], \"nearest_wall\": \"Back wall\", \"placement\": \"Placed at coordinates (48.7%, 41.8%)\", \"point_id\": 1, \"preservation\": [\"Design\", \"Material\", \"Color\"], \"product_mode\": \"single\", \"relative_layout\": []}, {\"anchor_surface\": \"Floor\", \"identity_features\": [\"Double bed frame\", \"Headboard design\", \"Bedding style\"], \"input_type\": \"product_image\", \"items\": [\"Double bed\", \"Bedding\"], \"nearest_wall\": \"Side wall\", \"placement\": \"Placed at coordinates (13.3%, 54%)\", \"point_id\": 2, \"preservation\": [\"Frame design\", \"Bedding arrangement\", \"Proportions\"], \"product_mode\": \"bundle\", \"relative_layout\": [\"Bed frame with mattress and bedding\"]}], \"room_type\": \"Bedroom\", \"scene_analysis\": {\"camera\": \"Eye-level perspective\", \"fixed_geometry\": [\"Walls\", \"Floor\", \"Ceiling\"], \"openings\": [\"Windows\", \"Doors\"], \"rough_surfaces_to_finish\": [\"Bare brick walls\", \"Exposed concrete floor\", \"Rough plaster ceiling\"], \"structural_limits\": [\"Room dimensions\", \"Window placement\"]}, \"status\": \"ok\", \"style_application\": [\"Warm white/beige wall color\", \"Wood flooring\", \"Comfortable fabrics for bedding\", \"Simple, sturdy furniture design\"], \"warnings\": []}",
+      "finalPrompt": "Generate a single, complete interior rendering based on the provided raw room image. The room is a bedroom designed in a modern American style. All bare brick, concrete, rough plaster, construction joints, and unfinished edges must be fully finished with appropriate materials (e.g., painted walls, wood flooring, proper door/window frames). The style features warm white/beige base colors, wood accents, and comfortable fabrics. Point 1 (x: 48.7%, y: 41.8%) is a desk, placed according to the product image, maintaining its specific design, color, and proportions. Point 2 (x: 13.3%, y: 54%) is a double bed, placed according to the product image, including all core components (frame, mattress, bedding) and maintaining their relative layout. Ensure proper lighting (2700K-3000K warm white) with layered sources. Remove all construction debris, tools, and people. Do not alter the original room structure, camera angle, or perspective. Negative prompt: low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, bare brick, exposed concrete, rough plaster, unfinished edges, missing frames.",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 62798,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-003卧室9.jpg",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "书桌2.jfif",
+            "hasLocalBlob": true
+          },
+          {
+            "position": 2,
+            "name": "双人床3.png",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "d1a28da9-bf3e-46bb-9c01-de7834a6a166",
+      "createdAt": 1795657105042,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "毛坯房 · 完整设计硬装、家具和软装",
+      "sceneMode": "rough_shell",
+      "roomType": "厨房",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "毛坯生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1WW9YD5",
+      "promptBatchLabel": "毛坯生图-单Agent融合 · P-1WW9YD5",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-002",
+      "testCaseId": "TC-002",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1024x1536",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "橱柜1.jpg",
+          "prompt": "在此处布置灶台",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 80.96012357221252,
+          "y": 69.46129691167953,
+          "region": "画面右侧下部/前景"
+        },
+        {
+          "position": 2,
+          "name": "冰箱.jpg",
+          "prompt": "在此处布置冰箱",
+          "customText": "",
+          "referenceScope": "auto_detect_single_or_coordinated_set",
+          "x": 49.74188041136539,
+          "y": 59.70549678363465,
+          "region": "画面中部中部"
+        }
+      ],
+      "fusedPrompt": "{\"acceptance_checklist\": [\"Verify camera angle, perspective, and fixed geometry match Image 1.\", \"Ensure all rough surfaces (bare brick, concrete, rough plaster) are fully finished.\", \"Check that Point 1 (Cabinet) is placed at (81%, 69.5%) on the correct surface.\", \"Check that Point 2 (Refrigerator) is placed at (49.7%, 59.7%) on the correct surface.\", \"Verify American Style DNA is applied (warm tones, wood, stone, classic proportions).\", \"Ensure no people, debris, or watermarks are present.\"], \"final_image_prompt\": \"Generate a single complete interior rendering based on the provided images. Image 1 is the sole foundation for structure, camera, perspective, and scale. Image 2 indicates placement points. Images 3-5 are product identity references mapped by point_manifest. Remove all dots, white backgrounds, borders, text, and collages in the final output. If receiving a composite reference board, treat the top room section as the original scene and the bottom section as product references, outputting one complete room image. \\n\\nStructure & Finish: Lock the original geometry, openings, and perspective. Finish all rough surfaces, including bare brick, concrete, rough plaster, construction joints, and damaged bases. Ensure all walls, floors, ceilings, beams, columns, door/window frames, baseboards, and edges are fully completed. Pay special attention to the edges of the frame and foreground entrances; finish all door jambs, window sills, and wall returns with appropriate materials (plaster, paint, stone, wood, tile, or complete frames). No bare brick or concrete is allowed unless explicitly requested. \\n\\nStyle & Function: Kitchen in American Style. Apply warm white/beige base colors, oak/walnut wood textures, natural stone, and classic proportions. Use simple wainscoting or molding if appropriate. \\n\\nPlacement & Products: \\n- Point 1 (81%, 69.5%): Cabinet. Place on the designated surface. Match the product image exactly (single item). Maintain category, silhouette, structure, proportions, color, material, texture, and key features. \\n- Point 2 (49.7%, 59.7%): Refrigerator. Place on the designated surface. Match the product image exactly (single item). Maintain category, silhouette, structure, proportions, color, material, texture, and key features. \\n\\nLighting: 2700K-3000K warm white light, layered with ambient and task lighting. \\n\\nCleanup & Final Check: Remove people, trash, tools, and temporary materials. Scan the four edges of the frame and all openings; any visible bare brick, concrete, rough plaster, missing frames, or unfinished edges must be fixed. \\n\\nNegative Prompt: low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, missing bundle members, people, construction debris, trash, tools, reference board remnants, watermark, bare brick, bare concrete, unfinished door openings, rough plaster, damaged base, construction joints, missing door frames, unfinished edges.\", \"hard_finish_plan\": [\"Finish all bare brick and concrete walls with smooth plaster and warm white/beige paint.\", \"Install wood or tile flooring suitable for a kitchen.\", \"Finish ceiling with smooth plaster and appropriate trim.\", \"Install complete door and window frames.\", \"Add simple wainscoting or molding consistent with American style.\"], \"lighting_plan\": [\"Install general ambient lighting (recessed or flush mount).\", \"Add task lighting under cabinets.\", \"Use 2700K-3000K warm white color temperature.\"], \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, missing bundle members, people, construction debris, trash, tools, reference board remnants, watermark, bare brick, bare concrete, unfinished door openings, rough plaster, damaged base, construction joints, missing door frames, unfinished edges.\", \"placement_plan\": [{\"anchor_surface\": \"Wall/Floor intersection\", \"identity_features\": [\"Cabinet\", \"American style details\", \"Wood/painted finish\"], \"input_type\": \"product_image\", \"items\": [\"Cabinet\"], \"nearest_wall\": \"Right wall\", \"placement\": \"Placed at (81%, 69.5%), aligned with the wall.\", \"point_id\": 1, \"preservation\": [\"Category\", \"Silhouette\", \"Proportions\", \"Material\"], \"product_mode\": \"single\", \"relative_layout\": [\"Standalone\"]}, {\"anchor_surface\": \"Wall/Floor intersection\", \"identity_features\": [\"Refrigerator\", \"Metallic/painted finish\", \"Standard proportions\"], \"input_type\": \"product_image\", \"items\": [\"Refrigerator\"], \"nearest_wall\": \"Back wall\", \"placement\": \"Placed at (49.7%, 59.7%), aligned with the wall.\", \"point_id\": 2, \"preservation\": [\"Category\", \"Silhouette\", \"Proportions\", \"Material\"], \"product_mode\": \"single\", \"relative_layout\": [\"Standalone\"]}], \"room_type\": \"Kitchen\", \"scene_analysis\": {\"camera\": \"Eye-level perspective\", \"fixed_geometry\": [\"Walls\", \"Floor\", \"Ceiling\"], \"openings\": [\"Doorway\", \"Window\"], \"rough_surfaces_to_finish\": [\"Bare brick walls\", \"Concrete floors\", \"Rough plaster\"], \"structural_limits\": [\"Room boundaries\", \"Ceiling height\"]}, \"status\": \"ok\", \"style_application\": [\"Warm white/beige base colors.\", \"Oak/walnut wood textures.\", \"Natural stone countertops/accents.\", \"Classic American proportions and simple molding.\", \"Comfortable, functional layout.\"], \"warnings\": []}",
+      "finalPrompt": "Generate a single complete interior rendering based on the provided images. Image 1 is the sole foundation for structure, camera, perspective, and scale. Image 2 indicates placement points. Images 3-5 are product identity references mapped by point_manifest. Remove all dots, white backgrounds, borders, text, and collages in the final output. If receiving a composite reference board, treat the top room section as the original scene and the bottom section as product references, outputting one complete room image. \n\nStructure & Finish: Lock the original geometry, openings, and perspective. Finish all rough surfaces, including bare brick, concrete, rough plaster, construction joints, and damaged bases. Ensure all walls, floors, ceilings, beams, columns, door/window frames, baseboards, and edges are fully completed. Pay special attention to the edges of the frame and foreground entrances; finish all door jambs, window sills, and wall returns with appropriate materials (plaster, paint, stone, wood, tile, or complete frames). No bare brick or concrete is allowed unless explicitly requested. \n\nStyle & Function: Kitchen in American Style. Apply warm white/beige base colors, oak/walnut wood textures, natural stone, and classic proportions. Use simple wainscoting or molding if appropriate. \n\nPlacement & Products: \n- Point 1 (81%, 69.5%): Cabinet. Place on the designated surface. Match the product image exactly (single item). Maintain category, silhouette, structure, proportions, color, material, texture, and key features. \n- Point 2 (49.7%, 59.7%): Refrigerator. Place on the designated surface. Match the product image exactly (single item). Maintain category, silhouette, structure, proportions, color, material, texture, and key features. \n\nLighting: 2700K-3000K warm white light, layered with ambient and task lighting. \n\nCleanup & Final Check: Remove people, trash, tools, and temporary materials. Scan the four edges of the frame and all openings; any visible bare brick, concrete, rough plaster, missing frames, or unfinished edges must be fixed. \n\nNegative Prompt: low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, missing bundle members, people, construction debris, trash, tools, reference board remnants, watermark, bare brick, bare concrete, unfinished door openings, rough plaster, damaged base, construction joints, missing door frames, unfinished edges.",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 104293,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-002厨房1.jpg",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "橱柜1.jpg",
+            "hasLocalBlob": true
+          },
+          {
+            "position": 2,
+            "name": "冰箱.jpg",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    },
+    {
+      "id": "688462b0-f1b2-43e4-9c15-fc50f916e59d",
+      "createdAt": 1795657000302,
+      "status": "success",
+      "errorMessage": "",
+      "isDemo": false,
+      "task": "毛坯房 · 完整设计硬装、家具和软装",
+      "sceneMode": "rough_shell",
+      "roomType": "客厅",
+      "styleLabel": "美式风格 V1",
+      "styleReferenceName": "",
+      "agentMode": "platform",
+      "agentName": "毛坯生图-单Agent融合",
+      "agentVersion": "",
+      "agentModel": "Dify 工作流（已发布）",
+      "promptBatchId": "prompt:1WW9YD5",
+      "promptBatchLabel": "毛坯生图-单Agent融合 · P-1WW9YD5",
+      "imageModel": "gpt-image-2.5-sunburst",
+      "imageModelLabel": "GPT Image 2.5 Sunburst",
+      "testBatchId": "B20261126-093443",
+      "testTaskId": "B20261126-093443-001",
+      "testCaseId": "TC-001",
+      "testRunIndex": 1,
+      "testRating": "",
+      "size": "1536x1024",
+      "count": 1,
+      "products": [
+        {
+          "position": 1,
+          "name": "沙发组合6.jfif",
+          "prompt": "在此处布置沙发",
+          "customText": "",
+          "referenceScope": "coordinated_set_expected",
+          "x": 80.28673835125448,
+          "y": 85.06571087216248,
+          "region": "画面右侧下部/前景"
+        }
+      ],
+      "fusedPrompt": "{\"acceptance_checklist\": [\"所有墙面、地面、天花及门窗洞口均已完成饰面，无裸露毛坯\", \"点位1的沙发组合完整出现，包含所有核心成员\", \"美式风格的色彩、材质和护墙板细节已准确应用\", \"画面无施工垃圾、人物或水印\"], \"final_image_prompt\": \"图1为唯一基础场景，图2用于读取点位，图3按point_manifest映射为商品身份图。最终移除圆点、白底、边框、文字和拼版。若收到综合参考板，上方为场景与点位，下方同编号为商品图，最终恢复为单张完整效果图。空间功能：客厅。结构锁定：保留原图所有墙体、门窗洞口、梁柱、镜头透视和画幅比例。毛坯竣工：画面四边、前景入口、门窗洞口内侧、门垛、侧边、墙体转角、过梁底面等所有可见裸砖、裸露混凝土、粗糙抹灰、施工缝必须全部完成饰面。风格方案（美式风格）：奶油白底色墙面搭配简洁护墙板，橡木实木地板，棉麻与皮革材质软装，局部点缀海军蓝或焦糖色。点位落位：点位1（80.3%, 85.1%）位于地面，靠右侧墙面，放置图3沙发组合，包含主沙发、茶几及侧边单椅，保持原图比例、材质（布艺/皮革）、颜色及相对布局，主沙发面向电视墙方向。灯光：2700K-3000K暖白光，主吊灯结合落地灯分层照明。清理要求：移除所有人物、垃圾、工具及临时材料。最终验收：检查画面边缘及洞口，任何可见毛坯、缺失门套或未完成收口均不合格。只输出一张完整室内效果图。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口。\", \"hard_finish_plan\": [\"墙面涂刷奶油白乳胶漆，局部安装简洁美式护墙板\", \"地面铺设橡木实木地板，搭配实木踢脚线\", \"天花板进行平整处理，边缘增加简约石膏线\", \"所有门窗洞口安装完整木质套线\"], \"lighting_plan\": [\"中央布置美式简约吊灯提供基础照明\", \"沙发旁设置落地灯提供阅读与氛围光\", \"整体色温控制在3000K暖白光\"], \"negative_prompt\": \"low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口\", \"placement_plan\": [{\"anchor_surface\": \"地面\", \"identity_features\": [\"美式风格\", \"饱满坐感\", \"布艺或皮革材质\"], \"input_type\": \"product_image\", \"items\": [\"主沙发\", \"茶几\", \"单人沙发/扶手椅\"], \"nearest_wall\": \"右侧墙面\", \"placement\": \"点位1（80.3%, 85.1%），主沙发背靠右侧墙面，茶几居中，单椅侧放，形成围合布局\", \"point_id\": 1, \"preservation\": [\"组合成员完整性\", \"相对位置与间距\", \"材质与色彩特征\"], \"product_mode\": \"bundle\", \"relative_layout\": [\"茶几位于主沙发正前方\", \"单椅位于茶几侧面，面向中心\"]}], \"room_type\": \"客厅\", \"scene_analysis\": {\"camera\": \"平视视角，面向客厅主要活动区域\", \"fixed_geometry\": \"矩形空间，包含主要承重墙与天花结构\", \"openings\": \"一侧有主要采光窗/阳台门，及室内门洞\", \"rough_surfaces_to_finish\": [\"裸露的混凝土或砖墙面\", \"未处理的毛坯地面\", \"粗糙的天花板基层\", \"未收口的门窗洞口侧边\"], \"structural_limits\": [\"不可更改承重墙体位置\", \"保持原有门窗洞口尺寸与位置\"]}, \"status\": \"ok\", \"style_application\": [\"色彩：奶油白与暖米色为主，木色点缀\", \"材质：橡木地板，棉麻与皮革软装\", \"造型：简洁有力的墙面线条与护墙板\", \"家具：宽大舒适的美式比例\", \"氛围：3000K暖光营造温馨感\"], \"warnings\": [\"未提供实际毛坯房图片，基于常规客厅结构进行推断\", \"未提供实际商品图，基于'沙发组合'文本进行组合规划\"]}",
+      "finalPrompt": "图1为唯一基础场景，图2用于读取点位，图3按point_manifest映射为商品身份图。最终移除圆点、白底、边框、文字和拼版。若收到综合参考板，上方为场景与点位，下方同编号为商品图，最终恢复为单张完整效果图。空间功能：客厅。结构锁定：保留原图所有墙体、门窗洞口、梁柱、镜头透视和画幅比例。毛坯竣工：画面四边、前景入口、门窗洞口内侧、门垛、侧边、墙体转角、过梁底面等所有可见裸砖、裸露混凝土、粗糙抹灰、施工缝必须全部完成饰面。风格方案（美式风格）：奶油白底色墙面搭配简洁护墙板，橡木实木地板，棉麻与皮革材质软装，局部点缀海军蓝或焦糖色。点位落位：点位1（80.3%, 85.1%）位于地面，靠右侧墙面，放置图3沙发组合，包含主沙发、茶几及侧边单椅，保持原图比例、材质（布艺/皮革）、颜色及相对布局，主沙发面向电视墙方向。灯光：2700K-3000K暖白光，主吊灯结合落地灯分层照明。清理要求：移除所有人物、垃圾、工具及临时材料。最终验收：检查画面边缘及洞口，任何可见毛坯、缺失门套或未完成收口均不合格。只输出一张完整室内效果图。负向要求：low quality, distorted structure, changed doors or windows, changed camera, displaced furniture, substituted products, people, construction debris, trash, tools, watermark, 裸砖, 裸露混凝土, 毛坯门洞, 粗糙抹灰, 破损基层, 施工缝, 缺失门套, 未完成收口。",
+      "finalPromptMode": "Dify 最终提示词 · 多图输入",
+      "timings": {
+        "totalMs": 113606,
+        "annotateMs": 0,
+        "fusionMs": 0,
+        "renderMs": 0
+      },
+      "inputs": {
+        "source": {
+          "name": "TC-001 客厅14.jpg",
+          "hasLocalBlob": true
+        },
+        "annotated": {
+          "name": "点位标注图",
+          "hasLocalBlob": true
+        },
+        "products": [
+          {
+            "position": 1,
+            "name": "沙发组合6.jfif",
+            "hasLocalBlob": true
+          }
+        ],
+        "styleReference": null
+      },
+      "inputSnapshotVersion": 2,
+      "results": [
+        {
+          "label": "Dify 最终提示词 · 多图输入 · GPT Image 2.5 Sunburst",
+          "name": "",
+          "hasLocalBlob": true
+        }
+      ],
+      "archivedAt": 1795658609518,
+      "archiveLabel": "批量测试 · B20261126-093443"
+    }
+  ]
+}
