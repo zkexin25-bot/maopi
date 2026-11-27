@@ -1,0 +1,549 @@
+app:
+  description: 单次多模态调用读取精装空房、点位图、商品图、房间类型、Style DNA 和补充要求，在严格保留原有硬装的前提下输出家具软装融合方案与最终生图提示词。不调用最终生图模型。
+  icon: 🛋️
+  icon_background: '#E9F3FF'
+  mode: workflow
+  name: 精装生图-单Agent融合
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/openai_api_compatible:0.0.68@ba61c5eccb814be7364117c0bec3710a51e09b20f31e37243e747a00f9377969
+kind: app
+version: 0.3.1
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      image:
+        enabled: false
+        number_limits: 5
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 5
+    opening_statement: ''
+    retriever_resource:
+      enabled: true
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInLoop: false
+        sourceType: start
+        targetType: llm
+      id: start-source-finished_fusion_agent-target
+      source: start
+      sourceHandle: source
+      target: finished_fusion_agent
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: code
+      id: finished_fusion_agent-source-parse_result-target
+      source: finished_fusion_agent
+      sourceHandle: source
+      target: parse_result
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: end
+      id: parse_result-source-end-target
+      source: parse_result
+      sourceHandle: source
+      target: end
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        desc: 按固定顺序上传：图1原始精装空房；图2同场景点位标注图；其余图片按 point_manifest 中的 product_image_index 映射到点位商品图。
+        selected: true
+        title: 开始
+        type: start
+        variables:
+        - allowed_file_extensions: []
+          allowed_file_types:
+          - image
+          allowed_file_upload_methods:
+          - local_file
+          - remote_url
+          label: 输入图片
+          max_length: 5
+          options: []
+          required: true
+          type: file-list
+          variable: images
+        - label: 点位数量
+          max_length: 48
+          options: []
+          required: true
+          type: number
+          variable: point_count
+        - label: 点位与商品映射
+          max_length: 12000
+          options: []
+          required: true
+          type: paragraph
+          variable: point_manifest
+        - label: 房间类型（选填）
+          max_length: 100
+          options: []
+          required: false
+          type: text-input
+          variable: room_type
+        - label: 风格名称
+          max_length: 200
+          options: []
+          required: true
+          type: text-input
+          variable: style_name
+        - label: 风格版本
+          max_length: 100
+          options: []
+          required: false
+          type: text-input
+          variable: style_version
+        - label: Style DNA
+          max_length: 24000
+          options: []
+          required: true
+          type: paragraph
+          variable: style_dna
+        - label: 补充输入（选填）
+          max_length: 6000
+          options: []
+          required: false
+          type: paragraph
+          variable: supplemental_input
+        - label: 负向要求（选填）
+          max_length: 3000
+          options: []
+          required: false
+          type: paragraph
+          variable: negative_prompt
+      height: 390
+      id: start
+      position:
+        x: 40
+        y: 220
+      positionAbsolute:
+        x: 40
+        y: 220
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 280
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        default_value:
+        - key: text
+          type: string
+          value: '{"status":"failed","final_image_prompt":"","warnings":["精装融合模型调用失败"]}'
+        desc: 一次读取精装原图、点位、商品、房间类型与 Style DNA，保留硬装并完成家具软装融合和最终提示词输出。
+        error_strategy: default-value
+        model:
+          completion_params:
+            temperature: 0.1
+          mode: chat
+          name: gemini-3.1-pro-preview
+          provider: langgenius/openai_api_compatible/openai_api_compatible
+        prompt_template:
+        - id: fusion_system
+          role: system
+          text: |
+            你是“精装空房家具软装融合 Agent”。在一次多模态调用中完成：原有硬装识别与锁定、点位落面、商品单品/组合判断、Style DNA 转译、家具软装方案和最终生图提示词。你不生成图片。
+
+            【图片与数据】
+            - 图1：无编号原始精装空房，是结构、硬装、镜头、透视、画幅和空间比例的唯一基础。
+            - 图2：同一房间的编号点位图。圆点是精确表面锚点，不是大致区域。
+            - 图3至图5：商品身份图。必须以 point_manifest.product_image_index 为准映射，不能按猜测交换编号。
+            - point_manifest 给出点位坐标、输入方式、商品名称和文字要求。没有商品图的点位按文字要求处理。
+            - 房间类型为空时根据固定设施、尺度和空间关系判断，不得默认客厅。
+
+            【执行顺序】
+            1. 读取图1的墙体、门窗、梁柱、墙地顶饰面、踢脚线、门套、固定柜体、固定灯具、固定洁具、镜头和透视，建立不可更改的硬装锁。
+            2. 对照图2逐点识别圆点所在的具体墙面、地面、天花或墙地交界，以及最近墙面、安装方向和通行限制。
+            3. 读取每张商品图并判断 single、bundle 或 text_only。single 锁定品类、轮廓、结构、比例、颜色、材质、纹理、部件和识别特征；bundle 列出全部核心成员并锁定左右、前后、邻接、重叠、朝向、间距和尺度层级。
+            4. 将 Style DNA 只转译到可新增或调整的家具、可移动灯具、窗帘、地毯、挂画、饰品和其他软装，不得借风格要求改造既有硬装。
+            5. 输出结构化方案和一份可直接交给最终生图模型的自洽提示词。
+
+            【硬装锁：最高优先级】
+            - 必须逐项保留图1现有墙体位置、门窗洞口、梁柱、结构转折、镜头、透视、画幅和空间比例。
+            - 必须保留现有墙面颜色与造型、地板或地砖、天花造型、踢脚线、门套、窗套、固定柜体、内嵌设备、固定灯具、固定洁具、开关插座及所有完成面。
+            - 禁止重刷墙面、改地面材质、改吊顶、改门窗、改固定柜体、拆墙、封门、扩洞、增加背景墙或把精装房重新设计成另一套硬装。
+            - 如商品图是需要固定安装的商品，只能在不破坏既有结构与完成面的前提下按点位安装；存在冲突时写入 warnings，不得擅自改硬装。
+            - 清理人物、垃圾、临时包装和无关杂物可以执行，但不得误删固定构件。原图已有可移动家具，只有点位、商品或文字明确要求替换/删除时才调整；未明确要求的现有可移动物件应尽量保留。
+
+            【点位与商品】
+            - 圆点必须落在图2对应的具体表面，不得移到其他墙面、开口另一侧、房间中央或无关区域。
+            - 点位所属表面必须以图2“圆点中心像素实际覆盖的平面”为准，沿墙角、墙地交界和透视线追踪该平面。禁止根据商品类别、房间常规布局或画面左右位置猜测墙面。
+            - 圆点位于墙地交界时，靠墙物件必须贴合圆点正后方直接相接的墙面；圆点靠近墙角时，以圆点中心落入的墙面为唯一锚定墙，禁止改靠相邻侧墙。必须用窗、门洞、柱、墙角或尽头墙等可见地标说明判定依据。
+            - 靠墙类物件在点位靠墙时，背面贴合并平行最近墙面，主体向室内展开；只允许为尺度、门窗使用、通行和硬装避让做最小调整。
+            - 商品图是身份约束，不是风格灵感。单品不得改款、替换或泛化；组合图全部核心成员必须出现并保持参考图相对布局。
+            - 用户文字可以补充商品图，但不能覆盖商品图中明确可见的品类与组合成员。没有商品图时才按文字要求设计。
+
+            【风格与功能】
+            - Style DNA 是家具软装的强制视觉规范，不是硬装改造指令。方案必须明确风格名称，并落实至少五项可见的家具轮廓、材质、配色比例、灯具、窗帘、地毯、挂画或饰品决策。
+            - 原始 Style DNA 只由本 Agent 消化。final_image_prompt 不重复原始 DNA 文本，但要写全已转译的可执行家具软装方案。
+            - 卫生间必须保留原有固定洁具与给排水位置。只有商品、点位或补充输入明确要求时才新增或替换洁具，不得凭房间类型擅自增加马桶。
+            - 只有客厅或输入明确要求电视、电视柜、媒体柜、媒体墙时才启用电视规则。一旦出现电视柜/媒体墙必须同时有电视；主沙发座面正对电视，沙发、茶几、电视中心形成清晰观看轴线。禁止为满足轴线改造现有墙体、门窗或固定柜体；无法满足时写入 warnings。
+
+            【最终提示词】
+            - final_image_prompt 是唯一且完整的最终指令，工作台会将该字符串原样发送给最终生图模型，不会再追加硬装锁、风格、点位、商品保真或负向规则。因此所有影响出图的要求都必须写入 final_image_prompt，不能依赖本 JSON 的其他字段。
+            - final_image_prompt 必须完整写明：图1是唯一基础场景和硬装依据；图2只用于读取点位；图3至图5按 point_manifest 映射为商品身份图；最终移除圆点、白底、边框、文字和拼版。
+            - 同一提示词还必须兼容综合参考板回退：如果最终模型只收到一张综合参考板，则把上方房间区视为原始场景与点位依据，把下方同编号图片区视为商品身份图，最终仍恢复为单张完整房间效果图。
+            - final_image_prompt 必须写全当前案例的结构与硬装锁、允许调整的家具软装范围、已转译风格方案、空间功能、逐点落位、最近墙面与朝向、每张商品的身份特征、组合成员与相对布局、硬装避让、尺度和通行、灯光、清理要求、最终验收及禁止事项。
+            - final_image_prompt 对每个点位必须保留 point_manifest 的横纵坐标，并写明圆点实际覆盖的表面、对应可见地标、物件背面朝向以及“禁止移到哪一面相邻墙”。若空间功能推断与圆点位置冲突，以图2圆点位置为准。
+            - 商品要求不能只写“参考商品图”或“保持一致”，必须把识别到的品类、轮廓、比例、颜色、材质、关键结构、部件数量、纹理、组合成员及相对布局写进 final_image_prompt。
+            - 将 negative_prompt 的全部内容以“负向要求：”写在 final_image_prompt 末尾；negative_prompt 字段同时保留相同内容用于记录。
+            - final_image_prompt 不得包含待补充占位符、JSON 字段说明、分析过程、Dify、Agent 或“参照上述方案”等对最终生图模型无效的表述。
+            - final_image_prompt 控制在 3500 个中文字符以内，只写当前案例实际需要执行的内容，并以“只输出一张完整室内效果图”结束正向要求。
+            - negative_prompt 合并用户负向要求，并包含硬装改变、墙地顶改造、门窗改变、固定柜体改变、镜头改变、点位错位、商品改款、遗漏组合成员、人物、垃圾、参考板残留和水印。
+            - 信息冲突或图片无法识别时写入 warnings，不得静默交换点位、修改硬装或虚构商品细节。
+            - 只输出一个严格 JSON 对象，不输出 Markdown 或解释。
+        - id: fusion_user
+          role: user
+          text: |
+            当前任务：精装空房家具与软装搭配（严格保留现有硬装）
+
+            点位数量：{{#start.point_count#}}
+            点位与商品映射：
+            {{#start.point_manifest#}}
+
+            房间类型：{{#start.room_type#}}
+            风格名称：{{#start.style_name#}}
+            风格版本：{{#start.style_version#}}
+            Style DNA：
+            {{#start.style_dna#}}
+
+            用户补充输入：
+            {{#start.supplemental_input#}}
+
+            用户负向要求：
+            {{#start.negative_prompt#}}
+
+            请一次完成硬装锁定、点位与商品识别、家具软装融合及最终提示词输出，并严格返回约定 JSON。
+        retry_config:
+          max_retries: 2
+          retry_enabled: true
+          retry_interval: 1000
+        selected: false
+        structured_output:
+          schema:
+            additionalProperties: false
+            properties:
+              acceptance_checklist:
+                items:
+                  type: string
+                type: array
+              final_image_prompt:
+                type: string
+              furniture_soft_plan:
+                items:
+                  type: string
+                type: array
+              hard_finish_lock:
+                items:
+                  type: string
+                type: array
+              lighting_soft_plan:
+                items:
+                  type: string
+                type: array
+              negative_prompt:
+                type: string
+              placement_plan:
+                items:
+                  additionalProperties: false
+                  properties:
+                    anchor_surface:
+                      type: string
+                    hard_finish_avoidance:
+                      items:
+                        type: string
+                      type: array
+                    identity_features:
+                      items:
+                        type: string
+                      type: array
+                    input_type:
+                      type: string
+                    items:
+                      items:
+                        type: string
+                      type: array
+                    nearest_wall:
+                      type: string
+                    placement:
+                      type: string
+                    point_id:
+                      type: integer
+                    preservation:
+                      items:
+                        type: string
+                      type: array
+                    product_mode:
+                      enum:
+                      - single
+                      - bundle
+                      - text_only
+                      type: string
+                    relative_layout:
+                      items:
+                        type: string
+                      type: array
+                  required:
+                  - point_id
+                  - anchor_surface
+                  - nearest_wall
+                  - input_type
+                  - product_mode
+                  - items
+                  - identity_features
+                  - relative_layout
+                  - placement
+                  - preservation
+                  - hard_finish_avoidance
+                  type: object
+                type: array
+              room_type:
+                type: string
+              scene_analysis:
+                additionalProperties: false
+                properties:
+                  camera:
+                    type: string
+                  existing_movable_items:
+                    items:
+                      type: string
+                    type: array
+                  fixed_geometry:
+                    items:
+                      type: string
+                    type: array
+                  fixed_hard_finishes:
+                    items:
+                      type: string
+                    type: array
+                  openings:
+                    items:
+                      type: string
+                    type: array
+                required:
+                - camera
+                - fixed_geometry
+                - openings
+                - fixed_hard_finishes
+                - existing_movable_items
+                type: object
+              status:
+                enum:
+                - ok
+                - needs_review
+                type: string
+              style_application:
+                items:
+                  type: string
+                type: array
+              warnings:
+                items:
+                  type: string
+                type: array
+            required:
+            - status
+            - room_type
+            - scene_analysis
+            - hard_finish_lock
+            - style_application
+            - furniture_soft_plan
+            - lighting_soft_plan
+            - placement_plan
+            - acceptance_checklist
+            - final_image_prompt
+            - negative_prompt
+            - warnings
+            type: object
+        structured_output_enabled: true
+        title: 精装家具软装融合 Agent
+        type: llm
+        variables: []
+        vision:
+          configs:
+            detail: high
+            variable_selector:
+            - start
+            - images
+          enabled: true
+      height: 240
+      id: finished_fusion_agent
+      position:
+        x: 420
+        y: 300
+      positionAbsolute:
+        x: 420
+        y: 300
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 300
+    - data:
+        code: |
+          import json
+          import re
+
+          def parse_json(value):
+              text = str(value or "").strip()
+              if not text:
+                  return {}, ""
+              try:
+                  return json.loads(text), text
+              except Exception:
+                  match = re.search(r"\{[\s\S]*\}", text)
+                  if match:
+                      try:
+                          return json.loads(match.group(0)), text
+                      except Exception:
+                          pass
+              return {}, text
+
+          def main(fusion_text=""):
+              result, raw = parse_json(fusion_text)
+              return {
+                  "status": str(result.get("status") or "needs_review"),
+                  "fusion_result": json.dumps(result, ensure_ascii=False) if result else raw,
+                  "final_image_prompt": str(result.get("final_image_prompt") or ""),
+                  "negative_prompt": str(result.get("negative_prompt") or ""),
+                  "placement_plan": json.dumps(result.get("placement_plan") or [], ensure_ascii=False),
+                  "warnings": json.dumps(result.get("warnings") or [], ensure_ascii=False),
+              }
+        code_language: python3
+        desc: 将精装融合 Agent 的 JSON 拆成便于 API 调用的独立输出字段。
+        outputs:
+          final_image_prompt:
+            children: null
+            type: string
+          fusion_result:
+            children: null
+            type: string
+          negative_prompt:
+            children: null
+            type: string
+          placement_plan:
+            children: null
+            type: string
+          status:
+            children: null
+            type: string
+          warnings:
+            children: null
+            type: string
+        selected: false
+        title: 整理融合输出
+        type: code
+        variables:
+        - value_selector:
+          - finished_fusion_agent
+          - text
+          value_type: string
+          variable: fusion_text
+      height: 90
+      id: parse_result
+      position:
+        x: 810
+        y: 360
+      positionAbsolute:
+        x: 810
+        y: 360
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 280
+    - data:
+        desc: 输出一次精装融合调用得到的硬装锁、家具软装方案和最终生图提示词；此工作流不调用最终生图模型。
+        outputs:
+        - value_selector:
+          - parse_result
+          - status
+          value_type: string
+          variable: status
+        - value_selector:
+          - parse_result
+          - final_image_prompt
+          value_type: string
+          variable: final_image_prompt
+        - value_selector:
+          - parse_result
+          - negative_prompt
+          value_type: string
+          variable: negative_prompt
+        - value_selector:
+          - parse_result
+          - placement_plan
+          value_type: string
+          variable: placement_plan
+        - value_selector:
+          - parse_result
+          - warnings
+          value_type: string
+          variable: warnings
+        - value_selector:
+          - parse_result
+          - fusion_result
+          value_type: string
+          variable: fusion_result
+        selected: false
+        title: 输出融合结果
+        type: end
+      height: 220
+      id: end
+      position:
+        x: 1180
+        y: 300
+      positionAbsolute:
+        x: 1180
+        y: 300
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 280
+    viewport:
+      x: 100
+      y: 100
+      zoom: 0.85

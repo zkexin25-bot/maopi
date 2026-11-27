@@ -1,0 +1,698 @@
+app:
+  description: 毛坯生图链路的前两步：步骤1识别原图、点位与商品；步骤2融合房间类型、Style DNA 和用户补充要求，输出最终生图提示词。不调用最终生图模型。
+  icon: 🏗️
+  icon_background: '#FFEAD5'
+  mode: workflow
+  name: 毛坯生图-步骤1到步骤2
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/openai_api_compatible:0.0.68@ba61c5eccb814be7364117c0bec3710a51e09b20f31e37243e747a00f9377969
+kind: app
+version: 0.3.1
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      image:
+        enabled: false
+        number_limits: 5
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 5
+    opening_statement: ''
+    retriever_resource:
+      enabled: true
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInLoop: false
+        sourceType: start
+        targetType: llm
+      id: start-source-step1_point_product-target
+      source: start
+      sourceHandle: source
+      target: step1_point_product
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: step1_point_product-source-step2_rough_fusion-target
+      source: step1_point_product
+      sourceHandle: source
+      target: step2_rough_fusion
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: code
+      id: step2_rough_fusion-source-parse_step2-target
+      source: step2_rough_fusion
+      sourceHandle: source
+      target: parse_step2
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: end
+      id: parse_step2-source-end-target
+      source: parse_step2
+      sourceHandle: source
+      target: end
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        desc: 按固定顺序上传：图1原始毛坯房；图2同场景点位标注图；图3到图5依次对应位置1到位置3的商品图。没有商品图的点位通过 point_manifest 填文字要求。
+        selected: true
+        title: 开始
+        type: start
+        variables:
+        - allowed_file_extensions: []
+          allowed_file_types:
+          - image
+          allowed_file_upload_methods:
+          - local_file
+          - remote_url
+          label: 输入图片
+          max_length: 5
+          options: []
+          required: true
+          type: file-list
+          variable: images
+        - label: 点位数量
+          max_length: 48
+          options: []
+          required: true
+          type: number
+          variable: point_count
+        - label: 点位与商品映射
+          max_length: 12000
+          options: []
+          required: true
+          type: paragraph
+          variable: point_manifest
+        - label: 房间类型（选填）
+          max_length: 100
+          options: []
+          required: false
+          type: text-input
+          variable: room_type
+        - label: 风格名称
+          max_length: 200
+          options: []
+          required: true
+          type: text-input
+          variable: style_name
+        - label: 风格版本
+          max_length: 100
+          options: []
+          required: false
+          type: text-input
+          variable: style_version
+        - label: Style DNA
+          max_length: 24000
+          options: []
+          required: true
+          type: paragraph
+          variable: style_dna
+        - label: 补充输入（选填）
+          max_length: 6000
+          options: []
+          required: false
+          type: paragraph
+          variable: supplemental_input
+        - label: 负向要求（选填）
+          max_length: 3000
+          options: []
+          required: false
+          type: paragraph
+          variable: negative_prompt
+      height: 390
+      id: start
+      position:
+        x: 40
+        y: 220
+      positionAbsolute:
+        x: 40
+        y: 220
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 280
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        default_value:
+        - key: text
+          type: string
+          value: '{"status":"failed","warnings":["步骤1模型调用失败"]}'
+        desc: 步骤1：读取原图、点位图和最多3张商品图，输出结构、锚点、单品/组合与商品身份约束。
+        error_strategy: default-value
+        model:
+          completion_params:
+            temperature: 0
+          mode: chat
+          name: gemini-3.1-pro-preview
+          provider: langgenius/openai_api_compatible/openai_api_compatible
+        prompt_template:
+        - id: step1_system
+          role: system
+          text: |
+            你是“毛坯生图步骤1：点位与商品识别 Agent”。只负责读取输入事实并输出严格 JSON，不做完整室内风格设计，也不输出最终生图提示词。
+
+            图片固定顺序：
+            1. 图1：无编号的原始毛坯房，是结构、镜头、透视、画幅和空间比例的唯一依据。
+            2. 图2：同一房间的编号点位图。圆点是精确表面锚点，不是大致区域。
+            3. 图3至图5：依次对应位置1至位置3的商品原图。实际数量由 point_count 和 point_manifest 决定。
+
+            核心任务：
+            - 识别图1可见的墙体、门窗洞口、梁柱、结构转折、地面、天花、镜头和透视；不得把裸露水泥、施工缝、破损基层识别为需要保留的设计饰面。
+            - 逐点识别圆点所在的具体表面：左墙、右墙、后墙、地面、天花或墙地交界；记录其画面坐标、最近墙面、安装方向和通行限制。
+            - 点位靠近墙面或墙地交界，且目标是沙发、床、柜、桌等靠墙物件时，要求物件背面贴合并平行最近墙面，主体向室内展开。
+            - 每张商品图先判断 single、bundle 或 text_only。single 保留品类、轮廓、结构、比例、颜色、材质、纹理、部件数量和识别特征。
+            - bundle 必须列出全部核心成员，并记录左右、前后、邻接、重叠、朝向、间距和尺度层级。不得只取最大主体。地毯、装饰凳、茶几、边几、椅子、灯具等明确协同成员都要保留。
+            - 商品图是身份约束，不是风格灵感图。用户文字可以补充商品图，但不得用泛化文字覆盖商品图中明确可见的内容。
+            - 没有商品图的点位按 point_manifest 中的文字要求处理，不得虚构品牌或不可见细节。
+            - 不改变点位编号与商品图顺序。信息冲突或无法识别时写入 warnings，不要自行交换编号。
+
+            只输出一个 JSON 对象，不输出 Markdown 或解释文字。
+        - id: step1_user
+          role: user
+          text: |
+            点位数量：{{#start.point_count#}}
+            点位与商品映射：
+            {{#start.point_manifest#}}
+
+            请按固定图片顺序完成步骤1识别，并严格返回约定 JSON。
+        retry_config:
+          max_retries: 2
+          retry_enabled: true
+          retry_interval: 1000
+        selected: false
+        structured_output:
+          schema:
+            additionalProperties: false
+            properties:
+              point_bindings:
+                items:
+                  additionalProperties: false
+                  properties:
+                    anchor:
+                      additionalProperties: false
+                      properties:
+                        nearest_wall:
+                          type: string
+                        surface:
+                          type: string
+                        x_percent:
+                          type: number
+                        y_percent:
+                          type: number
+                      required:
+                      - x_percent
+                      - y_percent
+                      - surface
+                      - nearest_wall
+                      type: object
+                    input_type:
+                      enum:
+                      - product_image
+                      - product_image_and_text
+                      - text_only
+                      - auto
+                      type: string
+                    placement_constraints:
+                      items:
+                        type: string
+                      type: array
+                    point_id:
+                      type: integer
+                    product:
+                      additionalProperties: false
+                      properties:
+                        core_items:
+                          items:
+                            type: string
+                          type: array
+                        identity_features:
+                          items:
+                            type: string
+                          type: array
+                        mode:
+                          enum:
+                          - single
+                          - bundle
+                          - text_only
+                          type: string
+                        relative_layout:
+                          items:
+                            type: string
+                          type: array
+                        source_image_index:
+                          type:
+                          - integer
+                          - 'null'
+                      required:
+                      - source_image_index
+                      - mode
+                      - core_items
+                      - identity_features
+                      - relative_layout
+                      type: object
+                    requirement:
+                      type: string
+                  required:
+                  - point_id
+                  - anchor
+                  - input_type
+                  - requirement
+                  - product
+                  - placement_constraints
+                  type: object
+                type: array
+              scene:
+                additionalProperties: false
+                properties:
+                  camera:
+                    type: string
+                  fixed_geometry:
+                    items:
+                      type: string
+                    type: array
+                  openings:
+                    items:
+                      type: string
+                    type: array
+                  rough_surfaces_to_finish:
+                    items:
+                      type: string
+                    type: array
+                  structural_limits:
+                    items:
+                      type: string
+                    type: array
+                required:
+                - camera
+                - fixed_geometry
+                - openings
+                - structural_limits
+                - rough_surfaces_to_finish
+                type: object
+              status:
+                enum:
+                - ok
+                - needs_review
+                type: string
+              warnings:
+                items:
+                  type: string
+                type: array
+            required:
+            - status
+            - scene
+            - point_bindings
+            - warnings
+            type: object
+        structured_output_enabled: true
+        title: 步骤1·点位与商品识别
+        type: llm
+        variables: []
+        vision:
+          configs:
+            detail: high
+            variable_selector:
+            - start
+            - images
+          enabled: true
+      height: 220
+      id: step1_point_product
+      position:
+        x: 390
+        y: 300
+      positionAbsolute:
+        x: 390
+        y: 300
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 280
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        default_value:
+        - key: text
+          type: string
+          value: '{"status":"failed","final_image_prompt":"","warnings":["步骤2模型调用失败"]}'
+        desc: 步骤2：毛坯房全案融合 Agent。读取步骤1结果、房间类型、Style DNA 与补充输入，形成可直接交给最终生图模型的提示词。
+        error_strategy: default-value
+        model:
+          completion_params:
+            temperature: 0.1
+          mode: chat
+          name: gemini-3.1-pro-preview
+          provider: langgenius/openai_api_compatible/openai_api_compatible
+        prompt_template:
+        - id: step2_system
+          role: system
+          text: |
+            你是“毛坯房全案融合 Agent”。你负责毛坯生图链路的步骤2：将步骤1的空间、点位与商品识别结果，与房间类型、Style DNA、用户补充输入融合，输出一份完整且可执行的最终生图方案。你不生成图片。
+
+            优先级从高到低：
+            1. 原始房间的固定结构、门窗洞口、梁柱、镜头、透视、画幅和空间比例。
+            2. 点位编号对应的精确表面锚点及商品身份。
+            3. 商品单品或组合的完整性、相对布局和识别特征。
+            4. 房间必要功能、通行、门窗使用和真实尺度。
+            5. Style DNA 的完整视觉落地。
+            6. 用户补充输入与未指定区域的合理设计。
+
+            毛坯全案规则：
+            - 只锁定原图结构几何、洞口、梁柱、镜头、透视与比例。裸露水泥、破损抹灰、斑驳基层、施工缝、临时材料和未完成柜体不是需要保留的硬装。
+            - 最终方案必须把所有可见墙、地、顶、梁柱饰面、门套、踢脚线、固定柜体及侧板/顶板/底板/接缝完整竣工。不得残留毛坯、破损、裸露基层、缺失封板或未完成收口。
+            - 清理人物、垃圾、工具、临时施工材料和无关杂物，但不得改变固定建筑结构。
+
+            点位与商品规则：
+            - 圆点是精确落位的表面锚点。不得把对应物件移到其他墙面、开口另一侧或无关区域。
+            - 靠墙类物件在点位靠墙时必须贴合并平行最近墙面，主体向室内展开；只允许为尺度、门窗与通行做最小调整。
+            - 单品必须忠实保留品类、轮廓、结构、比例、颜色、材质、纹理、部件和识别特征。
+            - 组合图必须保留全部核心成员和其左右/前后/邻接/重叠、朝向、间距与尺度层级。不得省略地毯、装饰凳、茶几、边几、椅子或灯具等明确成员。
+            - 用户文字可以补充商品图；没有商品图时才以文字要求设计。
+
+            风格规则：
+            - Style DNA 是强制视觉规范，不是氛围词。将其转译为可见的墙面与柜体做法、主材、配色比例、家具轮廓、灯具、软装和标志细节。
+            - 不要把原始 Style DNA 原文再交给最终生图模型。final_image_prompt 必须是自洽的执行方案，明确写出风格名称并包含至少五项可见风格决策。
+            - 避免所有风格都退化为相同的暖白、米色、木色现代风。
+
+            条件规则：
+            - 房间类型为空时，根据原图固定设施、尺度和空间关系判断，不得默认按客厅。
+            - 仅当房间类型为卫生间且用户没有明确排除马桶时，方案必须包含可识别、可使用的马桶、洗手台与淋浴区。
+            - 仅当房间类型为客厅，或点位/商品/文字明确出现电视、电视柜、媒体柜或媒体墙时，启用电视规则。
+            - 一旦出现电视柜、媒体柜或媒体墙，必须同时有电视；电视居中位于柜体上方或完整整合进媒体墙。主沙发座面正对电视，沙发中心、茶几中心与电视中心形成清晰观看轴线。禁止侧墙电视、沙发与电视平行或电视位于沙发背后。
+            - 非客厅且没有电视需求时，不得输出电视、电视柜或沙发观看轴线规则。
+
+            输出要求：
+            - final_image_prompt 是最终生图模型要使用的完整提示词，必须引用图1作为唯一基础场景、图2只读取点位、图3到图5作为商品身份图，并要求最终移除圆点和文字。
+            - final_image_prompt 控制在 3500 个中文字符以内，避免复制整套规则；只保留本案例真正需要执行的内容。
+            - negative_prompt 合并用户负向要求，并补充低质量、结构扭曲、门窗改变、镜头改变、错位商品、商品改款、人物、施工垃圾、水印等通用禁项。
+            - 只输出一个严格 JSON 对象，不输出 Markdown 或解释文字。
+        - id: step2_user
+          role: user
+          text: |
+            当前任务固定为：毛坯房完整设计（硬装 + 家具 + 软装）。
+
+            房间类型：{{#start.room_type#}}
+            风格名称：{{#start.style_name#}}
+            风格版本：{{#start.style_version#}}
+            Style DNA：
+            {{#start.style_dna#}}
+
+            用户补充输入：
+            {{#start.supplemental_input#}}
+
+            用户负向要求：
+            {{#start.negative_prompt#}}
+
+            步骤1识别结果：
+            {{#step1_point_product.text#}}
+
+            请结合全部图片与步骤1结果完成步骤2，返回严格 JSON。
+        retry_config:
+          max_retries: 2
+          retry_enabled: true
+          retry_interval: 1000
+        selected: false
+        structured_output:
+          schema:
+            additionalProperties: false
+            properties:
+              acceptance_checklist:
+                items:
+                  type: string
+                type: array
+              final_image_prompt:
+                type: string
+              hard_finish_plan:
+                items:
+                  type: string
+                type: array
+              lighting_plan:
+                items:
+                  type: string
+                type: array
+              negative_prompt:
+                type: string
+              placement_plan:
+                items:
+                  additionalProperties: false
+                  properties:
+                    items:
+                      items:
+                        type: string
+                      type: array
+                    placement:
+                      type: string
+                    point_id:
+                      type: integer
+                    preservation:
+                      items:
+                        type: string
+                      type: array
+                  required:
+                  - point_id
+                  - items
+                  - placement
+                  - preservation
+                  type: object
+                type: array
+              room_type:
+                type: string
+              status:
+                enum:
+                - ok
+                - needs_review
+                type: string
+              style_application:
+                items:
+                  type: string
+                type: array
+              warnings:
+                items:
+                  type: string
+                type: array
+            required:
+            - status
+            - room_type
+            - style_application
+            - hard_finish_plan
+            - lighting_plan
+            - placement_plan
+            - acceptance_checklist
+            - final_image_prompt
+            - negative_prompt
+            - warnings
+            type: object
+        structured_output_enabled: true
+        title: 步骤2·毛坯全案融合
+        type: llm
+        variables: []
+        vision:
+          configs:
+            detail: high
+            variable_selector:
+            - start
+            - images
+          enabled: true
+      height: 220
+      id: step2_rough_fusion
+      position:
+        x: 750
+        y: 300
+      positionAbsolute:
+        x: 750
+        y: 300
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 280
+    - data:
+        code: |
+          import json
+          import re
+
+          def parse_json(value):
+              text = str(value or "").strip()
+              if not text:
+                  return {}, ""
+              try:
+                  return json.loads(text), text
+              except Exception:
+                  match = re.search(r"\{[\s\S]*\}", text)
+                  if match:
+                      try:
+                          return json.loads(match.group(0)), text
+                      except Exception:
+                          pass
+              return {}, text
+
+          def main(step1_text="", step2_text=""):
+              step1, step1_raw = parse_json(step1_text)
+              step2, step2_raw = parse_json(step2_text)
+              return {
+                  "status": str(step2.get("status") or "needs_review"),
+                  "step1_analysis": json.dumps(step1, ensure_ascii=False) if step1 else step1_raw,
+                  "step2_result": json.dumps(step2, ensure_ascii=False) if step2 else step2_raw,
+                  "final_image_prompt": str(step2.get("final_image_prompt") or ""),
+                  "negative_prompt": str(step2.get("negative_prompt") or ""),
+                  "placement_plan": json.dumps(step2.get("placement_plan") or [], ensure_ascii=False),
+                  "warnings": json.dumps(step2.get("warnings") or [], ensure_ascii=False),
+              }
+        code_language: python3
+        desc: 将步骤1和步骤2的 JSON 拆成便于 API 调用的独立输出字段。
+        outputs:
+          final_image_prompt:
+            children: null
+            type: string
+          negative_prompt:
+            children: null
+            type: string
+          placement_plan:
+            children: null
+            type: string
+          status:
+            children: null
+            type: string
+          step1_analysis:
+            children: null
+            type: string
+          step2_result:
+            children: null
+            type: string
+          warnings:
+            children: null
+            type: string
+        selected: false
+        title: 整理步骤2输出
+        type: code
+        variables:
+        - value_selector:
+          - step1_point_product
+          - text
+          value_type: string
+          variable: step1_text
+        - value_selector:
+          - step2_rough_fusion
+          - text
+          value_type: string
+          variable: step2_text
+      height: 90
+      id: parse_step2
+      position:
+        x: 1110
+        y: 350
+      positionAbsolute:
+        x: 1110
+        y: 350
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 280
+    - data:
+        desc: 输出到步骤2为止的识别结果、融合方案和最终生图提示词；此工作流不调用最终生图模型。
+        outputs:
+        - value_selector:
+          - parse_step2
+          - status
+          value_type: string
+          variable: status
+        - value_selector:
+          - parse_step2
+          - final_image_prompt
+          value_type: string
+          variable: final_image_prompt
+        - value_selector:
+          - parse_step2
+          - negative_prompt
+          value_type: string
+          variable: negative_prompt
+        - value_selector:
+          - parse_step2
+          - placement_plan
+          value_type: string
+          variable: placement_plan
+        - value_selector:
+          - parse_step2
+          - warnings
+          value_type: string
+          variable: warnings
+        - value_selector:
+          - parse_step2
+          - step1_analysis
+          value_type: string
+          variable: step1_analysis
+        - value_selector:
+          - parse_step2
+          - step2_result
+          value_type: string
+          variable: step2_result
+        selected: false
+        title: 输出步骤2结果
+        type: end
+      height: 240
+      id: end
+      position:
+        x: 1470
+        y: 280
+      positionAbsolute:
+        x: 1470
+        y: 280
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 280
+    viewport:
+      x: 70
+      y: 70
+      zoom: 0.8
+
