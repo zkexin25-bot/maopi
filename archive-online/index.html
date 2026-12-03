@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>生成存档 · Canvas Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">a</span>
+      <div><strong>Canvas Lab</strong><small>生成存档</small></div>
+    </div>
+    <div class="header-note">单模型在线复核页</div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">GENERATION ARCHIVE</p>
+        <h1>存档项目</h1>
+        <p>按批次查看生成案例、人工评价、房间类型、风格和输入方式。</p>
+      </div>
+      <div class="hero-count" id="heroCount">加载中</div>
+    </section>
+
+    <section class="filters">
+      <label>搜索<input id="searchInput" placeholder="批次、案例、房间或商品"></label>
+      <label>房间类型<select id="roomFilter"><option value="">全部房间</option></select></label>
+      <label>风格<select id="styleFilter"><option value="">全部风格</option></select></label>
+      <label>输入方式<select id="inputFilter"><option value="">全部输入方式</option></select></label>
+      <button id="clearFilters" type="button">清除筛选</button>
+    </section>
+
+    <section class="summary-bar">
+      <span id="resultSummary">正在读取存档</span>
+      <span class="hint">点击批次展开，点击案例查看详情</span>
+    </section>
+
+    <section id="batchList" class="batch-list"></section>
+  </main>
+
+  <dialog id="caseDialog">
+    <button class="dialog-close" id="dialogClose" type="button">×</button>
+    <div id="caseDetail"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
