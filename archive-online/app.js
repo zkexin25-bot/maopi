@@ -189,6 +189,11 @@ function renderSelectedBatch(batch) {
 }
 function setImage(imageId, emptyId, url) {
   const image = $(imageId); const empty = $(emptyId);
+  image.onerror = () => {
+    image.hidden = true;
+    image.removeAttribute('src');
+    empty.hidden = false;
+  };
   image.hidden = !url; empty.hidden = Boolean(url);
   if (url) image.src = url; else image.removeAttribute('src');
 }
