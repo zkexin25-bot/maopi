@@ -63,6 +63,42 @@ dialog::backdrop { background: rgba(20,18,15,.56); }
 .product-list { display: grid; gap: 6px; }
 .product-item { padding: 8px; border-radius: 7px; background: white; font-size: 12px; }
 .prompt { max-height: 280px; overflow: auto; padding: 12px; border-radius: 8px; color: #eee; background: #1b1d21; white-space: pre-wrap; font: 11px/1.6 Consolas, monospace; }
+.archive-layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); min-height: 620px; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); box-shadow: var(--shadow); }
+.batch-list-panel { display: grid; align-content: start; gap: 4px; padding: 10px; overflow: auto; border-right: 1px solid var(--line); background: #faf9f6; }
+.batch-list-item { display: grid; gap: 3px; width: 100%; padding: 11px 10px; border: 1px solid transparent; border-radius: 9px; color: var(--ink); background: transparent; text-align: left; }
+.batch-list-item:hover, .batch-list-item.active { border-color: #f3b18e; background: #fff1e8; }
+.batch-list-item strong { font-size: 12px; }
+.batch-list-item small { color: var(--muted); font-size: 10px; }
+.review-workspace { min-width: 0; padding: 14px; background: #f4f5f6; }
+.review-header { display: flex; align-items: start; justify-content: space-between; gap: 12px; padding: 2px 2px 12px; }
+.review-header h2 { margin: 0; font-size: 16px; }
+.review-header p { margin: 4px 0 0; color: var(--muted); font-size: 11px; }
+.review-progress { color: var(--muted); font-size: 11px; }
+.case-list { display: flex; gap: 8px; padding: 0 0 12px; overflow-x: auto; }
+.case-list-item { flex: 0 0 190px; display: grid; grid-template-columns: 58px 1fr; gap: 8px; padding: 7px; border: 1px solid var(--line); border-radius: 8px; background: white; text-align: left; }
+.case-list-item.active { border-color: var(--accent); box-shadow: 0 0 0 1px rgba(238,106,45,.18); }
+.case-list-item img, .case-thumb-empty { width: 58px; height: 52px; object-fit: cover; border-radius: 5px; background: #e8eaec; }
+.case-thumb-empty { display: grid; place-items: center; color: #9a9a9a; font-size: 9px; text-align: center; }
+.case-list-item strong { display: block; font-size: 11px; }
+.case-list-item span { display: block; margin-top: 3px; color: var(--muted); font-size: 10px; }
+.review-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 260px; gap: 10px; min-height: 520px; }
+.review-panel, .case-info { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.review-panel h3 { display: flex; justify-content: space-between; margin: 0; padding: 11px 12px; border-bottom: 1px solid var(--line); font-size: 11px; }
+.review-panel h3 small { color: var(--muted); font-size: 9px; font-weight: 400; }
+.image-stage { min-height: 460px; display: grid; place-items: center; padding: 10px; background: #e6ebef; }
+.image-stage img { display: block; width: 100%; max-height: 540px; object-fit: contain; }
+.image-stage span { color: #8d969c; font-size: 11px; }
+.case-info { padding: 13px; }
+.case-info h3 { margin: 0 0 12px; font-size: 13px; }
+.info-row { display: grid; grid-template-columns: 72px 1fr; gap: 8px; padding: 7px 0; border-bottom: 1px solid #eee; font-size: 11px; }
+.info-row b { color: var(--muted); font-weight: 400; }
+.info-section { margin-top: 14px; }
+.info-section h4 { margin: 0 0 7px; font-size: 11px; }
+.reference-list { display: grid; gap: 7px; }
+.reference-item { padding: 7px; border: 1px solid var(--line); border-radius: 6px; background: #faf9f6; font-size: 10px; }
+.case-info details { margin-top: 12px; border-top: 1px solid #eee; padding-top: 10px; }
+.case-info summary { cursor: pointer; color: #666; font-size: 11px; }
+.case-info .prompt { margin-top: 8px; max-height: 250px; }
 @media (max-width: 800px) {
   .site-header { padding: 0 14px; }
   .page { width: calc(100vw - 20px); margin-top: 18px; }
@@ -73,4 +109,8 @@ dialog::backdrop { background: rgba(20,18,15,.56); }
   .batch-head { grid-template-columns: 1fr; }
   .batch-stats { justify-content: flex-start; flex-wrap: wrap; white-space: normal; }
   .detail-grid { grid-template-columns: 1fr; }
+  .archive-layout { grid-template-columns: 1fr; }
+  .batch-list-panel { max-height: 180px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .review-grid { grid-template-columns: 1fr; }
+  .image-stage { min-height: 300px; }
 }

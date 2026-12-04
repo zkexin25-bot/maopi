@@ -35,10 +35,30 @@
 
     <section class="summary-bar">
       <span id="resultSummary">正在读取存档</span>
-      <span class="hint">点击批次展开，点击案例查看详情</span>
+      <span class="hint">选择批次和案例查看原图、点位图、商品图与最终结果</span>
     </section>
 
-    <section id="batchList" class="batch-list"></section>
+    <section class="archive-layout">
+      <aside id="batchList" class="batch-list-panel"></aside>
+      <section class="review-workspace">
+        <header class="review-header">
+          <div><h2 id="reviewTitle">请选择一个批次</h2><p id="reviewSubtitle"></p></div>
+          <span id="reviewProgress" class="review-progress"></span>
+        </header>
+        <div id="caseList" class="case-list"></div>
+        <div class="review-grid">
+          <section class="review-panel">
+            <h3>原始房间 <small>结构与镜头依据</small></h3>
+            <div class="image-stage"><img id="sourceImage" alt="原始房间"><span id="sourceEmpty">暂无原图资产</span></div>
+          </section>
+          <section class="review-panel">
+            <h3>最终结果 <small>生成完成</small></h3>
+            <div class="image-stage"><img id="resultImage" alt="最终结果"><span id="resultEmpty">暂无结果图资产</span></div>
+          </section>
+          <aside id="caseInfo" class="case-info"></aside>
+        </div>
+      </section>
+    </section>
   </main>
 
   <dialog id="caseDialog">
@@ -46,7 +66,7 @@
     <div id="caseDetail"></div>
   </dialog>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="data.js?v=archive-review-2"></script>
+  <script src="app.js?v=archive-review-2"></script>
 </body>
 </html>
